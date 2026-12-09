@@ -17,6 +17,7 @@
   "classes": null,
   "metrics": {},
   "os": "linux",
+  "screenshot": false,
   "seconds": 0.2,
   "status": "fails",
   "synkopa": "0.9.50",

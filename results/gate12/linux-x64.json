@@ -9,13 +9,13 @@
     },
     {
       "check": "instantiate",
-      "detail": "1 of 1 class(es) loaded; slowest 10 ms",
+      "detail": "1 of 1 class(es) loaded; slowest 7 ms",
       "ok": true,
       "warn": false
     },
     {
       "check": "audio",
-      "detail": "finite output, peak 0.00, 0.4% of one core at 48 kHz/512",
+      "detail": "finite output, peak 0.00, 0.3% of one core at 48 kHz/512",
       "ok": true,
       "warn": false
     },
@@ -49,17 +49,18 @@
     }
   ],
   "metrics": {
-    "block_us_max": 63.3,
-    "block_us_mean": 44.5,
+    "block_us_max": 48.1,
+    "block_us_mean": 30.3,
     "classes": 1,
-    "cpu_pct": 0.4,
-    "instantiate_ms": 9.7,
+    "cpu_pct": 0.3,
+    "instantiate_ms": 7.1,
     "output_peak": 0.004,
     "params": 2110,
-    "scan_ms": 20.8,
+    "scan_ms": 20.6,
     "state_bytes": 2000
   },
   "os": "linux",
+  "screenshot": false,
   "seconds": 0.3,
   "status": "fails",
   "synkopa": "0.9.50",

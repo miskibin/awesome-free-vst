@@ -3,7 +3,7 @@
   "checks": [
     {
       "check": "scan",
-      "detail": "the scanner blocked C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\tmp0hcjmaiz\\vst3\\AIDA-X.vst3: it crashed or hung while being opened",
+      "detail": "the scanner blocked C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\tmpfjp_mcze\\vst3\\AIDA-X.vst3: it crashed or hung while being opened",
       "ok": false,
       "warn": false
     },
@@ -17,6 +17,7 @@
   "classes": null,
   "metrics": {},
   "os": "windows",
+  "screenshot": false,
   "seconds": 30.1,
   "status": "fails",
   "synkopa": "0.9.50",
