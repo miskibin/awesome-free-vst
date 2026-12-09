@@ -41,7 +41,7 @@ plugins that turn out to need an account. This list is a machine-checked catalog
 ## Plugins
 
 <!-- catalog:start -->
-_32 plugins · 32 open source · 25 verified working in Synkopa_
+_33 plugins · 33 open source · 26 verified working in Synkopa_
 
 ### Instruments
 
@@ -71,6 +71,7 @@ _32 plugins · 32 open source · 25 verified working in Synkopa_
 | [**Fire**](https://www.bluewingsmusic.com/fire.html)<br><sub>Blue Wings Music (jerryuhoo) · distortion · v2.1.0 · ★ 657</sub> | Multiband distortion and saturation with tube, tape and digital modes, per-band effect chains, macros and several skins. | [AGPL-3.0](https://github.com/jerryuhoo/Fire) | ✅ | ✅ |
 | [**Gate-12**](https://github.com/tiagolr/gate12)<br><sub>tiagolr · modulation · v1.3.3 · ★ 333</sub> | Trance gate and volume shaper with drawable envelopes, twelve switchable patterns and MIDI or audio triggering. | [GPL-3.0](https://github.com/tiagolr/gate12) | ✅ | ✅ |
 | [**PerceptoMap**](https://github.com/hqrrr/PerceptoMap)<br><sub>hqrrr · analyzer · v0.18.2 · ★ 85</sub> | Real-time analyzer that shows perceptual views of audio: Mel spectrogram, MFCCs, chromagram, tempogram and more. | [AGPL-3.0](https://github.com/hqrrr/PerceptoMap) | ⚠️ | ⚠️ |
+| [**QDelay**](https://github.com/tiagolr/qdelay)<br><sub>tiagolr · delay · v1.2.3 · ★ 173</sub> | Dual delay with independent left and right lines, ping-pong, filtering, saturation and modulation on the repeats. | [GPL-3.0](https://github.com/tiagolr/qdelay) | ✅ | ✅ |
 | [**REEV-R**](https://github.com/tiagolr/reevr)<br><sub>tiagolr · reverb · v1.4.0 · ★ 308</sub> | Convolution reverb with drawable pre- and post-envelopes, for gated, swelling or ducked spaces locked to the beat. | [GPL-3.0](https://github.com/tiagolr/reevr) | ✅ | ✅ |
 | [**s(M)exoscope**](https://audiodev.blog/smexoscope/)<br><sub>Matthijs Hollemans · analyzer · v1.0.2 · ★ 86</sub> | Modern rebuild of the classic s(M)exoscope oscilloscope, with triggering and freeze for inspecting waveforms in detail. | [GPL-3.0](https://github.com/hollance/sMexoscope) | ✅ | ✅ |
 | [**TIME-12**](https://github.com/tiagolr/time12)<br><sub>tiagolr · delay · v1.2.3 · ★ 322</sub> | Delay whose time is modulated by a drawn envelope, for tape-stop, stutter, pitch-bend and reverse-style effects in sync. | [GPL-3.0](https://github.com/tiagolr/time12) | ✅ | ✅ |
