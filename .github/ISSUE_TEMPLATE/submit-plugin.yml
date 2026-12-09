@@ -1,0 +1,117 @@
+name: Submit a plugin
+description: Add a free VST3 plugin. A bot turns this form into a pull request and tests the plugin on Windows and Linux.
+title: "Add "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fill in what you know about the plugin. When you submit, a bot downloads it, checks the form and opens a pull request that runs the plugin in a real VST3 host on Windows and Linux. If something is missing, the bot says what in a comment: edit the issue and it tries again.
+  - type: input
+    id: name
+    attributes:
+      label: Plugin name
+      placeholder: Surge XT
+    validations:
+      required: true
+  - type: input
+    id: developer
+    attributes:
+      label: Developer
+      placeholder: Surge Synth Team
+    validations:
+      required: true
+  - type: input
+    id: homepage
+    attributes:
+      label: Website
+      description: The plugin's page (https).
+      placeholder: https://surge-synthesizer.github.io/
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source code
+      description: The repository, for open-source plugins.
+      placeholder: https://github.com/surge-synthesizer/surge
+  - type: input
+    id: license
+    attributes:
+      label: License
+      description: The SPDX id from the project (GPL-3.0-or-later, MIT, …), or `freeware`.
+      placeholder: GPL-3.0-or-later
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options: [instrument, effect, bundle]
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [synth, sampler, drums, modular, reverb, delay, eq, dynamics, distortion, modulation, filter, amp-sim, pitch, utility, analyzer, creative, suite]
+    validations:
+      required: true
+  - type: input
+    id: description
+    attributes:
+      label: Description
+      description: One sentence in your own words, 20 to 200 characters. No marketing copy.
+      placeholder: Deep hybrid synth with wavetable, FM and virtual-analog oscillators and a large effects rack.
+    validations:
+      required: true
+  - type: input
+    id: tags
+    attributes:
+      label: Tags
+      description: Up to 8 words people would search for, separated by commas.
+      placeholder: wavetable, fm, presets
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: A stable release, not a nightly.
+      placeholder: 1.3.4
+    validations:
+      required: true
+  - type: input
+    id: released
+    attributes:
+      label: Release date
+      description: YYYY-MM-DD
+      placeholder: "2024-08-11"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows x64 download
+      description: A direct link to the file for this version. A .zip with the .vst3 inside installs in one click and is tested; an installer (.exe, .msi) or a download page is listed but not tested.
+      placeholder: https://github.com/…/releases/download/1.3.4/plugin-win64.zip
+  - type: input
+    id: linux
+    attributes:
+      label: Linux x64 download
+      description: As above; a .tar.gz, .tar.xz or .zip with the .vst3 inside installs in one click.
+      placeholder: https://github.com/…/releases/download/1.3.4/plugin-linux-x64.tar.gz
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Anything a user should know before installing (needs sample libraries, outputs MIDI only, …).
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: The plugin is free to download and use, with no trial, time limit, account or e-mail wall.
+          required: true
+        - label: The links download from the developer (their releases or their site), not a mirror.
+          required: true

@@ -14,7 +14,14 @@ Thanks for helping. One plugin per pull request keeps the review and the CI chec
 - Downloads come from the developer: their GitHub releases or their own site. No mirrors or
   re-uploads.
 
-## Adding a plugin
+## Adding a plugin: the quick way
+
+Fill in the **[Submit a plugin](https://github.com/miskibin/awesome-free-vst/issues/new?template=submit-plugin.yml)**
+form. A bot builds `plugins/<id>.json` from it, downloads and pins the archives, and opens a
+pull request where the check runs on Windows and Linux. If something is missing it replies on
+the issue; edit the issue and it tries again.
+
+## Adding a plugin by hand
 
 1. Create `plugins/<id>.json`. `<id>` is the kebab-case name (`surge-xt`). Start from a
    similar entry:

@@ -9,6 +9,7 @@
     python scripts/catalog.py build               # catalog.json + the README table
     python scripts/catalog.py changed <base-ref>  # ids whose manifest changed since base-ref
     python scripts/catalog.py summary <platform>  # Markdown table of the results (CI job summary)
+    python scripts/catalog.py submission EVENT OUT  # "Submit a plugin" issue -> plugins/<id>.json
 """
 
 from __future__ import annotations
@@ -24,6 +25,7 @@ import subprocess
 import sys
 import tarfile
 import tempfile
+import urllib.parse
 import urllib.request
 import zipfile
 from pathlib import Path
@@ -211,24 +213,133 @@ def find_bundles(root: Path) -> list[str]:
     return sorted(set(out))
 
 
+def pin_one(pid: str, d: dict) -> list[str]:
+    """Downloads each archive of `d`, fills sha256 / size / bundles. Returns what went wrong."""
+    out = []
+    for plat, dl in d["downloads"].items():
+        if dl["type"] not in ARCHIVES:
+            continue
+        with tempfile.TemporaryDirectory() as tmp:
+            a = Path(tmp) / "archive"
+            print(f"{pid} {plat}: downloading {dl['url']}")
+            try:
+                sha, size = download(dl["url"], a)
+                unpack(a, dl["type"], Path(tmp) / "x")
+            except Exception as e:  # noqa: BLE001 - reported to whoever listed it
+                out.append(f"{plat}: the download could not be read ({e})")
+                continue
+            bundles = find_bundles(Path(tmp) / "x")
+            if not bundles:
+                out.append(f"{plat}: the archive has no .vst3 bundle inside, so it cannot be installed in one click")
+                continue
+            dl.update(sha256=sha, size=size, bundles=dl.get("bundles") or bundles)
+            print(f"  {size} bytes, sha256 {sha[:12]}..., bundles {bundles}")
+    return out
+
+
 def cmd_pin(args) -> int:
     for pid in args.ids:
         d = load(pid)
-        for plat, dl in d["downloads"].items():
-            if dl["type"] not in ARCHIVES:
-                continue
-            with tempfile.TemporaryDirectory() as tmp:
-                a = Path(tmp) / "archive"
-                print(f"{pid} {plat}: downloading {dl['url']}")
-                sha, size = download(dl["url"], a)
-                unpack(a, dl["type"], Path(tmp) / "x")
-                bundles = find_bundles(Path(tmp) / "x")
-                if not bundles:
-                    print(f"  no .vst3 bundle inside: not an installable archive")
-                    return 1
-                dl.update(sha256=sha, size=size, bundles=dl.get("bundles") or bundles)
-                print(f"  {size} bytes, sha256 {sha[:12]}..., bundles {bundles}")
+        if bad := pin_one(pid, d):
+            print("\n".join(bad))
+            return 1
         save(pid, d)
+    return 0
+
+
+# ---------------------------------------------------------------- submission (issue form)
+
+# the labels of .github/ISSUE_TEMPLATE/submit-plugin.yml, as GitHub renders them in the issue body
+FORM = {
+    "Plugin name": "name", "Developer": "developer", "Website": "homepage", "Source code": "source",
+    "License": "license", "Kind": "kind", "Category": "category", "Description": "description",
+    "Tags": "tags", "Version": "version", "Release date": "released", "Windows x64 download": "windows-x64",
+    "Linux x64 download": "linux-x64", "Notes": "notes", "Checklist": "checklist",
+}
+INSTALLERS = (".exe", ".msi", ".deb", ".rpm", ".pkg", ".dmg", ".appimage")
+
+
+def form_fields(body: str) -> dict[str, str]:
+    out, key = {}, None
+    for line in (body or "").replace("\r\n", "\n").split("\n"):
+        if line.startswith("### "):
+            key = FORM.get(line[4:].strip())
+            if key:
+                out[key] = ""
+        elif key:
+            out[key] += line + "\n"
+    return {k: ("" if v.strip() == "_No response_" else v.strip()) for k, v in out.items()}
+
+
+def download_type(url: str) -> str:
+    path = urllib.parse.urlparse(url).path.lower()
+    if path.endswith(".zip"):
+        return "zip"
+    if path.endswith((".tar.gz", ".tgz")):
+        return "tar.gz"
+    if path.endswith(".tar.xz"):
+        return "tar.xz"
+    return "installer" if path.endswith(INSTALLERS) else "page"
+
+
+def slug(name: str) -> str:
+    return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", name.lower())).strip("-")
+
+
+def manifest_from_form(f: dict[str, str]) -> tuple[str, dict, list[str]]:
+    """The plugin file a submission describes, and what is missing or wrong in it."""
+    problems = []
+    pid = slug(f.get("name", ""))
+    d = {"$schema": "../schema/plugin.schema.json", "id": pid}
+    for k in ("name", "developer", "description", "kind", "category", "license", "source", "homepage", "version", "released", "notes"):
+        if f.get(k):
+            d[k] = re.sub(r"\s+", " ", f[k]) if k != "notes" else f[k]
+    d["tags"] = [t for t in (slug(x) for x in re.split(r"[,\n]", f.get("tags", ""))) if t][:8]
+    d["downloads"] = {}
+    for plat in ("windows-x64", "linux-x64"):
+        if url := f.get(plat, "").strip():
+            d["downloads"][plat] = {"type": download_type(url), "url": url}
+    unticked = re.findall(r"^- \[ \] (.+)$", f.get("checklist", ""), re.M)
+    if unticked or "checklist" not in f:
+        problems.append("tick every box in the checklist (free, no account or trial, downloads from the developer)")
+    # the same order and fields as the hand-written files
+    order = ["$schema", "id", "name", "developer", "description", "kind", "category", "tags", "license", "source", "homepage", "version", "released", "notes", "downloads"]
+    return pid, {k: d[k] for k in order if k in d}, problems
+
+
+def cmd_submission(args) -> int:
+    """Turns a "Submit a plugin" issue into plugins/<id>.json, downloads and pins its archives
+    and validates it. Writes OUT/result.json ({ok, id, name}) and OUT/comment.md (the reply on
+    the issue). Never fails the job: a bad submission is a reply, not an error."""
+    event = json.loads(Path(args.event).read_text(encoding="utf-8"))
+    out = Path(args.out)
+    out.mkdir(parents=True, exist_ok=True)
+    pid, d, bad = manifest_from_form(form_fields(event["issue"]["body"]))
+    if pid and SLUG.match(pid):
+        if (PLUGINS / f"{pid}.json").exists():
+            bad.append(f"`{pid}` is already listed. To update it, open a pull request that changes plugins/{pid}.json")
+        bad += problems(pid, {**d, "downloads": {p: {**x, "sha256": "0" * 64, "size": 1, "bundles": ["x.vst3"]} for p, x in d.get("downloads", {}).items()}})
+        if not bad:
+            bad += pin_one(pid, d)
+        if not bad:
+            bad += problems(pid, d)
+    else:
+        bad.append("the plugin name needs letters or digits")
+    ok = not bad
+    if ok:
+        save(pid, d)
+    (out / "result.json").write_text(json.dumps({"ok": ok, "id": pid, "name": d.get("name", "")}), encoding="utf-8")
+    if ok:
+        dls = ", ".join(f"{p} ({x['type']})" for p, x in d["downloads"].items())
+        msg = f"Thanks! `plugins/{pid}.json` is ready ({dls}). A pull request follows, and the plugin check runs on Windows and Linux there."
+    else:
+        # name the form's fields, not the file's
+        label = {v: k for k, v in FORM.items()}
+        bad = [re.sub(r"`(\w+)`", lambda m: f"**{label[m[1]]}**" if m[1] in label else m[0], p) for p in bad]
+        msg = ("Thanks! The submission cannot be listed yet:\n\n" + "\n".join(f"- {p}" for p in dict.fromkeys(bad))
+               + "\n\nEdit the issue (… menu ▸ Edit) to fix it; the check runs again on every edit.")
+    (out / "comment.md").write_text(msg + "\n", encoding="utf-8")
+    print(f"{pid}: {'ok' if ok else 'not listed: ' + '; '.join(bad)}")
     return 0
 
 
@@ -469,6 +580,10 @@ def main() -> int:
     p = sub.add_parser("summary")
     p.add_argument("platform")
     p.set_defaults(fn=cmd_summary)
+    p = sub.add_parser("submission")
+    p.add_argument("event", help="the GitHub issues event (GITHUB_EVENT_PATH)")
+    p.add_argument("out", help="folder for result.json and comment.md")
+    p.set_defaults(fn=cmd_submission)
     p = sub.add_parser("changed")
     p.add_argument("base")
     p.set_defaults(fn=cmd_changed)

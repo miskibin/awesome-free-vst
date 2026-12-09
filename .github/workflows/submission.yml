@@ -1,0 +1,62 @@
+# "Submit a plugin" issues (the submission label): builds plugins/<id>.json from the form,
+# downloads and pins the archives, validates it, and opens or updates a pull request that the
+# plugin check runs on. The bot replies on the issue either way; an edit of the issue runs it
+# again.
+#
+# The issue text is untrusted: it is only read by catalog.py from the event file, never
+# expanded into a shell command.
+name: submission
+
+on:
+  issues:
+    types: [opened, edited, labeled]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+  actions: write
+
+concurrency:
+  group: submission-${{ github.event.issue.number }}
+  cancel-in-progress: true
+
+jobs:
+  submit:
+    if: github.event.issue.state == 'open' && contains(github.event.issue.labels.*.name, 'submission')
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ISSUE: ${{ github.event.issue.number }}
+      AUTHOR: ${{ github.event.issue.user.login }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Build the plugin file
+        run: python3 scripts/catalog.py submission "$GITHUB_EVENT_PATH" "$RUNNER_TEMP/sub"
+      - name: Open or update the pull request
+        run: |
+          ok=$(jq -r .ok "$RUNNER_TEMP/sub/result.json")
+          id=$(jq -r .id "$RUNNER_TEMP/sub/result.json")
+          name=$(jq -r .name "$RUNNER_TEMP/sub/result.json")
+          branch="submission/$ISSUE"
+          comment="$RUNNER_TEMP/sub/comment.md"
+          if [ "$ok" = "true" ]; then
+            git config user.name "awesome-free-vst bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git checkout -B "$branch"
+            git add "plugins/$id.json"
+            git commit -q -m "Add $name" -m "Submitted in #$ISSUE by @$AUTHOR."
+            git push -f -q origin "$branch"
+            pr=$(gh pr list --head "$branch" --state open --json url -q '.[0].url')
+            if [ -z "$pr" ]; then
+              printf 'Adds **%s**, submitted through the form in #%s by @%s.\n\nThe `check` run on this branch installs and plays it on Windows and Linux; its summary lists every result.\n\nCloses #%s\n' \
+                "$name" "$ISSUE" "$AUTHOR" "$ISSUE" > "$RUNNER_TEMP/body.md"
+              pr=$(gh pr create --head "$branch" --base main --title "Add $name" --body-file "$RUNNER_TEMP/body.md")
+            fi
+            # a pull request opened by the workflow token starts no workflows; the check is dispatched
+            gh workflow run check.yml --ref "$branch" -f ids="$id"
+            printf '\nPull request: %s\n' "$pr" >> "$comment"
+          fi
+          gh issue comment "$ISSUE" --edit-last --create-if-none --body-file "$comment"
