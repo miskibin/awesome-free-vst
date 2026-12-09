@@ -7,6 +7,10 @@
 </p>
 
 <p align="center">
+  <a href="https://miskibin.github.io/awesome-free-vst/"><b>Browse the catalog with screenshots and filters →</b></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/miskibin/awesome-free-vst/actions/workflows/check.yml"><img alt="plugin checks" src="https://github.com/miskibin/awesome-free-vst/actions/workflows/check.yml/badge.svg"></a>
   <a href="CONTRIBUTING.md"><img alt="contributions welcome" src="https://img.shields.io/badge/contributions-welcome-brightgreen"></a>
   <a href="LICENSE"><img alt="CC0" src="https://img.shields.io/badge/list-CC0--1.0-blue"></a>
