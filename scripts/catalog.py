@@ -251,11 +251,58 @@ def cmd_pin(args) -> int:
 
 # the labels of .github/ISSUE_TEMPLATE/submit-plugin.yml, as GitHub renders them in the issue body
 FORM = {
-    "Plugin name": "name", "Developer": "developer", "Website": "homepage", "Source code": "source",
-    "License": "license", "Kind": "kind", "Category": "category", "Description": "description",
-    "Tags": "tags", "Version": "version", "Release date": "released", "Windows x64 download": "windows-x64",
-    "Linux x64 download": "linux-x64", "Notes": "notes", "Checklist": "checklist",
+    "Plugin name": "name", "Website": "homepage", "Windows x64 download": "windows-x64",
+    "Linux x64 download": "linux-x64", "Category": "category", "Description": "description",
+    "Notes": "notes", "Checklist": "checklist",
 }
+# what the bot works out itself, and the line that overrides it in Notes ("License: MIT")
+INFERRED = {"developer": "Developer", "license": "License", "version": "Version", "released": "Released",
+            "source": "Source", "tags": "Tags", "kind": "Kind"}
+INSTRUMENT_CATEGORIES = {"synth", "sampler", "drums", "modular"}
+# repository topics that say nothing about the sound
+GENERIC_TOPICS = {"vst", "vst3", "vst2", "au", "aax", "lv2", "clap", "juce", "dpf", "plugin", "plugins", "audio",
+                  "audio-plugin", "audio-plugins", "vst-plugin", "vst3-plugin", "music", "daw", "dsp", "cpp", "c-plus-plus",
+                  "open-source", "free", "audio-effect", "audio-effects", "audio-unit", "vst-plugins", "vst3-plugins", "linux", "windows", "macos", "cross-platform", "iplug2", "cmake"}
+GH_REPO = re.compile(r"^https://github\.com/([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+)")
+GH_TAG = re.compile(r"/releases/download/([^/]+)/")
+
+
+def github_api(path: str) -> dict | None:
+    headers = {"User-Agent": UA, "Accept": "application/vnd.github+json"}
+    if token := os.environ.get("GITHUB_TOKEN"):
+        headers["Authorization"] = f"Bearer {token}"
+    try:
+        with urllib.request.urlopen(urllib.request.Request(f"https://api.github.com/{path}", headers=headers), timeout=30) as r:
+            return json.load(r)
+    except Exception as e:  # noqa: BLE001 - whatever is missing is asked for in the reply
+        print(f"github {path}: {e}")
+        return None
+
+
+def from_github(urls: list[str]) -> dict:
+    """Developer, source, license, version, release date and tags from the plugin's GitHub
+    repository, when the website or a download link is on GitHub."""
+    repo = next(((m[1], re.sub(r"\.git$", "", m[2])) for u in urls if (m := GH_REPO.match(u or ""))), None)
+    if not repo:
+        return {}
+    r = github_api(f"repos/{repo[0]}/{repo[1]}")
+    if not r:
+        return {}
+    out = {"source": r["html_url"]}
+    owner = github_api(f"users/{r['owner']['login']}") or {}
+    out["developer"] = owner.get("name") or r["owner"]["login"]
+    lic = (r.get("license") or {}).get("spdx_id")
+    if lic and lic != "NOASSERTION":
+        out["license"] = lic
+    tags = [t for t in r.get("topics", []) if t not in GENERIC_TOPICS and SLUG.match(t)]
+    if tags:
+        out["tags"] = tags[:8]
+    tag = next((m[1] for u in urls if (m := GH_TAG.search(u or ""))), None)
+    rel = github_api(f"repos/{r['full_name']}/releases/tags/{tag}" if tag else f"repos/{r['full_name']}/releases/latest")
+    if rel and not rel.get("prerelease"):
+        out["version"] = re.sub(r"^(?:v|version-|release-)", "", rel["tag_name"], flags=re.I)
+        out["released"] = (rel.get("published_at") or "")[:10]
+    return out
 INSTALLERS = (".exe", ".msi", ".deb", ".rpm", ".pkg", ".dmg", ".appimage")
 
 
@@ -291,17 +338,34 @@ def manifest_from_form(f: dict[str, str]) -> tuple[str, dict, list[str]]:
     problems = []
     pid = slug(f.get("name", ""))
     d = {"$schema": "../schema/plugin.schema.json", "id": pid}
-    for k in ("name", "developer", "description", "kind", "category", "license", "source", "homepage", "version", "released", "notes"):
+    for k in ("name", "description", "category", "homepage"):
         if f.get(k):
-            d[k] = re.sub(r"\s+", " ", f[k]) if k != "notes" else f[k]
-    d["tags"] = [t for t in (slug(x) for x in re.split(r"[,\n]", f.get("tags", ""))) if t][:8]
+            d[k] = re.sub(r"\s+", " ", f[k])
     d["downloads"] = {}
     for plat in ("windows-x64", "linux-x64"):
         if url := f.get(plat, "").strip():
             d["downloads"][plat] = {"type": download_type(url), "url": url}
-    unticked = re.findall(r"^- \[ \] (.+)$", f.get("checklist", ""), re.M)
-    if unticked or "checklist" not in f:
-        problems.append("tick every box in the checklist (free, no account or trial, downloads from the developer)")
+    # the rest comes from GitHub; "Key: value" lines in Notes override it, other lines are the notes
+    d.update(from_github([f.get("homepage", "")] + [x["url"] for x in d["downloads"].values()]))
+    keep = []
+    for line in f.get("notes", "").split("\n"):
+        k, _, v = line.partition(":")
+        key = next((x for x, label in INFERRED.items() if label.lower() == k.strip().lower()), None)
+        if key and v.strip():
+            d[key] = v.strip()
+        else:
+            keep.append(line)
+    if notes := "\n".join(keep).strip():
+        d["notes"] = notes
+    if isinstance(d.get("tags"), str):
+        d["tags"] = [t for t in (slug(x) for x in d["tags"].split(",")) if t][:8]
+    d.setdefault("tags", [d["category"]] if d.get("category") else [])
+    d.setdefault("kind", "instrument" if d.get("category") in INSTRUMENT_CATEGORIES else "bundle" if d.get("category") == "suite" else "effect")
+    for key in ("developer", "license", "version", "released"):
+        if not d.get(key):
+            problems.append(f"the **{INFERRED[key]}** could not be found on GitHub: add a line `{INFERRED[key]}: …` to **Notes**")
+    if "checklist" not in f or re.search(r"^- \[ \] ", f["checklist"], re.M):
+        problems.append("tick the checkbox at the end (free, no account or trial, downloads from the developer)")
     # the same order and fields as the hand-written files
     order = ["$schema", "id", "name", "developer", "description", "kind", "category", "tags", "license", "source", "homepage", "version", "released", "notes", "downloads"]
     return pid, {k: d[k] for k in order if k in d}, problems
@@ -318,7 +382,9 @@ def cmd_submission(args) -> int:
     if pid and SLUG.match(pid):
         if (PLUGINS / f"{pid}.json").exists():
             bad.append(f"`{pid}` is already listed. To update it, open a pull request that changes plugins/{pid}.json")
-        bad += problems(pid, {**d, "downloads": {p: {**x, "sha256": "0" * 64, "size": 1, "bundles": ["x.vst3"]} for p, x in d.get("downloads", {}).items()}})
+        asked = {k for k in INFERRED if not d.get(k)}  # already asked for above
+        bad += [p for p in problems(pid, {**d, "downloads": {p: {**x, "sha256": "0" * 64, "size": 1, "bundles": ["x.vst3"]} for p, x in d.get("downloads", {}).items()}})
+                if not any(p == f"missing `{k}`" or p.startswith(f"`{k}` must") for k in asked)]
         if not bad:
             bad += pin_one(pid, d)
         if not bad:
