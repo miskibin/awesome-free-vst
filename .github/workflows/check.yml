@@ -49,10 +49,10 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "pull_request" ]; then
             ids=$(python3 scripts/catalog.py changed origin/${{ github.base_ref }})
-          elif [ "${{ github.event_name }}" = "push" ]; then
+          elif [ "${{ github.event_name }}" = "push" ] && [ "${{ github.event.before }}" != "0000000000000000000000000000000000000000" ]; then
             ids=$(python3 scripts/catalog.py changed ${{ github.event.before }})
           else
-            ids="${{ github.event.inputs.ids }}"
+            ids="${{ github.event.inputs.ids }}" # empty on a first push: check everything
             [ -z "$ids" ] && ids=$(ls plugins | sed 's/\.json$//' | tr '\n' ' ')
           fi
           echo "ids=$ids" >> "$GITHUB_OUTPUT"
