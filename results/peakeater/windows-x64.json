@@ -1,0 +1,88 @@
+{
+  "arch": "x86_64",
+  "checks": [
+    {
+      "check": "scan",
+      "detail": "1 class(es) in 57 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "instantiate",
+      "detail": "1 of 1 class(es) loaded; slowest 37 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "audio",
+      "detail": "finite output, peak 0.35, 0.2% of one core at 48 kHz/512",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "rates",
+      "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "state",
+      "detail": "440 bytes; 2 changed parameters (of 9) restore",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "editor",
+      "detail": "opened in 103 ms and stays open",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "screenshot",
+      "detail": "656x438",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "teardown",
+      "detail": "closed and unloaded cleanly",
+      "ok": true,
+      "warn": false
+    }
+  ],
+  "classes": [
+    {
+      "category": "Fx|Distortion|Dynamics",
+      "cid": "01EFCDAB8291EBFA5461646F54617065",
+      "file": "peakeater.vst3",
+      "kind": "effect",
+      "name": "peakeater",
+      "vendor": "T-Audio"
+    }
+  ],
+  "metrics": {
+    "block_us_max": 57.9,
+    "block_us_mean": 22.4,
+    "classes": 1,
+    "cpu_pct": 0.2,
+    "editor_open_ms": 102.9,
+    "instantiate_ms": 36.9,
+    "output_peak": 0.35,
+    "params": 9,
+    "scan_ms": 57.0,
+    "state_bytes": 440,
+    "window_size": [
+      656,
+      438
+    ]
+  },
+  "os": "windows",
+  "screenshot": true,
+  "seconds": 4.3,
+  "status": "works",
+  "synkopa": "0.9.52",
+  "tool": "synkopa-plugin-check",
+  "version": "0.8.2",
+  "date": "2026-12-09",
+  "platform": "windows-x64"
+}

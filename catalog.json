@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-09T18:35:55Z",
+ "generated": "2026-12-09T19:28:14Z",
  "plugins": [
   {
    "id": "aeolus",
@@ -40,8 +40,156 @@
     }
    },
    "open_source": true,
-   "verified": {},
-   "stars": 173
+   "verified": {
+    "windows-x64": {
+     "status": "issues",
+     "synkopa": "0.9.52",
+     "date": "2026-12-09",
+     "checks": [
+      {
+       "check": "scan",
+       "detail": "1 class(es) in 109 ms",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "instantiate",
+       "detail": "1 of 1 class(es) loaded; slowest 2059 ms",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "audio",
+       "detail": "Aeolus stays silent for a held chord with its default settings",
+       "ok": true,
+       "warn": true
+      },
+      {
+       "check": "rates",
+       "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "state",
+       "detail": "67601 bytes; 6 changed parameters (of 2089) restore",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "editor",
+       "detail": "opened in 231 ms and stays open",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "screenshot",
+       "detail": "1008x678 (clipped by the screen edge)",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "teardown",
+       "detail": "closed and unloaded cleanly",
+       "ok": true,
+       "warn": false
+      }
+     ],
+     "metrics": {
+      "block_us_max": 1053.2,
+      "block_us_mean": 332.3,
+      "classes": 1,
+      "cpu_pct": 3.1,
+      "editor_open_ms": 230.6,
+      "instantiate_ms": 2059.2,
+      "output_peak": 0.0,
+      "params": 2089,
+      "scan_ms": 108.7,
+      "state_bytes": 67601,
+      "window_size": [
+       1044,
+       678
+      ]
+     }
+    },
+    "linux-x64": {
+     "status": "issues",
+     "synkopa": "0.9.52",
+     "date": "2026-12-09",
+     "checks": [
+      {
+       "check": "scan",
+       "detail": "1 class(es) in 31 ms",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "instantiate",
+       "detail": "1 of 1 class(es) loaded; slowest 1144 ms",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "audio",
+       "detail": "Aeolus stays silent for a held chord with its default settings",
+       "ok": true,
+       "warn": true
+      },
+      {
+       "check": "rates",
+       "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "state",
+       "detail": "67601 bytes; 6 changed parameters (of 2089) restore",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "editor",
+       "detail": "opened in 619 ms and stays open",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "screenshot",
+       "detail": "1428x674",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "teardown",
+       "detail": "closed and unloaded cleanly",
+       "ok": true,
+       "warn": false
+      }
+     ],
+     "metrics": {
+      "block_us_max": 1042.9,
+      "block_us_mean": 357.6,
+      "classes": 1,
+      "cpu_pct": 3.4,
+      "editor_open_ms": 619.2,
+      "instantiate_ms": 1143.8,
+      "output_peak": 0.0,
+      "params": 2089,
+      "scan_ms": 30.8,
+      "state_bytes": 67601,
+      "window_size": [
+       1428,
+       674
+      ]
+     }
+    }
+   },
+   "stars": 173,
+   "screenshot": {
+    "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/aeolus-linux-x64.png",
+    "width": 1428,
+    "height": 674
+   }
   },
   {
    "id": "aida-x",
@@ -1772,7 +1920,66 @@
    },
    "notes": "Pre-1.0 release; load a sample inside the plugin to hear sound.",
    "open_source": true,
-   "verified": {},
+   "verified": {
+    "windows-x64": {
+     "status": "fails",
+     "synkopa": "0.9.52",
+     "date": "2026-12-09",
+     "checks": [
+      {
+       "check": "scan",
+       "detail": "1 class(es) in 88 ms",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "instantiate",
+       "detail": "INTERSECT does not load: VST3 plugin 'INTERSECT' cannot be played as an instrument: it declares more buses or channels than a channel supports",
+       "ok": false,
+       "warn": false
+      },
+      {
+       "check": "teardown",
+       "detail": "closed and unloaded cleanly",
+       "ok": true,
+       "warn": false
+      }
+     ],
+     "metrics": {
+      "classes": 1,
+      "scan_ms": 87.7
+     }
+    },
+    "linux-x64": {
+     "status": "fails",
+     "synkopa": "0.9.52",
+     "date": "2026-12-09",
+     "checks": [
+      {
+       "check": "scan",
+       "detail": "1 class(es) in 21 ms",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "instantiate",
+       "detail": "INTERSECT does not load: VST3 plugin 'INTERSECT' cannot be played as an instrument: it declares more buses or channels than a channel supports",
+       "ok": false,
+       "warn": false
+      },
+      {
+       "check": "teardown",
+       "detail": "closed and unloaded cleanly",
+       "ok": true,
+       "warn": false
+      }
+     ],
+     "metrics": {
+      "classes": 1,
+      "scan_ms": 20.8
+     }
+    }
+   },
    "stars": 358
   },
   {
@@ -2000,8 +2207,85 @@
     }
    },
    "open_source": true,
-   "verified": {},
-   "stars": 393
+   "verified": {
+    "linux-x64": {
+     "status": "works",
+     "synkopa": "0.9.52",
+     "date": "2026-12-09",
+     "checks": [
+      {
+       "check": "scan",
+       "detail": "1 class(es) in 21 ms",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "instantiate",
+       "detail": "1 of 1 class(es) loaded; slowest 8 ms",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "audio",
+       "detail": "finite output, peak 0.37, 1.9% of one core at 48 kHz/512",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "rates",
+       "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "state",
+       "detail": "1777 bytes; 8 changed parameters (of 2124) restore",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "editor",
+       "detail": "opened in 49 ms and stays open",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "screenshot",
+       "detail": "800x530",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "teardown",
+       "detail": "closed and unloaded cleanly",
+       "ok": true,
+       "warn": false
+      }
+     ],
+     "metrics": {
+      "block_us_max": 497.1,
+      "block_us_mean": 198.3,
+      "classes": 1,
+      "cpu_pct": 1.9,
+      "editor_open_ms": 49.1,
+      "instantiate_ms": 8.0,
+      "output_peak": 0.368,
+      "params": 2124,
+      "scan_ms": 20.8,
+      "state_bytes": 1777,
+      "window_size": [
+       800,
+       530
+      ]
+     }
+    }
+   },
+   "stars": 393,
+   "screenshot": {
+    "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/maim-linux-x64.png",
+    "width": 800,
+    "height": 530
+   }
   },
   {
    "id": "master-me",
@@ -2042,8 +2326,156 @@
     }
    },
    "open_source": true,
-   "verified": {},
-   "stars": 771
+   "verified": {
+    "windows-x64": {
+     "status": "works",
+     "synkopa": "0.9.52",
+     "date": "2026-12-09",
+     "checks": [
+      {
+       "check": "scan",
+       "detail": "1 class(es) in 120 ms",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "instantiate",
+       "detail": "1 of 1 class(es) loaded; slowest 62 ms",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "audio",
+       "detail": "finite output, peak 0.34, 23.5% of one core at 48 kHz/512",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "rates",
+       "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "state",
+       "detail": "1288 bytes; 8 changed parameters (of 61) restore",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "editor",
+       "detail": "opened in 156 ms and stays open",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "screenshot",
+       "detail": "1008x627 (clipped by the screen edge)",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "teardown",
+       "detail": "closed and unloaded cleanly",
+       "ok": true,
+       "warn": false
+      }
+     ],
+     "metrics": {
+      "block_us_max": 3709.1,
+      "block_us_mean": 2502.3,
+      "classes": 1,
+      "cpu_pct": 23.5,
+      "editor_open_ms": 156.1,
+      "instantiate_ms": 62.5,
+      "output_peak": 0.335,
+      "params": 61,
+      "scan_ms": 120.0,
+      "state_bytes": 1288,
+      "window_size": [
+       1030,
+       627
+      ]
+     }
+    },
+    "linux-x64": {
+     "status": "works",
+     "synkopa": "0.9.52",
+     "date": "2026-12-09",
+     "checks": [
+      {
+       "check": "scan",
+       "detail": "1 class(es) in 101 ms",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "instantiate",
+       "detail": "1 of 1 class(es) loaded; slowest 95 ms",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "audio",
+       "detail": "finite output, peak 0.34, 9.5% of one core at 48 kHz/512",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "rates",
+       "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "state",
+       "detail": "1288 bytes; 8 changed parameters (of 61) restore",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "editor",
+       "detail": "opened in 4452 ms and stays open",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "screenshot",
+       "detail": "1030x627",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "teardown",
+       "detail": "closed and unloaded cleanly",
+       "ok": true,
+       "warn": false
+      }
+     ],
+     "metrics": {
+      "block_us_max": 1229.4,
+      "block_us_mean": 1017.6,
+      "classes": 1,
+      "cpu_pct": 9.5,
+      "editor_open_ms": 4452.3,
+      "instantiate_ms": 95.1,
+      "output_peak": 0.335,
+      "params": 61,
+      "scan_ms": 101.3,
+      "state_bytes": 1288,
+      "window_size": [
+       1030,
+       627
+      ]
+     }
+    }
+   },
+   "stars": 771,
+   "screenshot": {
+    "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/master-me-linux-x64.png",
+    "width": 1030,
+    "height": 627
+   }
   },
   {
    "id": "noise-repellent",
@@ -2084,8 +2516,156 @@
     }
    },
    "open_source": true,
-   "verified": {},
-   "stars": 583
+   "verified": {
+    "windows-x64": {
+     "status": "works",
+     "synkopa": "0.9.52",
+     "date": "2026-12-09",
+     "checks": [
+      {
+       "check": "scan",
+       "detail": "1 class(es) in 57 ms",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "instantiate",
+       "detail": "1 of 1 class(es) loaded; slowest 14 ms",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "audio",
+       "detail": "finite output, peak 0.35, 1.0% of one core at 48 kHz/512",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "rates",
+       "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "state",
+       "detail": "1228 bytes; 6 changed parameters (of 23) restore",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "editor",
+       "detail": "opened in 297 ms and stays open",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "screenshot",
+       "detail": "956x598",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "teardown",
+       "detail": "closed and unloaded cleanly",
+       "ok": true,
+       "warn": false
+      }
+     ],
+     "metrics": {
+      "block_us_max": 174.0,
+      "block_us_mean": 109.7,
+      "classes": 1,
+      "cpu_pct": 1.0,
+      "editor_open_ms": 296.6,
+      "instantiate_ms": 13.5,
+      "output_peak": 0.35,
+      "params": 23,
+      "scan_ms": 56.9,
+      "state_bytes": 1228,
+      "window_size": [
+       956,
+       598
+      ]
+     }
+    },
+    "linux-x64": {
+     "status": "works",
+     "synkopa": "0.9.52",
+     "date": "2026-12-09",
+     "checks": [
+      {
+       "check": "scan",
+       "detail": "1 class(es) in 21 ms",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "instantiate",
+       "detail": "1 of 1 class(es) loaded; slowest 8 ms",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "audio",
+       "detail": "finite output, peak 0.35, 0.7% of one core at 48 kHz/512",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "rates",
+       "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "state",
+       "detail": "1228 bytes; 6 changed parameters (of 23) restore",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "editor",
+       "detail": "opened in 12 ms and stays open",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "screenshot",
+       "detail": "948x594",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "teardown",
+       "detail": "closed and unloaded cleanly",
+       "ok": true,
+       "warn": false
+      }
+     ],
+     "metrics": {
+      "block_us_max": 132.1,
+      "block_us_mean": 79.2,
+      "classes": 1,
+      "cpu_pct": 0.7,
+      "editor_open_ms": 12.5,
+      "instantiate_ms": 7.6,
+      "output_peak": 0.35,
+      "params": 23,
+      "scan_ms": 20.7,
+      "state_bytes": 1228,
+      "window_size": [
+       948,
+       594
+      ]
+     }
+    }
+   },
+   "stars": 583,
+   "screenshot": {
+    "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/noise-repellent-linux-x64.png",
+    "width": 948,
+    "height": 594
+   }
   },
   {
    "id": "ob-xf",
@@ -2506,8 +3086,156 @@
     }
    },
    "open_source": true,
-   "verified": {},
-   "stars": 475
+   "verified": {
+    "windows-x64": {
+     "status": "works",
+     "synkopa": "0.9.52",
+     "date": "2026-12-09",
+     "checks": [
+      {
+       "check": "scan",
+       "detail": "1 class(es) in 57 ms",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "instantiate",
+       "detail": "1 of 1 class(es) loaded; slowest 37 ms",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "audio",
+       "detail": "finite output, peak 0.35, 0.2% of one core at 48 kHz/512",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "rates",
+       "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "state",
+       "detail": "440 bytes; 2 changed parameters (of 9) restore",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "editor",
+       "detail": "opened in 103 ms and stays open",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "screenshot",
+       "detail": "656x438",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "teardown",
+       "detail": "closed and unloaded cleanly",
+       "ok": true,
+       "warn": false
+      }
+     ],
+     "metrics": {
+      "block_us_max": 57.9,
+      "block_us_mean": 22.4,
+      "classes": 1,
+      "cpu_pct": 0.2,
+      "editor_open_ms": 102.9,
+      "instantiate_ms": 36.9,
+      "output_peak": 0.35,
+      "params": 9,
+      "scan_ms": 57.0,
+      "state_bytes": 440,
+      "window_size": [
+       656,
+       438
+      ]
+     }
+    },
+    "linux-x64": {
+     "status": "works",
+     "synkopa": "0.9.52",
+     "date": "2026-12-09",
+     "checks": [
+      {
+       "check": "scan",
+       "detail": "1 class(es) in 21 ms",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "instantiate",
+       "detail": "1 of 1 class(es) loaded; slowest 6 ms",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "audio",
+       "detail": "finite output, peak 0.35, 0.2% of one core at 48 kHz/512",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "rates",
+       "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "state",
+       "detail": "440 bytes; 2 changed parameters (of 9) restore",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "editor",
+       "detail": "opened in 17 ms and stays open",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "screenshot",
+       "detail": "648x434",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "teardown",
+       "detail": "closed and unloaded cleanly",
+       "ok": true,
+       "warn": false
+      }
+     ],
+     "metrics": {
+      "block_us_max": 45.2,
+      "block_us_mean": 23.9,
+      "classes": 1,
+      "cpu_pct": 0.2,
+      "editor_open_ms": 17.4,
+      "instantiate_ms": 5.6,
+      "output_peak": 0.35,
+      "params": 9,
+      "scan_ms": 20.8,
+      "state_bytes": 440,
+      "window_size": [
+       648,
+       434
+      ]
+     }
+    }
+   },
+   "stars": 475,
+   "screenshot": {
+    "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/peakeater-linux-x64.png",
+    "width": 648,
+    "height": 434
+   }
   },
   {
    "id": "perceptomap",

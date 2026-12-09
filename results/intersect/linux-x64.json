@@ -1,0 +1,46 @@
+{
+  "arch": "x86_64",
+  "checks": [
+    {
+      "check": "scan",
+      "detail": "1 class(es) in 21 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "instantiate",
+      "detail": "INTERSECT does not load: VST3 plugin 'INTERSECT' cannot be played as an instrument: it declares more buses or channels than a channel supports",
+      "ok": false,
+      "warn": false
+    },
+    {
+      "check": "teardown",
+      "detail": "closed and unloaded cleanly",
+      "ok": true,
+      "warn": false
+    }
+  ],
+  "classes": [
+    {
+      "category": "Instrument|Synth",
+      "cid": "ABCDEF019182FAEB496E747849787372",
+      "file": "INTERSECT.vst3",
+      "kind": "instrument",
+      "name": "INTERSECT",
+      "vendor": "tucktuckg00se"
+    }
+  ],
+  "metrics": {
+    "classes": 1,
+    "scan_ms": 20.8
+  },
+  "os": "linux",
+  "screenshot": false,
+  "seconds": 0.2,
+  "status": "fails",
+  "synkopa": "0.9.52",
+  "tool": "synkopa-plugin-check",
+  "version": "0.20.2",
+  "date": "2026-12-09",
+  "platform": "linux-x64"
+}
