@@ -97,6 +97,18 @@ jobs:
           libfontconfig1 libfreetype6 libgl1 libglu1-mesa libegl1 libgtk-3-0t64 libsndfile1
       - name: Build synkopa-plugin-check
         run: cargo build --release -p wave-plugin-check --manifest-path synkopa/Cargo.toml
+      - if: runner.os == 'Windows'
+        name: Software OpenGL for editors
+        # the runner has no GPU, and Windows' own OpenGL is version 1.1: editors drawn with
+        # OpenGL 2+ (DPF, Pugl) stay blank. Mesa's llvmpipe next to the checker gives them a
+        # full OpenGL that draws on the CPU. Pinned by checksum.
+        shell: bash
+        run: |
+          url=https://github.com/pal1000/mesa-dist-win/releases/download/26.3.1/mesa3d-26.3.1-release-msvc.7z
+          curl -sSfL -o "$RUNNER_TEMP/mesa.7z" "$url"
+          echo "64e84cf13d67dd354640bf443ed0445e6a83afd06a5729f0750b3744d633b3f1  $RUNNER_TEMP/mesa.7z" | sha256sum -c -
+          7z e -y -o"$PWD/synkopa/target/release" "$RUNNER_TEMP/mesa.7z" x64/opengl32.dll x64/libgallium_wgl.dll > /dev/null
+          echo "GALLIUM_DRIVER=llvmpipe" >> "$GITHUB_ENV"
       - name: Check plugins
         shell: bash
         run: |
