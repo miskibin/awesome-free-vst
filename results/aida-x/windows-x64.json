@@ -3,7 +3,7 @@
   "checks": [
     {
       "check": "scan",
-      "detail": "the scanner blocked C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\tmpfjp_mcze\\vst3\\AIDA-X.vst3: it crashed or hung while being opened",
+      "detail": "the scanner blocked C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\tmpvvcupqvk\\vst3\\AIDA-X.vst3: it crashed or hung while being opened",
       "ok": false,
       "warn": false
     },

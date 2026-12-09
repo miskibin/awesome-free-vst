@@ -9,13 +9,13 @@
     },
     {
       "check": "instantiate",
-      "detail": "2 of 2 class(es) loaded; slowest 56 ms",
+      "detail": "2 of 2 class(es) loaded; slowest 44 ms",
       "ok": true,
       "warn": false
     },
     {
       "check": "audio",
-      "detail": "finite output, peak 0.98, 0.4% of one core at 48 kHz/512",
+      "detail": "finite output, peak 0.80, 0.5% of one core at 48 kHz/512",
       "ok": true,
       "warn": false
     },
@@ -27,13 +27,13 @@
     },
     {
       "check": "state",
-      "detail": "8 of 8 changed parameters (of 2855) come back different after loading the saved state",
+      "detail": "51877 bytes; 8 changed parameters (of 2855) restore",
       "ok": true,
-      "warn": true
+      "warn": false
     },
     {
       "check": "editor",
-      "detail": "opened in 121 ms and stays open",
+      "detail": "opened in 128 ms and stays open",
       "ok": true,
       "warn": false
     },
@@ -69,15 +69,15 @@
     }
   ],
   "metrics": {
-    "block_us_max": 629.4,
-    "block_us_mean": 46.2,
+    "block_us_max": 393.1,
+    "block_us_mean": 50.6,
     "classes": 2,
-    "cpu_pct": 0.4,
-    "editor_open_ms": 120.9,
-    "instantiate_ms": 55.5,
-    "output_peak": 0.982,
+    "cpu_pct": 0.5,
+    "editor_open_ms": 127.6,
+    "instantiate_ms": 44.4,
+    "output_peak": 0.801,
     "params": 2855,
-    "scan_ms": 101.8,
+    "scan_ms": 101.9,
     "state_bytes": 51877,
     "window_size": [
       1605,
@@ -87,7 +87,7 @@
   "os": "linux",
   "screenshot": true,
   "seconds": 3.8,
-  "status": "issues",
+  "status": "works",
   "synkopa": "0.9.50",
   "tool": "synkopa-plugin-check",
   "version": "1.3.4",

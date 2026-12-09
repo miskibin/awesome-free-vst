@@ -15,7 +15,7 @@
     },
     {
       "check": "audio",
-      "detail": "finite output, peak 0.36, 1.5% of one core at 48 kHz/512",
+      "detail": "finite output, peak 0.36, 1.7% of one core at 48 kHz/512",
       "ok": true,
       "warn": false
     },
@@ -27,9 +27,9 @@
     },
     {
       "check": "state",
-      "detail": "3 of 8 changed parameters (of 2137) come back different after loading the saved state",
+      "detail": "3125 bytes; 8 changed parameters (of 2137) restore",
       "ok": true,
-      "warn": true
+      "warn": false
     },
     {
       "check": "editor",
@@ -49,14 +49,14 @@
     }
   ],
   "metrics": {
-    "block_us_max": 210.0,
-    "block_us_mean": 164.5,
+    "block_us_max": 238.2,
+    "block_us_mean": 180.6,
     "classes": 1,
-    "cpu_pct": 1.5,
-    "instantiate_ms": 8.0,
+    "cpu_pct": 1.7,
+    "instantiate_ms": 7.8,
     "output_peak": 0.361,
     "params": 2137,
-    "scan_ms": 20.7,
+    "scan_ms": 20.8,
     "state_bytes": 3125
   },
   "os": "linux",

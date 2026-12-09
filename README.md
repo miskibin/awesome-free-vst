@@ -41,18 +41,18 @@ plugins that turn out to need an account. This list is a machine-checked catalog
 ## Plugins
 
 <!-- catalog:start -->
-_18 plugins · 18 open source · 4 verified working in Synkopa_
+_18 plugins · 18 open source · 7 verified working in Synkopa_
 
 ### Instruments
 
 | Plugin | What it is | License | Windows | Linux |
 |---|---|---|:-:|:-:|
-| [**Dexed**](https://asb2m10.github.io/dexed/)<br><sub>Pascal Gauthier (asb2m10) · synth · v1.1.1</sub> | Six-operator FM synth modelled on the DX7 that loads original DX7 sysex patch banks, with an editor that shows every operator. | [GPL-3.0](https://github.com/asb2m10/dexed) | ⚠️ | ⚠️ |
+| [**Dexed**](https://asb2m10.github.io/dexed/)<br><sub>Pascal Gauthier (asb2m10) · synth · v1.1.1</sub> | Six-operator FM synth modelled on the DX7 that loads original DX7 sysex patch banks, with an editor that shows every operator. | [GPL-3.0](https://github.com/asb2m10/dexed) | ✅ | ✅ |
 | [**Geonkick**](https://geonkick.org/)<br><sub>Iurie Nistor · drums · v3.9.1</sub> | Percussion synthesizer that builds kicks, snares, hi-hats and claps from oscillators and envelopes instead of samples. | [GPL-3.0](https://github.com/Geonkick-Synthesizer/geonkick) | 📦 | ❌ |
-| [**RipplerX**](https://github.com/tiagolr/ripplerx)<br><sub>tiagolr · synth · v1.5.20</sub> | Physically modelled percussion synth: two coupled resonators struck by a mallet or noise, for bells, marimbas, plucks and metal hits. | [GPL-3.0](https://github.com/tiagolr/ripplerx) | ⚠️ | ⚠️ |
+| [**RipplerX**](https://github.com/tiagolr/ripplerx)<br><sub>tiagolr · synth · v1.5.20</sub> | Physically modelled percussion synth: two coupled resonators struck by a mallet or noise, for bells, marimbas, plucks and metal hits. | [GPL-3.0](https://github.com/tiagolr/ripplerx) | ✅ | ✅ |
 | [**sfizz**](https://sfz.tools/sfizz/)<br><sub>SFZ Tools · sampler · v1.2.3</sub> | Sample player for SFZ instruments, the open format behind many free pianos, drum kits and orchestral libraries. | [BSD-2-Clause](https://github.com/sfztools/sfizz-ui) | 📦 | — |
 | [**Stochas**](https://stochas.org/)<br><sub>Surge Synth Team · creative · v1.4.0</sub> | Probability-driven step sequencer that sends MIDI to other instruments, for evolving patterns that never quite repeat. | [GPL-3.0](https://github.com/surge-synthesizer/stochas) | ⚠️ | ⚠️ |
-| [**Surge XT**](https://surge-synthesizer.github.io/)<br><sub>Surge Synth Team · synth · v1.3.4</sub> | Deep hybrid synth with wavetable, FM, sample and virtual-analog oscillators, two filter units per voice and a large effects rack. | [GPL-3.0](https://github.com/surge-synthesizer/surge) | ⚠️ | ⚠️ |
+| [**Surge XT**](https://surge-synthesizer.github.io/)<br><sub>Surge Synth Team · synth · v1.3.4</sub> | Deep hybrid synth with wavetable, FM, sample and virtual-analog oscillators, two filter units per voice and a large effects rack. | [GPL-3.0](https://github.com/surge-synthesizer/surge) | ✅ | ✅ |
 
 ### Effects
 

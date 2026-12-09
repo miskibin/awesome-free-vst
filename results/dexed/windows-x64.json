@@ -3,13 +3,13 @@
   "checks": [
     {
       "check": "scan",
-      "detail": "1 class(es) in 67 ms",
+      "detail": "1 class(es) in 128 ms",
       "ok": true,
       "warn": false
     },
     {
       "check": "instantiate",
-      "detail": "1 of 1 class(es) loaded; slowest 496 ms",
+      "detail": "1 of 1 class(es) loaded; slowest 172 ms",
       "ok": true,
       "warn": false
     },
@@ -27,13 +27,13 @@
     },
     {
       "check": "state",
-      "detail": "7 of 8 changed parameters (of 2264) come back different after loading the saved state",
+      "detail": "12708 bytes; 8 changed parameters (of 2264) restore",
       "ok": true,
-      "warn": true
+      "warn": false
     },
     {
       "check": "editor",
-      "detail": "opened in 82 ms and stays open",
+      "detail": "opened in 64 ms and stays open",
       "ok": true,
       "warn": false
     },
@@ -61,15 +61,15 @@
     }
   ],
   "metrics": {
-    "block_us_max": 56.5,
-    "block_us_mean": 24.1,
+    "block_us_max": 41.8,
+    "block_us_mean": 18.7,
     "classes": 1,
     "cpu_pct": 0.2,
-    "editor_open_ms": 82.2,
-    "instantiate_ms": 496.3,
+    "editor_open_ms": 64.5,
+    "instantiate_ms": 172.2,
     "output_peak": 0.432,
     "params": 2264,
-    "scan_ms": 67.3,
+    "scan_ms": 128.1,
     "state_bytes": 12708,
     "window_size": [
       866,
@@ -78,8 +78,8 @@
   },
   "os": "windows",
   "screenshot": true,
-  "seconds": 4.5,
-  "status": "issues",
+  "seconds": 4.2,
+  "status": "works",
   "synkopa": "0.9.50",
   "tool": "synkopa-plugin-check",
   "version": "1.1.1",

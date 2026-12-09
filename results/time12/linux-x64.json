@@ -27,9 +27,9 @@
     },
     {
       "check": "state",
-      "detail": "4 of 8 changed parameters (of 2107) come back different after loading the saved state",
+      "detail": "1743 bytes; 8 changed parameters (of 2107) restore",
       "ok": true,
-      "warn": true
+      "warn": false
     },
     {
       "check": "editor",
@@ -49,14 +49,14 @@
     }
   ],
   "metrics": {
-    "block_us_max": 47.3,
-    "block_us_mean": 21.7,
+    "block_us_max": 48.5,
+    "block_us_mean": 23.9,
     "classes": 1,
     "cpu_pct": 0.2,
-    "instantiate_ms": 8.6,
+    "instantiate_ms": 8.7,
     "output_peak": 0.35,
     "params": 2107,
-    "scan_ms": 20.6,
+    "scan_ms": 20.7,
     "state_bytes": 1743
   },
   "os": "linux",
