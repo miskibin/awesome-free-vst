@@ -1,0 +1,87 @@
+{
+  "arch": "x86_64",
+  "checks": [
+    {
+      "check": "scan",
+      "detail": "1 class(es) in 180 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "instantiate",
+      "detail": "1 of 1 class(es) loaded; slowest 3 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "audio",
+      "detail": "finite output, peak 0.35, 0.4% of one core at 48 kHz/512",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "rates",
+      "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "state",
+      "detail": "280 bytes; 10 parameters restore",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "editor",
+      "detail": "opened in 21 ms and stays open",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "screenshot",
+      "detail": "627x700",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "teardown",
+      "detail": "closed and unloaded cleanly",
+      "ok": true,
+      "warn": false
+    }
+  ],
+  "classes": [
+    {
+      "category": "Fx|Distortion|Stereo",
+      "cid": "2046504473616C637073577300000000",
+      "file": "wolf-shaper.vst3",
+      "kind": "effect",
+      "name": "Wolf Shaper",
+      "vendor": "Patrick Desaulniers"
+    }
+  ],
+  "metrics": {
+    "block_us_max": 134.5,
+    "block_us_mean": 48.0,
+    "classes": 1,
+    "cpu_pct": 0.4,
+    "editor_open_ms": 20.8,
+    "instantiate_ms": 3.2,
+    "output_peak": 0.35,
+    "params": 10,
+    "scan_ms": 179.7,
+    "state_bytes": 280,
+    "window_size": [
+      627,
+      700
+    ]
+  },
+  "os": "windows",
+  "seconds": 4.1,
+  "status": "works",
+  "synkopa": "0.9.50",
+  "tool": "synkopa-plugin-check",
+  "version": "1.0.2",
+  "date": "2026-12-09",
+  "platform": "windows-x64"
+}

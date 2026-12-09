@@ -1,0 +1,70 @@
+{
+  "arch": "x86_64",
+  "checks": [
+    {
+      "check": "scan",
+      "detail": "1 class(es) in 21 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "instantiate",
+      "detail": "1 of 1 class(es) loaded; slowest 9 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "audio",
+      "detail": "finite output, peak 0.00, 0.4% of one core at 48 kHz/512",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "rates",
+      "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "state",
+      "detail": "1949 bytes; 2110 parameters restore",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "editor",
+      "detail": "the plugin crashed during `editor` (exit status: 1)",
+      "ok": false,
+      "warn": false
+    }
+  ],
+  "classes": [
+    {
+      "category": "Fx",
+      "cid": "ABCDEF019182FAEB54696C7267743132",
+      "file": "GATE-12.vst3",
+      "kind": "effect",
+      "name": "GATE-12",
+      "vendor": "Tilr"
+    }
+  ],
+  "metrics": {
+    "block_us_max": 74.7,
+    "block_us_mean": 43.6,
+    "classes": 1,
+    "cpu_pct": 0.4,
+    "instantiate_ms": 9.4,
+    "output_peak": 0.004,
+    "params": 2110,
+    "scan_ms": 20.8,
+    "state_bytes": 1949
+  },
+  "os": "linux",
+  "seconds": 0.1,
+  "status": "fails",
+  "synkopa": "0.9.50",
+  "tool": "synkopa-plugin-check",
+  "version": "1.3.3",
+  "date": "2026-12-09",
+  "platform": "linux-x64"
+}

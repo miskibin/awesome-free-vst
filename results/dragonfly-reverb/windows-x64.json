@@ -1,0 +1,111 @@
+{
+  "arch": "x86_64",
+  "checks": [
+    {
+      "check": "scan",
+      "detail": "4 class(es) in 1557 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "instantiate",
+      "detail": "4 of 4 class(es) loaded; slowest 5 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "audio",
+      "detail": "finite output, peak 0.40, 1.1% of one core at 48 kHz/512",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "rates",
+      "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "state",
+      "detail": "377 bytes; 18 parameters restore",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "editor",
+      "detail": "opened in 322 ms and stays open",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "screenshot",
+      "detail": "920x375",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "teardown",
+      "detail": "closed and unloaded cleanly",
+      "ok": true,
+      "warn": false
+    }
+  ],
+  "classes": [
+    {
+      "category": "Fx|Reverb|Stereo",
+      "cid": "2046504473616C637265666400000000",
+      "file": "DragonflyEarlyReflections.vst3",
+      "kind": "effect",
+      "name": "Dragonfly Early Reflections",
+      "vendor": "Michael Willis"
+    },
+    {
+      "category": "Fx|Reverb|Stereo",
+      "cid": "2046504473616C633172666400000000",
+      "file": "DragonflyHallReverb.vst3",
+      "kind": "effect",
+      "name": "Dragonfly Hall Reverb",
+      "vendor": "Michael Willis and Rob vd Berg"
+    },
+    {
+      "category": "Fx|Reverb|Stereo",
+      "cid": "2046504473616C633370666400000000",
+      "file": "DragonflyPlateReverb.vst3",
+      "kind": "effect",
+      "name": "Dragonfly Plate Reverb",
+      "vendor": "Michael Willis"
+    },
+    {
+      "category": "Fx|Reverb|Stereo",
+      "cid": "2046504473616C633272666400000000",
+      "file": "DragonflyRoomReverb.vst3",
+      "kind": "effect",
+      "name": "Dragonfly Room Reverb",
+      "vendor": "Michael Willis"
+    }
+  ],
+  "metrics": {
+    "block_us_max": 188.6,
+    "block_us_mean": 117.7,
+    "classes": 4,
+    "cpu_pct": 1.1,
+    "editor_open_ms": 322.2,
+    "instantiate_ms": 4.0,
+    "output_peak": 0.398,
+    "params": 18,
+    "scan_ms": 1556.8,
+    "state_bytes": 377,
+    "window_size": [
+      920,
+      375
+    ]
+  },
+  "os": "windows",
+  "seconds": 5.8,
+  "status": "works",
+  "synkopa": "0.9.50",
+  "tool": "synkopa-plugin-check",
+  "version": "3.2.10",
+  "date": "2026-12-09",
+  "platform": "windows-x64"
+}

@@ -1,0 +1,70 @@
+{
+  "arch": "x86_64",
+  "checks": [
+    {
+      "check": "scan",
+      "detail": "1 class(es) in 21 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "instantiate",
+      "detail": "1 of 1 class(es) loaded; slowest 20 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "audio",
+      "detail": "finite output, peak 0.34, 0.6% of one core at 48 kHz/512",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "rates",
+      "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "state",
+      "detail": "369 bytes; 14 parameters restore",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "editor",
+      "detail": "the plugin crashed during `editor` (exit status: 1)",
+      "ok": false,
+      "warn": false
+    }
+  ],
+  "classes": [
+    {
+      "category": "Fx",
+      "cid": "ABCDEF019182FAEB44746872616C4658",
+      "file": "Airwindows Consolidated.vst3",
+      "kind": "effect",
+      "name": "Airwindows Consolidated",
+      "vendor": "Airwindows"
+    }
+  ],
+  "metrics": {
+    "block_us_max": 89.5,
+    "block_us_mean": 61.0,
+    "classes": 1,
+    "cpu_pct": 0.6,
+    "instantiate_ms": 19.7,
+    "output_peak": 0.338,
+    "params": 14,
+    "scan_ms": 20.8,
+    "state_bytes": 369
+  },
+  "os": "linux",
+  "seconds": 0.4,
+  "status": "fails",
+  "synkopa": "0.9.50",
+  "tool": "synkopa-plugin-check",
+  "version": "2026-12-06",
+  "date": "2026-12-09",
+  "platform": "linux-x64"
+}

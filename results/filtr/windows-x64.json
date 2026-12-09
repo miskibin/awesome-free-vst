@@ -1,0 +1,70 @@
+{
+  "arch": "x86_64",
+  "checks": [
+    {
+      "check": "scan",
+      "detail": "1 class(es) in 138 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "instantiate",
+      "detail": "1 of 1 class(es) loaded; slowest 12 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "audio",
+      "detail": "finite output, peak 0.36, 1.9% of one core at 48 kHz/512",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "rates",
+      "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "state",
+      "detail": "3074 bytes; 2137 parameters restore",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "editor",
+      "detail": "the plugin crashed during `editor` (exit code: 0xc0000005)",
+      "ok": false,
+      "warn": false
+    }
+  ],
+  "classes": [
+    {
+      "category": "Fx",
+      "cid": "01EFCDAB8291EBFA54696C72666C7472",
+      "file": "FILT-R.vst3",
+      "kind": "effect",
+      "name": "FILT-R",
+      "vendor": "Tilr"
+    }
+  ],
+  "metrics": {
+    "block_us_max": 260.0,
+    "block_us_mean": 200.8,
+    "classes": 1,
+    "cpu_pct": 1.9,
+    "instantiate_ms": 12.2,
+    "output_peak": 0.361,
+    "params": 2137,
+    "scan_ms": 138.4,
+    "state_bytes": 3074
+  },
+  "os": "windows",
+  "seconds": 0.4,
+  "status": "fails",
+  "synkopa": "0.9.50",
+  "tool": "synkopa-plugin-check",
+  "version": "1.3.0",
+  "date": "2026-12-09",
+  "platform": "windows-x64"
+}

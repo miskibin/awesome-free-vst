@@ -1,0 +1,87 @@
+{
+  "arch": "x86_64",
+  "checks": [
+    {
+      "check": "scan",
+      "detail": "1 class(es) in 31 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "instantiate",
+      "detail": "1 of 1 class(es) loaded; slowest 21 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "audio",
+      "detail": "finite output, peak 0.54, 2.0% of one core at 48 kHz/512",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "rates",
+      "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "state",
+      "detail": "375 bytes; 21 parameters restore",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "editor",
+      "detail": "opened in 1973 ms and stays open",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "screenshot",
+      "detail": "940x408",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "teardown",
+      "detail": "closed and unloaded cleanly",
+      "ok": true,
+      "warn": false
+    }
+  ],
+  "classes": [
+    {
+      "category": "Fx|Dynamics|Mono",
+      "cid": "2046504473616C636164696100000000",
+      "file": "AIDA-X.vst3",
+      "kind": "effect",
+      "name": "AIDA-X",
+      "vendor": "AIDA DSP"
+    }
+  ],
+  "metrics": {
+    "block_us_max": 230.5,
+    "block_us_mean": 209.1,
+    "classes": 1,
+    "cpu_pct": 2.0,
+    "editor_open_ms": 1973.1,
+    "instantiate_ms": 20.9,
+    "output_peak": 0.537,
+    "params": 21,
+    "scan_ms": 30.9,
+    "state_bytes": 375,
+    "window_size": [
+      940,
+      408
+    ]
+  },
+  "os": "linux",
+  "seconds": 5.6,
+  "status": "works",
+  "synkopa": "0.9.50",
+  "tool": "synkopa-plugin-check",
+  "version": "1.1.0",
+  "date": "2026-12-09",
+  "platform": "linux-x64"
+}

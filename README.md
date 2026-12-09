@@ -41,40 +41,40 @@ plugins that turn out to need an account. This list is a machine-checked catalog
 ## Plugins
 
 <!-- catalog:start -->
-_18 plugins · 18 open source · 0 verified working in Synkopa_
+_18 plugins · 18 open source · 7 verified working in Synkopa_
 
 ### Instruments
 
 | Plugin | What it is | License | Windows | Linux |
 |---|---|---|:-:|:-:|
-| [**Dexed**](https://asb2m10.github.io/dexed/)<br><sub>Pascal Gauthier (asb2m10) · synth · v1.1.1</sub> | Six-operator FM synth modelled on the DX7 that loads original DX7 sysex patch banks, with an editor that shows every operator. | [GPL-3.0](https://github.com/asb2m10/dexed) | ⏳ | ⏳ |
-| [**Geonkick**](https://geonkick.org/)<br><sub>Iurie Nistor · drums · v3.9.1</sub> | Percussion synthesizer that builds kicks, snares, hi-hats and claps from oscillators and envelopes instead of samples. | [GPL-3.0](https://github.com/Geonkick-Synthesizer/geonkick) | 📦 | ⏳ |
-| [**RipplerX**](https://github.com/tiagolr/ripplerx)<br><sub>tiagolr · synth · v1.5.20</sub> | Physically modelled percussion synth: two coupled resonators struck by a mallet or noise, for bells, marimbas, plucks and metal hits. | [GPL-3.0](https://github.com/tiagolr/ripplerx) | ⏳ | ⏳ |
+| [**Dexed**](https://asb2m10.github.io/dexed/)<br><sub>Pascal Gauthier (asb2m10) · synth · v1.1.1</sub> | Six-operator FM synth modelled on the DX7 that loads original DX7 sysex patch banks, with an editor that shows every operator. | [GPL-3.0](https://github.com/asb2m10/dexed) | ✅ | ❌ |
+| [**Geonkick**](https://geonkick.org/)<br><sub>Iurie Nistor · drums · v3.9.1</sub> | Percussion synthesizer that builds kicks, snares, hi-hats and claps from oscillators and envelopes instead of samples. | [GPL-3.0](https://github.com/Geonkick-Synthesizer/geonkick) | 📦 | ❌ |
+| [**RipplerX**](https://github.com/tiagolr/ripplerx)<br><sub>tiagolr · synth · v1.5.20</sub> | Physically modelled percussion synth: two coupled resonators struck by a mallet or noise, for bells, marimbas, plucks and metal hits. | [GPL-3.0](https://github.com/tiagolr/ripplerx) | ✅ | ❌ |
 | [**sfizz**](https://sfz.tools/sfizz/)<br><sub>SFZ Tools · sampler · v1.2.3</sub> | Sample player for SFZ instruments, the open format behind many free pianos, drum kits and orchestral libraries. | [BSD-2-Clause](https://github.com/sfztools/sfizz-ui) | 📦 | — |
-| [**Stochas**](https://stochas.org/)<br><sub>Surge Synth Team · creative · v1.4.0</sub> | Probability-driven step sequencer that sends MIDI to other instruments, for evolving patterns that never quite repeat. | [GPL-3.0](https://github.com/surge-synthesizer/stochas) | ⏳ | ⏳ |
-| [**Surge XT**](https://surge-synthesizer.github.io/)<br><sub>Surge Synth Team · synth · v1.3.4</sub> | Deep hybrid synth with wavetable, FM, sample and virtual-analog oscillators, two filter units per voice and a large effects rack. | [GPL-3.0](https://github.com/surge-synthesizer/surge) | ⏳ | ⏳ |
+| [**Stochas**](https://stochas.org/)<br><sub>Surge Synth Team · creative · v1.4.0</sub> | Probability-driven step sequencer that sends MIDI to other instruments, for evolving patterns that never quite repeat. | [GPL-3.0](https://github.com/surge-synthesizer/stochas) | ⚠️ | ❌ |
+| [**Surge XT**](https://surge-synthesizer.github.io/)<br><sub>Surge Synth Team · synth · v1.3.4</sub> | Deep hybrid synth with wavetable, FM, sample and virtual-analog oscillators, two filter units per voice and a large effects rack. | [GPL-3.0](https://github.com/surge-synthesizer/surge) | ✅ | ❌ |
 
 ### Effects
 
 | Plugin | What it is | License | Windows | Linux |
 |---|---|---|:-:|:-:|
-| [**AIDA-X**](https://github.com/AidaDSP/AIDA-X)<br><sub>Aida DSP · amp-sim · v1.1.0</sub> | Neural amp and pedal model player with cabinet impulse responses; load community AIDA-X/NAM-style captures of real gear. | [GPL-3.0](https://github.com/AidaDSP/AIDA-X) | ⏳ | ⏳ |
+| [**AIDA-X**](https://github.com/AidaDSP/AIDA-X)<br><sub>Aida DSP · amp-sim · v1.1.0</sub> | Neural amp and pedal model player with cabinet impulse responses; load community AIDA-X/NAM-style captures of real gear. | [GPL-3.0](https://github.com/AidaDSP/AIDA-X) | ❌ | ✅ |
 | [**BYOD**](https://chowdsp.com/products.html)<br><sub>Chowdhury DSP · amp-sim · v1.3.0</sub> | Build-your-own guitar distortion: wire drives, amps, tone stacks, cabinets and utilities into a pedalboard graph. | [GPL-3.0](https://github.com/Chowdhury-DSP/BYOD) | 📦 | 📦 |
 | [**CHOW Tape Model**](https://chowdsp.com/products.html)<br><sub>Chowdhury DSP · distortion · v2.11.4</sub> | Physical model of a reel-to-reel tape machine: hysteresis saturation, wow and flutter, loss and degradation. | [GPL-3.0](https://github.com/jatinchowdhury18/AnalogTapeModel) | 📦 | 📦 |
-| [**Dragonfly Reverb**](https://michaelwillis.github.io/dragonfly-reverb/)<br><sub>Michael Willis · reverb · v3.2.10</sub> | Four algorithmic reverbs (hall, room, plate, early reflections) with musical defaults and a low CPU cost. | [GPL-3.0](https://github.com/michaelwillis/dragonfly-reverb) | ⏳ | ⏳ |
-| [**FILT-R**](https://github.com/tiagolr/filtr)<br><sub>tiagolr · filter · v1.3.0</sub> | Filter whose cutoff follows a drawn envelope, tempo-synced or triggered by audio or MIDI, for rhythmic sweeps and wobbles. | [AGPL-3.0](https://github.com/tiagolr/filtr) | ⏳ | ⏳ |
-| [**Gate-12**](https://github.com/tiagolr/gate12)<br><sub>tiagolr · modulation · v1.3.3</sub> | Trance gate and volume shaper with drawable envelopes, twelve switchable patterns and MIDI or audio triggering. | [GPL-3.0](https://github.com/tiagolr/gate12) | ⏳ | ⏳ |
-| [**REEV-R**](https://github.com/tiagolr/reevr)<br><sub>tiagolr · reverb · v1.4.0</sub> | Convolution reverb with drawable pre- and post-envelopes, for gated, swelling or ducked spaces locked to the beat. | [GPL-3.0](https://github.com/tiagolr/reevr) | ⏳ | ⏳ |
-| [**TIME-12**](https://github.com/tiagolr/time12)<br><sub>tiagolr · delay · v1.2.3</sub> | Delay whose time is modulated by a drawn envelope, for tape-stop, stutter, pitch-bend and reverse-style effects in sync. | [GPL-3.0](https://github.com/tiagolr/time12) | ⏳ | ⏳ |
-| [**Wolf Shaper**](https://github.com/wolf-plugins/wolf-shaper)<br><sub>Wolf Plugins · distortion · v1.0.2</sub> | Waveshaper where you draw the transfer curve yourself with spline points, from gentle saturation to hard folding. | [GPL-3.0](https://github.com/wolf-plugins/wolf-shaper) | ⏳ | ⏳ |
+| [**Dragonfly Reverb**](https://michaelwillis.github.io/dragonfly-reverb/)<br><sub>Michael Willis · reverb · v3.2.10</sub> | Four algorithmic reverbs (hall, room, plate, early reflections) with musical defaults and a low CPU cost. | [GPL-3.0](https://github.com/michaelwillis/dragonfly-reverb) | ✅ | ✅ |
+| [**FILT-R**](https://github.com/tiagolr/filtr)<br><sub>tiagolr · filter · v1.3.0</sub> | Filter whose cutoff follows a drawn envelope, tempo-synced or triggered by audio or MIDI, for rhythmic sweeps and wobbles. | [AGPL-3.0](https://github.com/tiagolr/filtr) | ❌ | ❌ |
+| [**Gate-12**](https://github.com/tiagolr/gate12)<br><sub>tiagolr · modulation · v1.3.3</sub> | Trance gate and volume shaper with drawable envelopes, twelve switchable patterns and MIDI or audio triggering. | [GPL-3.0](https://github.com/tiagolr/gate12) | ❌ | ❌ |
+| [**REEV-R**](https://github.com/tiagolr/reevr)<br><sub>tiagolr · reverb · v1.4.0</sub> | Convolution reverb with drawable pre- and post-envelopes, for gated, swelling or ducked spaces locked to the beat. | [GPL-3.0](https://github.com/tiagolr/reevr) | ❌ | ❌ |
+| [**TIME-12**](https://github.com/tiagolr/time12)<br><sub>tiagolr · delay · v1.2.3</sub> | Delay whose time is modulated by a drawn envelope, for tape-stop, stutter, pitch-bend and reverse-style effects in sync. | [GPL-3.0](https://github.com/tiagolr/time12) | ❌ | ❌ |
+| [**Wolf Shaper**](https://github.com/wolf-plugins/wolf-shaper)<br><sub>Wolf Plugins · distortion · v1.0.2</sub> | Waveshaper where you draw the transfer curve yourself with spline points, from gentle saturation to hard folding. | [GPL-3.0](https://github.com/wolf-plugins/wolf-shaper) | ✅ | ✅ |
 
 ### Bundles
 
 | Plugin | What it is | License | Windows | Linux |
 |---|---|---|:-:|:-:|
-| [**Airwindows Consolidated**](https://www.airwindows.com/)<br><sub>Chris Johnson, packaged by Paul Walker · suite · v2026-12-06</sub> | Every Airwindows processor (hundreds of saturators, consoles, reverbs, EQs and oddities) behind one browsable plugin. | [MIT](https://github.com/baconpaul/airwin2rack) | ⏳ | ⏳ |
+| [**Airwindows Consolidated**](https://www.airwindows.com/)<br><sub>Chris Johnson, packaged by Paul Walker · suite · v2026-12-06</sub> | Every Airwindows processor (hundreds of saturators, consoles, reverbs, EQs and oddities) behind one browsable plugin. | [MIT](https://github.com/baconpaul/airwin2rack) | ✅ | ❌ |
 | [**Cardinal**](https://cardinal.kx.studio/)<br><sub>DISTRHO · modular · v26.02</sub> | Self-contained modular rack based on VCV Rack with over a thousand open-source modules, as an instrument or an effect. | [GPL-3.0](https://github.com/DISTRHO/Cardinal) | 📦 | 📦 |
-| [**ZamAudio Plugins**](https://www.zamaudio.com/)<br><sub>Damien Zammit · suite · v4.5</sub> | Mixing and mastering collection: compressors, multiband dynamics, a tube saturator, graphic and parametric EQs, a delay and more. | [GPL-2.0](https://github.com/zamaudio/zam-plugins) | ⏳ | ⏳ |
+| [**ZamAudio Plugins**](https://www.zamaudio.com/)<br><sub>Damien Zammit · suite · v4.5</sub> | Mixing and mastering collection: compressors, multiband dynamics, a tube saturator, graphic and parametric EQs, a delay and more. | [GPL-2.0](https://github.com/zamaudio/zam-plugins) | ❌ | ❌ |
 
 <!-- catalog:end -->
 

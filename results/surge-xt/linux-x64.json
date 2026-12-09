@@ -1,0 +1,78 @@
+{
+  "arch": "x86_64",
+  "checks": [
+    {
+      "check": "scan",
+      "detail": "2 class(es) in 162 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "instantiate",
+      "detail": "2 of 2 class(es) loaded; slowest 62 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "audio",
+      "detail": "finite output, peak 0.76, 0.7% of one core at 48 kHz/512",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "rates",
+      "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "state",
+      "detail": "50263 bytes; 2855 parameters restore",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "editor",
+      "detail": "the plugin crashed during `editor` (exit status: 1)",
+      "ok": false,
+      "warn": false
+    }
+  ],
+  "classes": [
+    {
+      "category": "Instrument|Synth",
+      "cid": "ABCDEF019182FAEB566D624153675854",
+      "file": "Surge XT.vst3",
+      "kind": "instrument",
+      "name": "Surge XT",
+      "vendor": "Surge Synth Team"
+    },
+    {
+      "category": "Fx",
+      "cid": "ABCDEF019182FAEB566D624153465854",
+      "file": "Surge XT Effects.vst3",
+      "kind": "effect",
+      "name": "Surge XT Effects",
+      "vendor": "Surge Synth Team"
+    }
+  ],
+  "metrics": {
+    "block_us_max": 597.2,
+    "block_us_mean": 69.8,
+    "classes": 2,
+    "cpu_pct": 0.7,
+    "instantiate_ms": 62.1,
+    "output_peak": 0.758,
+    "params": 2855,
+    "scan_ms": 162.5,
+    "state_bytes": 50263
+  },
+  "os": "linux",
+  "seconds": 0.6,
+  "status": "fails",
+  "synkopa": "0.9.50",
+  "tool": "synkopa-plugin-check",
+  "version": "1.3.4",
+  "date": "2026-12-09",
+  "platform": "linux-x64"
+}

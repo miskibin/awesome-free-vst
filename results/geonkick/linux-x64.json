@@ -1,0 +1,27 @@
+{
+  "arch": "x86_64",
+  "checks": [
+    {
+      "check": "scan",
+      "detail": "no stereo VST3 effect or instrument found (mono-only, surround-only or not a VST3)",
+      "ok": false,
+      "warn": false
+    },
+    {
+      "check": "teardown",
+      "detail": "closed and unloaded cleanly",
+      "ok": true,
+      "warn": false
+    }
+  ],
+  "classes": null,
+  "metrics": {},
+  "os": "linux",
+  "seconds": 0.2,
+  "status": "fails",
+  "synkopa": "0.9.50",
+  "tool": "synkopa-plugin-check",
+  "version": "3.9.1",
+  "date": "2026-12-09",
+  "platform": "linux-x64"
+}
