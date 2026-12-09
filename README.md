@@ -42,7 +42,7 @@ plugins that turn out to need an account. This list is a machine-checked catalog
 ## Plugins
 
 <!-- catalog:start -->
-_40 plugins · 40 open source · 26 verified working in Synkopa_
+_41 plugins · 40 open source · 26 verified working in Synkopa_
 
 ### Instruments
 
@@ -83,11 +83,12 @@ _40 plugins · 40 open source · 26 verified working in Synkopa_
 | [**s(M)exoscope**](https://audiodev.blog/smexoscope/)<br><sub>Matthijs Hollemans · analyzer · v1.0.2 · ★ 86</sub> | Modern rebuild of the classic s(M)exoscope oscilloscope, with triggering and freeze for inspecting waveforms in detail. | [GPL-3.0](https://github.com/hollance/sMexoscope) | ✅ | ✅ |
 | [**TIME-12**](https://github.com/tiagolr/time12)<br><sub>tiagolr · delay · v1.2.3 · ★ 322</sub> | Delay whose time is modulated by a drawn envelope, for tape-stop, stutter, pitch-bend and reverse-style effects in sync. | [GPL-3.0](https://github.com/tiagolr/time12) | ✅ | ✅ |
 | [**Unravel**](https://github.com/themightyzq/unravel-vst)<br><sub>themightyzq · creative · v1.7.0 · ★ 20</sub> | Splits audio live into tonal, transient and noise streams that you rebalance, like a real-time spectral deconstruct tool. | [GPL-3.0](https://github.com/themightyzq/unravel-vst) | ✅ | ✅ |
+| [**Voxengo SPAN**](https://www.voxengo.com/product/span/)<br><sub>Voxengo · analyzer · v3.24</sub> | Real-time spectrum analyzer with adjustable FFT size, slope, peak hold and multi-channel views, a mixing-bus staple. | freeware | 📦 | — |
 | [**WarpCore**](https://manaswolrd.github.io/index.html#warpcore)<br><sub>ManasWolrd · creative · v0.0.12 · ★ 73</sub> | Multiband spectral inversion effect in the style of PiWarp and Wormhole, for robotic voices and inverted harmonies. | [GPL-3.0](https://github.com/ManasWolrd/WarpCore) | ✅ | ✅ |
 | [**WetDelay**](https://wetvst.com/wetdelay/)<br><sub>yonie · delay · v1.4.1 · ★ 43</sub> | 1980s studio-rack stereo delay with six fixed times, tap tempo, channel crosstalk and a 12-bit, 24 kHz signal path. | [MIT](https://github.com/yonie/WetDelay) | ✅ | ✅ |
 | [**WetReverb**](https://wetvst.com/wetreverb/)<br><sub>yonie · reverb · v1.3.1 · ★ 39</sub> | 1980s rack-style digital reverb with five programs, a 24 kHz internal rate and 12-bit quantisation for a grainy vintage tail. | [MIT](https://github.com/yonie/WetReverb) | ✅ | ✅ |
 | [**Wolf Shaper**](https://github.com/wolf-plugins/wolf-shaper)<br><sub>Wolf Plugins · distortion · v1.0.2 · ★ 266</sub> | Waveshaper where you draw the transfer curve yourself with spline points, from gentle saturation to hard folding. | [GPL-3.0](https://github.com/wolf-plugins/wolf-shaper) | ✅ | ✅ |
-| [**ZL Compressor**](https://zl-audio.github.io/plugins/zlcompressor/)<br><sub>ZL Audio · dynamics · v0.6.1 · ★ 243</sub> | Compressor with clean, classic, optical and vocal styles, a sidechain EQ, lookahead, oversampling and mid/side modes. | [AGPL-3.0](https://github.com/ZL-Audio/ZLCompressor) | 📦 | ✅ |
+| [**ZL Compressor**](https://zl-audio.github.io/plugins/zlcompressor/)<br><sub>ZL Audio · dynamics · v0.6.1 · ★ 244</sub> | Compressor with clean, classic, optical and vocal styles, a sidechain EQ, lookahead, oversampling and mid/side modes. | [AGPL-3.0](https://github.com/ZL-Audio/ZLCompressor) | 📦 | ✅ |
 | [**ZL Equalizer 2**](https://zl-audio.github.io/plugins/zlequalizer2/)<br><sub>ZL Audio · eq · v1.4.2 · ★ 1.1k</sub> | Parametric and dynamic EQ with up to 24 bands, mid/side and left/right modes, sidechain, a spectrum analyzer and match EQ. | [AGPL-3.0](https://github.com/ZL-Audio/ZLEqualizer) | 📦 | ⚠️ |
 | [**ZL Splitter**](https://github.com/ZL-Audio/ZLSplitter)<br><sub>ZL Audio · utility · v0.4.0 · ★ 172</sub> | Splits a signal into left/right, mid/side, low/high, transient/steady or peak/steady parts for separate processing. | [AGPL-3.0](https://github.com/ZL-Audio/ZLSplitter) | 📦 | ⚠️ |
 

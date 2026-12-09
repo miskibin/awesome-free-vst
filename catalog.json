@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-09T18:28:02Z",
+ "generated": "2026-12-09T18:35:55Z",
  "plugins": [
   {
    "id": "aeolus",
@@ -4709,6 +4709,31 @@
    }
   },
   {
+   "id": "voxengo-span",
+   "name": "Voxengo SPAN",
+   "developer": "Voxengo",
+   "description": "Real-time spectrum analyzer with adjustable FFT size, slope, peak hold and multi-channel views, a mixing-bus staple.",
+   "kind": "effect",
+   "category": "analyzer",
+   "tags": [
+    "spectrum",
+    "fft",
+    "metering"
+   ],
+   "license": "freeware",
+   "homepage": "https://www.voxengo.com/product/span/",
+   "version": "3.24",
+   "released": "2026-04-04",
+   "downloads": {
+    "windows-x64": {
+     "type": "installer",
+     "url": "https://www.voxengo.com/files/VoxengoSPAN_324_Win32_64_VST_VST3_AAX_setup.exe"
+    }
+   },
+   "open_source": false,
+   "verified": {}
+  },
+  {
    "id": "warpcore",
    "name": "WarpCore",
    "developer": "ManasWolrd",
@@ -5580,7 +5605,7 @@
      }
     }
    },
-   "stars": 243,
+   "stars": 244,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/zl-compressor-linux-x64.png",
     "width": 608,
@@ -5696,7 +5721,7 @@
      }
     }
    },
-   "stars": 1108
+   "stars": 1109
   },
   {
    "id": "zl-splitter",
