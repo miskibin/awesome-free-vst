@@ -41,7 +41,7 @@ plugins that turn out to need an account. This list is a machine-checked catalog
 ## Plugins
 
 <!-- catalog:start -->
-_34 plugins · 34 open source · 7 verified working in Synkopa_
+_33 plugins · 33 open source · 7 verified working in Synkopa_
 
 ### Instruments
 
@@ -58,7 +58,6 @@ _34 plugins · 34 open source · 7 verified working in Synkopa_
 | [**Six Sines**](https://github.com/baconpaul/six-sines)<br><sub>Paul Walker (baconpaul) · synth · v1.2.1</sub> | Six-operator phase-modulation synth with a free routing matrix, per-operator envelopes and LFOs, and a large preset library. | [MIT](https://github.com/baconpaul/six-sines) | ⏳ | ⏳ |
 | [**Stochas**](https://stochas.org/)<br><sub>Surge Synth Team · creative · v1.4.0</sub> | Probability-driven step sequencer that sends MIDI to other instruments, for evolving patterns that never quite repeat. | [GPL-3.0](https://github.com/surge-synthesizer/stochas) | ⚠️ | ⚠️ |
 | [**Surge XT**](https://surge-synthesizer.github.io/)<br><sub>Surge Synth Team · synth · v1.3.4</sub> | Deep hybrid synth with wavetable, FM, sample and virtual-analog oscillators, two filter units per voice and a large effects rack. | [GPL-3.0](https://github.com/surge-synthesizer/surge) | ✅ | ✅ |
-| [**Unsampled Piano**](https://unsampled.mgth.fr)<br><sub>mgth · synth · v0.2.1</sub> | Physically modelled acoustic piano computed in real time from hammers, strings and soundboard, with no samples at all. | [GPL-3.0](https://github.com/mgth/unsampled-piano) | ⏳ | ⏳ |
 
 ### Effects
 
