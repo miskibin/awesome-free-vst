@@ -1,0 +1,162 @@
+{
+ "aida-x": {
+  "date": "2026-12-09",
+  "repo": "AidaDSP/AIDA-X",
+  "stars": 280
+ },
+ "airwindows-consolidated": {
+  "date": "2026-12-09",
+  "repo": "baconpaul/airwin2rack",
+  "stars": 764
+ },
+ "byod": {
+  "date": "2026-12-09",
+  "repo": "Chowdhury-DSP/BYOD",
+  "stars": 601
+ },
+ "ca-72": {
+  "date": "2026-12-09",
+  "repo": "idlefoundry/ca-72",
+  "stars": 234
+ },
+ "cardinal": {
+  "date": "2026-12-09",
+  "repo": "DISTRHO/Cardinal",
+  "stars": 3299
+ },
+ "chow-tape-model": {
+  "date": "2026-12-09",
+  "repo": "jatinchowdhury18/AnalogTapeModel",
+  "stars": 1476
+ },
+ "dexed": {
+  "date": "2026-12-09",
+  "repo": "asb2m10/dexed",
+  "stars": 3711
+ },
+ "dragonfly-reverb": {
+  "date": "2026-12-09",
+  "repo": "michaelwillis/dragonfly-reverb",
+  "stars": 1183
+ },
+ "filtr": {
+  "date": "2026-12-09",
+  "repo": "tiagolr/filtr",
+  "stars": 184
+ },
+ "fire": {
+  "date": "2026-12-09",
+  "repo": "jerryuhoo/Fire",
+  "stars": 657
+ },
+ "gate12": {
+  "date": "2026-12-09",
+  "repo": "tiagolr/gate12",
+  "stars": 333
+ },
+ "geonkick": {
+  "date": "2026-12-09",
+  "repo": "Geonkick-Synthesizer/geonkick",
+  "stars": 203
+ },
+ "jc303": {
+  "date": "2026-12-09",
+  "repo": "midilab/jc303",
+  "stars": 325
+ },
+ "ob-xf": {
+  "date": "2026-12-09",
+  "repo": "surge-synthesizer/OB-Xf",
+  "stars": 548
+ },
+ "overtonium": {
+  "date": "2026-12-09",
+  "repo": "benjamindehli/overtonium",
+  "stars": 88
+ },
+ "perceptomap": {
+  "date": "2026-12-09",
+  "repo": "hqrrr/PerceptoMap",
+  "stars": 85
+ },
+ "reevr": {
+  "date": "2026-12-09",
+  "repo": "tiagolr/reevr",
+  "stars": 308
+ },
+ "ripplerx": {
+  "date": "2026-12-09",
+  "repo": "tiagolr/ripplerx",
+  "stars": 674
+ },
+ "sfizz": {
+  "date": "2026-12-09",
+  "repo": "sfztools/sfizz-ui",
+  "stars": 103
+ },
+ "six-sines": {
+  "date": "2026-12-09",
+  "repo": "baconpaul/six-sines",
+  "stars": 318
+ },
+ "smexoscope": {
+  "date": "2026-12-09",
+  "repo": "hollance/sMexoscope",
+  "stars": 86
+ },
+ "stochas": {
+  "date": "2026-12-09",
+  "repo": "surge-synthesizer/stochas",
+  "stars": 569
+ },
+ "surge-xt": {
+  "date": "2026-12-09",
+  "repo": "surge-synthesizer/surge",
+  "stars": 4212
+ },
+ "time12": {
+  "date": "2026-12-09",
+  "repo": "tiagolr/time12",
+  "stars": 322
+ },
+ "uhhyou-plugins": {
+  "date": "2026-12-09",
+  "repo": "ryukau/VSTPlugins",
+  "stars": 395
+ },
+ "unravel": {
+  "date": "2026-12-09",
+  "repo": "themightyzq/unravel-vst",
+  "stars": 20
+ },
+ "warpcore": {
+  "date": "2026-12-09",
+  "repo": "ManasWolrd/WarpCore",
+  "stars": 73
+ },
+ "wetdelay": {
+  "date": "2026-12-09",
+  "repo": "yonie/WetDelay",
+  "stars": 43
+ },
+ "wetreverb": {
+  "date": "2026-12-09",
+  "repo": "yonie/WetReverb",
+  "stars": 39
+ },
+ "wolf-shaper": {
+  "date": "2026-12-09",
+  "repo": "wolf-plugins/wolf-shaper",
+  "stars": 266
+ },
+ "zl-compressor": {
+  "date": "2026-12-09",
+  "repo": "ZL-Audio/ZLCompressor",
+  "stars": 243
+ },
+ "zl-equalizer": {
+  "date": "2026-12-09",
+  "repo": "ZL-Audio/ZLEqualizer",
+  "stars": 1108
+ }
+}

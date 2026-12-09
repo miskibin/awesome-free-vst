@@ -1,6 +1,6 @@
 # Runs every plugin through Synkopa's own VST3 host (synkopa-plugin-check) on Windows and
-# Linux, then (on main) commits the reports, the editor screenshots, catalog.json and the
-# README table.
+# Linux, then (on main) commits the reports, the editor screenshots, the GitHub star counts,
+# catalog.json and the README table.
 #
 # - pull requests: the plugins the PR adds or changes; results land in the job summary and
 #   as artifacts (forks cannot push back)
@@ -157,12 +157,16 @@ jobs:
           name: results-windows-x64
           path: .
         continue-on-error: true
+      # GitHub stars of each plugin's repository; a repository that cannot be read keeps its last count
+      - run: python3 scripts/catalog.py stars
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - run: python3 scripts/catalog.py build
       - name: Commit
         run: |
           git config user.name "awesome-free-vst bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add results screenshots catalog.json README.md
+          git add results screenshots stars.json catalog.json README.md
           git diff --cached --quiet && exit 0
           git commit -m "Update plugin check results"
           # someone may have pushed while the checks ran; results never conflict with manifests
