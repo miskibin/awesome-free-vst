@@ -89,7 +89,7 @@ jobs:
           workspaces: synkopa
           key: plugin-check
       - if: runner.os == 'Linux'
-        run: sudo apt-get update && sudo apt-get install -y xvfb pkg-config libasound2-dev libdbus-1-dev
+        run: sudo apt-get update && sudo apt-get install -y xvfb openbox pkg-config libasound2-dev libdbus-1-dev
       - name: Build synkopa-plugin-check
         run: cargo build --release -p wave-plugin-check --manifest-path synkopa/Cargo.toml
       - name: Check plugins
@@ -97,7 +97,14 @@ jobs:
         run: |
           checker="$PWD/synkopa/target/release/${{ matrix.exe }}"
           if [ "$RUNNER_OS" = "Linux" ]; then
-            xvfb-run -a -s "-screen 0 2560x1600x24" python scripts/catalog.py check ${{ needs.select.outputs.ids }} --checker "$checker" --platform ${{ matrix.platform }}
+            # a desktop has a window manager: without one, editors that look up its window
+            # properties (JUCE's _NET_WM_* atoms) hit an X error and exit
+            Xvfb :99 -screen 0 2560x1600x24 &
+            export DISPLAY=:99
+            sleep 2
+            openbox &
+            sleep 1
+            python scripts/catalog.py check ${{ needs.select.outputs.ids }} --checker "$checker" --platform ${{ matrix.platform }}
           else
             python scripts/catalog.py check ${{ needs.select.outputs.ids }} --checker "$checker" --platform ${{ matrix.platform }}
           fi
