@@ -41,7 +41,7 @@ plugins that turn out to need an account. This list is a machine-checked catalog
 ## Plugins
 
 <!-- catalog:start -->
-_33 plugins · 33 open source · 7 verified working in Synkopa_
+_32 plugins · 32 open source · 7 verified working in Synkopa_
 
 ### Instruments
 
@@ -89,7 +89,6 @@ _33 plugins · 33 open source · 7 verified working in Synkopa_
 | [**Airwindows Consolidated**](https://www.airwindows.com/)<br><sub>Chris Johnson, packaged by Paul Walker · suite · v2026-12-06</sub> | Every Airwindows processor (hundreds of saturators, consoles, reverbs, EQs and oddities) behind one browsable plugin. | [MIT](https://github.com/baconpaul/airwin2rack) | ✅ | ✅ |
 | [**Cardinal**](https://cardinal.kx.studio/)<br><sub>DISTRHO · modular · v26.02</sub> | Self-contained modular rack based on VCV Rack with over a thousand open-source modules, as an instrument or an effect. | [GPL-3.0](https://github.com/DISTRHO/Cardinal) | 📦 | 📦 |
 | [**Uhhyou Plugins**](https://ryukau.github.io/VSTPlugins/)<br><sub>Takamitsu Endo (ryukau) · suite · v0.71.0</sub> | 38 experimental synths, drum synths and effects: FDN and lattice reverbs, phasers, ring mods, cymbals, snares and a limiter. | [GPL-3.0](https://github.com/ryukau/VSTPlugins) | ⏳ | ⏳ |
-| [**ZamAudio Plugins**](https://www.zamaudio.com/)<br><sub>Damien Zammit · suite · v4.5</sub> | Mixing and mastering collection: compressors, multiband dynamics, a tube saturator, graphic and parametric EQs, a delay and more. | [GPL-2.0](https://github.com/zamaudio/zam-plugins) | ❌ | ❌ |
 
 <!-- catalog:end -->
 

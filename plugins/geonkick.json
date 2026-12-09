@@ -30,5 +30,6 @@
         "GNULinux_binaries_v3.9.1_basic/lib/vst3/Geonkick.vst3"
       ]
     }
-  }
+  },
+  "notes": "On Linux it needs libsndfile (the libsndfile1 package), which most desktop distributions already have."
 }
