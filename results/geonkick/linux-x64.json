@@ -3,8 +3,44 @@
   "checks": [
     {
       "check": "scan",
-      "detail": "no stereo VST3 effect or instrument found (mono-only, surround-only or not a VST3)",
-      "ok": false,
+      "detail": "1 class(es) in 21 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "instantiate",
+      "detail": "1 of 1 class(es) loaded; slowest 44 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "audio",
+      "detail": "finite output, peak 0.66, 0.1% of one core at 48 kHz/512",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "rates",
+      "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "state",
+      "detail": "10047 bytes; 0 parameters restore",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "editor",
+      "detail": "opened in 44 ms and stays open",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "screenshot",
+      "detail": "940x720",
+      "ok": true,
       "warn": false
     },
     {
@@ -14,12 +50,36 @@
       "warn": false
     }
   ],
-  "classes": null,
-  "metrics": {},
+  "classes": [
+    {
+      "category": "Instrument|Synth",
+      "cid": "E2CC953290E863F06405E13924E34B24",
+      "file": "Geonkick.vst3",
+      "kind": "instrument",
+      "name": "Geonkick",
+      "vendor": ""
+    }
+  ],
+  "metrics": {
+    "block_us_max": 51.3,
+    "block_us_mean": 11.3,
+    "classes": 1,
+    "cpu_pct": 0.1,
+    "editor_open_ms": 44.2,
+    "instantiate_ms": 44.3,
+    "output_peak": 0.662,
+    "params": 0,
+    "scan_ms": 20.9,
+    "state_bytes": 10047,
+    "window_size": [
+      940,
+      720
+    ]
+  },
   "os": "linux",
-  "screenshot": false,
-  "seconds": 0.2,
-  "status": "fails",
+  "screenshot": true,
+  "seconds": 3.9,
+  "status": "works",
   "synkopa": "0.9.50",
   "tool": "synkopa-plugin-check",
   "version": "3.9.1",

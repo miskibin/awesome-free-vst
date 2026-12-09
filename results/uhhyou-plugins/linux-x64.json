@@ -1,0 +1,384 @@
+{
+  "arch": "x86_64",
+  "checks": [
+    {
+      "check": "scan",
+      "detail": "38 class(es) in 796 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "instantiate",
+      "detail": "4 of 38 class(es) loaded; slowest 184 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "audio",
+      "detail": "finite output, peak 0.50, 1.3% of one core at 48 kHz/512",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "rates",
+      "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "state",
+      "detail": "12432 bytes; 8 changed parameters (of 1564) restore",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "editor",
+      "detail": "opened in 6 ms and stays open",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "screenshot",
+      "detail": "970x745",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "teardown",
+      "detail": "closed and unloaded cleanly",
+      "ok": true,
+      "warn": false
+    }
+  ],
+  "classes": [
+    {
+      "category": "Instrument|Synth",
+      "cid": "F99D3FCFF4E74CC4AD4B756B082C81A2",
+      "file": "ClangCymbal.vst3",
+      "kind": "instrument",
+      "name": "ClangCymbal",
+      "vendor": ""
+    },
+    {
+      "category": "Instrument|Synth",
+      "cid": "31D71DE1C3754F49BAC9E1EE064D3A8C",
+      "file": "ClangSynth.vst3",
+      "kind": "instrument",
+      "name": "ClangSynth",
+      "vendor": ""
+    },
+    {
+      "category": "Instrument|Synth",
+      "cid": "10435C85B1B54FD9ACE981C7E46B02FF",
+      "file": "CollidingCombSynth.vst3",
+      "kind": "instrument",
+      "name": "CollidingCombSynth",
+      "vendor": ""
+    },
+    {
+      "category": "Instrument|Synth",
+      "cid": "461BCB96D5AC4E5495E341686C5E952A",
+      "file": "CubicPadSynth.vst3",
+      "kind": "instrument",
+      "name": "CubicPadSynth",
+      "vendor": ""
+    },
+    {
+      "category": "Fx|Instrument",
+      "cid": "58A4DB52D9B74A1285AF5C8DAB9F9423",
+      "file": "DoubleLoopCymbal.vst3",
+      "kind": "instrument",
+      "name": "DoubleLoopCymbal",
+      "vendor": ""
+    },
+    {
+      "category": "Instrument|Synth",
+      "cid": "48168B5EC1334AE88E05BFC822474464",
+      "file": "EnvelopedSine.vst3",
+      "kind": "instrument",
+      "name": "EnvelopedSine",
+      "vendor": ""
+    },
+    {
+      "category": "Fx|Instrument",
+      "cid": "1F217F2CE23F4BF4A2716CAE41B5AE4D",
+      "file": "FDNCymbal.vst3",
+      "kind": "instrument",
+      "name": "FDNCymbal0.2",
+      "vendor": ""
+    },
+    {
+      "category": "Fx|Instrument",
+      "cid": "97B971DA2A0E4E0B9B3F1278DC9BFB60",
+      "file": "GenericDrum.vst3",
+      "kind": "instrument",
+      "name": "GenericDrum",
+      "vendor": ""
+    },
+    {
+      "category": "Instrument|Synth",
+      "cid": "53ED357F43D84B9A921DBD16AA763670",
+      "file": "GlitchSprinkler.vst3",
+      "kind": "instrument",
+      "name": "GlitchSprinkler",
+      "vendor": ""
+    },
+    {
+      "category": "Instrument|Synth",
+      "cid": "17E56F33963943F6AB265180357446E6",
+      "file": "IterativeSinCluster.vst3",
+      "kind": "instrument",
+      "name": "IterativeSinCluster",
+      "vendor": ""
+    },
+    {
+      "category": "Instrument|Synth",
+      "cid": "DBA003596849493B913464191F2E1909",
+      "file": "LightPadSynth.vst3",
+      "kind": "instrument",
+      "name": "LightPadSynth",
+      "vendor": ""
+    },
+    {
+      "category": "Instrument|Synth",
+      "cid": "8CEAB2D991E3419480C077FFD3840FC4",
+      "file": "MaybeSnare.vst3",
+      "kind": "instrument",
+      "name": "MaybeSnare",
+      "vendor": ""
+    },
+    {
+      "category": "Instrument|Synth",
+      "cid": "6A672DC1E57A4D6FA81A49F09916B435",
+      "file": "MembraneSynth.vst3",
+      "kind": "instrument",
+      "name": "MembraneSynth",
+      "vendor": ""
+    },
+    {
+      "category": "Instrument|Synth",
+      "cid": "4377ACAE737A45A89B64BA13A7C5E0B7",
+      "file": "SyncSawSynth.vst3",
+      "kind": "instrument",
+      "name": "SyncSawSynth",
+      "vendor": ""
+    },
+    {
+      "category": "Instrument|Synth",
+      "cid": "A2A458AD3697430F9CF48840E3E721EF",
+      "file": "TrapezoidSynth.vst3",
+      "kind": "instrument",
+      "name": "TrapezoidSynth",
+      "vendor": ""
+    },
+    {
+      "category": "Instrument|Synth",
+      "cid": "7AFF243DA6854F108378D9C0CBF71B07",
+      "file": "UltraSynth.vst3",
+      "kind": "instrument",
+      "name": "UltraSynth",
+      "vendor": ""
+    },
+    {
+      "category": "Fx|Instrument",
+      "cid": "1EEBAD0DF81247A2AA6E27D75E111DC5",
+      "file": "WaveCymbal.vst3",
+      "kind": "instrument",
+      "name": "WaveCymbal",
+      "vendor": ""
+    },
+    {
+      "category": "Fx|Modulation",
+      "cid": "3DC7F14DE69E479C9BF0970D84AB5A64",
+      "file": "AccumulativeRingMod.vst3",
+      "kind": "effect",
+      "name": "AccumulativeRingMod",
+      "vendor": ""
+    },
+    {
+      "category": "Fx|Dynamics",
+      "cid": "95E38C055A274CE993E19AAA5AFF95F5",
+      "file": "BasicLimiter.vst3",
+      "kind": "effect",
+      "name": "BasicLimiter",
+      "vendor": ""
+    },
+    {
+      "category": "Fx|Dynamics",
+      "cid": "AB6D22F67C2A4ADABCFDAF958D3CFA57",
+      "file": "BasicLimiterAutoMake.vst3",
+      "kind": "effect",
+      "name": "BasicLimiterAutoMake",
+      "vendor": ""
+    },
+    {
+      "category": "Fx|Distortion",
+      "cid": "A7607B7290954E38948B9E3D1166F37D",
+      "file": "CombDistortion.vst3",
+      "kind": "effect",
+      "name": "CombDistortion",
+      "vendor": ""
+    },
+    {
+      "category": "Fx|Modulation",
+      "cid": "77E2CA3A7DAE459493555B97B33EBAEA",
+      "file": "EsPhaser.vst3",
+      "kind": "effect",
+      "name": "EsPhaser",
+      "vendor": ""
+    },
+    {
+      "category": "Fx|Reverb",
+      "cid": "C880D61A8F9A443D9612BA79E69A87C3",
+      "file": "FDN64Reverb.vst3",
+      "kind": "effect",
+      "name": "FDN64Reverb",
+      "vendor": ""
+    },
+    {
+      "category": "Fx|Modulation",
+      "cid": "4D7FB2ABCB564068ACF603D40A2A08B6",
+      "file": "FeedbackPhaser.vst3",
+      "kind": "effect",
+      "name": "FeedbackPhaser",
+      "vendor": ""
+    },
+    {
+      "category": "Fx|Reverb",
+      "cid": "FADE6289F4AC4CF79CDB02E8960CEA79",
+      "file": "L3Reverb.vst3",
+      "kind": "effect",
+      "name": "L3Reverb",
+      "vendor": ""
+    },
+    {
+      "category": "Fx|Reverb",
+      "cid": "43676AEFBB814CD68B399AC3BF5DB320",
+      "file": "L4Reverb.vst3",
+      "kind": "effect",
+      "name": "L4Reverb",
+      "vendor": ""
+    },
+    {
+      "category": "Fx|Reverb",
+      "cid": "5B81B24DE43E478FAC8538C43D0550D2",
+      "file": "LatticeReverb.vst3",
+      "kind": "effect",
+      "name": "LatticeReverb",
+      "vendor": ""
+    },
+    {
+      "category": "Fx|Modulation",
+      "cid": "699672A8A75841CB88537D6EC17B6931",
+      "file": "LongPhaser.vst3",
+      "kind": "effect",
+      "name": "LongPhaser",
+      "vendor": ""
+    },
+    {
+      "category": "Fx|EQ",
+      "cid": "6DC19649B15244BB8CCAD8CD71F629E9",
+      "file": "MiniCliffEQ.vst3",
+      "kind": "effect",
+      "name": "MiniCliffEQ",
+      "vendor": ""
+    },
+    {
+      "category": "Fx|Delay",
+      "cid": "2F26E910CB5446A48EEC8E38AB36F890",
+      "file": "NarrowingDelay.vst3",
+      "kind": "effect",
+      "name": "NarrowingDelay",
+      "vendor": ""
+    },
+    {
+      "category": "Fx|Modulation",
+      "cid": "B80CFC48698A4016852D7818310D7DA3",
+      "file": "OrdinaryPhaser.vst3",
+      "kind": "effect",
+      "name": "OrdinaryPhaser",
+      "vendor": ""
+    },
+    {
+      "category": "Fx|Delay",
+      "cid": "885129EAFB1F40189877B912E7F740AF",
+      "file": "ParallelComb.vst3",
+      "kind": "effect",
+      "name": "ParallelComb",
+      "vendor": ""
+    },
+    {
+      "category": "Fx|Pitch Shift",
+      "cid": "42D5E208A916474AB45B302C62BC1650",
+      "file": "ParallelDetune.vst3",
+      "kind": "effect",
+      "name": "ParallelDetune",
+      "vendor": ""
+    },
+    {
+      "category": "Fx|Pitch Shift",
+      "cid": "14087F0853BA4C4FA6C9391088BF809B",
+      "file": "PitchShiftDelay.vst3",
+      "kind": "effect",
+      "name": "PitchShiftDelay",
+      "vendor": ""
+    },
+    {
+      "category": "Fx|Dynamics",
+      "cid": "48B91321E75349B58459491CBD923DB8",
+      "file": "RingModSpacer.vst3",
+      "kind": "effect",
+      "name": "RingModSpacer",
+      "vendor": ""
+    },
+    {
+      "category": "Fx|Delay",
+      "cid": "CD3D8D67AE6E4322B39DDDC0CA4C35A1",
+      "file": "SevenDelay.vst3",
+      "kind": "effect",
+      "name": "SevenDelay",
+      "vendor": ""
+    },
+    {
+      "category": "Fx|Modulation",
+      "cid": "7F624680B9F84549B086166F2C3061CA",
+      "file": "SpectralPhaser.vst3",
+      "kind": "effect",
+      "name": "SpectralPhaser",
+      "vendor": ""
+    },
+    {
+      "category": "Fx|Distortion",
+      "cid": "67F7662C470F47ADAF877B5C06B39ED5",
+      "file": "UltrasonicRingMod.vst3",
+      "kind": "effect",
+      "name": "UltrasonicRingMod",
+      "vendor": ""
+    }
+  ],
+  "metrics": {
+    "block_us_max": 316.5,
+    "block_us_mean": 142.1,
+    "classes": 38,
+    "cpu_pct": 1.3,
+    "editor_open_ms": 5.9,
+    "instantiate_ms": 21.6,
+    "output_peak": 0.5,
+    "params": 1564,
+    "scan_ms": 796.2,
+    "state_bytes": 12432,
+    "window_size": [
+      970,
+      745
+    ]
+  },
+  "os": "linux",
+  "screenshot": true,
+  "seconds": 6.3,
+  "status": "works",
+  "synkopa": "0.9.50",
+  "tool": "synkopa-plugin-check",
+  "version": "0.71.0",
+  "date": "2026-12-09",
+  "platform": "linux-x64"
+}

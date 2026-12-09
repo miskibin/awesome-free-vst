@@ -3,19 +3,19 @@
   "checks": [
     {
       "check": "scan",
-      "detail": "1 class(es) in 21 ms",
+      "detail": "1 class(es) in 31 ms",
       "ok": true,
       "warn": false
     },
     {
       "check": "instantiate",
-      "detail": "1 of 1 class(es) loaded; slowest 19 ms",
+      "detail": "1 of 1 class(es) loaded; slowest 18 ms",
       "ok": true,
       "warn": false
     },
     {
       "check": "audio",
-      "detail": "finite output, peak 0.54, 1.7% of one core at 48 kHz/512",
+      "detail": "finite output, peak 0.54, 1.5% of one core at 48 kHz/512",
       "ok": true,
       "warn": false
     },
@@ -33,7 +33,7 @@
     },
     {
       "check": "editor",
-      "detail": "opened in 2130 ms and stays open",
+      "detail": "opened in 1130 ms and stays open",
       "ok": true,
       "warn": false
     },
@@ -61,15 +61,15 @@
     }
   ],
   "metrics": {
-    "block_us_max": 230.9,
-    "block_us_mean": 184.8,
+    "block_us_max": 187.1,
+    "block_us_mean": 165.2,
     "classes": 1,
-    "cpu_pct": 1.7,
-    "editor_open_ms": 2129.8,
-    "instantiate_ms": 19.3,
+    "cpu_pct": 1.5,
+    "editor_open_ms": 1130.5,
+    "instantiate_ms": 17.9,
     "output_peak": 0.537,
     "params": 21,
-    "scan_ms": 20.8,
+    "scan_ms": 31.0,
     "state_bytes": 429,
     "window_size": [
       940,
@@ -78,7 +78,7 @@
   },
   "os": "linux",
   "screenshot": true,
-  "seconds": 5.7,
+  "seconds": 5.0,
   "status": "works",
   "synkopa": "0.9.50",
   "tool": "synkopa-plugin-check",

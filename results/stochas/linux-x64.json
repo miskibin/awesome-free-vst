@@ -33,7 +33,7 @@
     },
     {
       "check": "editor",
-      "detail": "opened in 148 ms and stays open",
+      "detail": "opened in 137 ms and stays open",
       "ok": true,
       "warn": false
     },
@@ -61,15 +61,15 @@
     }
   ],
   "metrics": {
-    "block_us_max": 2.5,
-    "block_us_mean": 0.6,
+    "block_us_max": 3.6,
+    "block_us_mean": 0.8,
     "classes": 1,
     "cpu_pct": 0.0,
-    "editor_open_ms": 147.8,
-    "instantiate_ms": 12.5,
+    "editor_open_ms": 137.3,
+    "instantiate_ms": 12.6,
     "output_peak": 0.0,
     "params": 2136,
-    "scan_ms": 20.9,
+    "scan_ms": 20.8,
     "state_bytes": 19357,
     "window_size": [
       872,
@@ -78,7 +78,7 @@
   },
   "os": "linux",
   "screenshot": true,
-  "seconds": 3.9,
+  "seconds": 4.1,
   "status": "issues",
   "synkopa": "0.9.50",
   "tool": "synkopa-plugin-check",

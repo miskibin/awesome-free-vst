@@ -15,7 +15,7 @@
     },
     {
       "check": "audio",
-      "detail": "finite output, peak 0.00, 0.5% of one core at 48 kHz/512",
+      "detail": "finite output, peak 0.00, 0.4% of one core at 48 kHz/512",
       "ok": true,
       "warn": false
     },
@@ -33,8 +33,20 @@
     },
     {
       "check": "editor",
-      "detail": "the plugin crashed during `editor` (exit code: 0xc0000005)",
-      "ok": false,
+      "detail": "opened in 103 ms and stays open",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "screenshot",
+      "detail": "656x688",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "teardown",
+      "detail": "closed and unloaded cleanly",
+      "ok": true,
       "warn": false
     }
   ],
@@ -49,20 +61,25 @@
     }
   ],
   "metrics": {
-    "block_us_max": 73.6,
-    "block_us_mean": 55.1,
+    "block_us_max": 86.3,
+    "block_us_mean": 47.9,
     "classes": 1,
-    "cpu_pct": 0.5,
-    "instantiate_ms": 14.9,
+    "cpu_pct": 0.4,
+    "editor_open_ms": 103.4,
+    "instantiate_ms": 15.1,
     "output_peak": 0.004,
     "params": 2110,
-    "scan_ms": 66.9,
-    "state_bytes": 2000
+    "scan_ms": 66.8,
+    "state_bytes": 2000,
+    "window_size": [
+      656,
+      688
+    ]
   },
   "os": "windows",
-  "screenshot": false,
-  "seconds": 0.3,
-  "status": "fails",
+  "screenshot": true,
+  "seconds": 4.4,
+  "status": "works",
   "synkopa": "0.9.50",
   "tool": "synkopa-plugin-check",
   "version": "1.3.3",

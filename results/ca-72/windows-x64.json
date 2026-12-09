@@ -1,0 +1,88 @@
+{
+  "arch": "x86_64",
+  "checks": [
+    {
+      "check": "scan",
+      "detail": "1 class(es) in 169 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "instantiate",
+      "detail": "1 of 1 class(es) loaded; slowest 2187 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "audio",
+      "detail": "finite output, peak 0.32, 3.2% of one core at 48 kHz/512",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "rates",
+      "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "state",
+      "detail": "4771 bytes; 8 changed parameters (of 158) restore",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "editor",
+      "detail": "opened in 463 ms and stays open",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "screenshot",
+      "detail": "860x521",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "teardown",
+      "detail": "closed and unloaded cleanly",
+      "ok": true,
+      "warn": false
+    }
+  ],
+  "classes": [
+    {
+      "category": "Instrument|Synth",
+      "cid": "656C64496F466E756472794341373221",
+      "file": "CA-72.vst3",
+      "kind": "instrument",
+      "name": "CA-72",
+      "vendor": "Idle Foundry"
+    }
+  ],
+  "metrics": {
+    "block_us_max": 403.1,
+    "block_us_mean": 341.3,
+    "classes": 1,
+    "cpu_pct": 3.2,
+    "editor_open_ms": 462.6,
+    "instantiate_ms": 2187.1,
+    "output_peak": 0.317,
+    "params": 158,
+    "scan_ms": 169.1,
+    "state_bytes": 4771,
+    "window_size": [
+      860,
+      521
+    ]
+  },
+  "os": "windows",
+  "screenshot": true,
+  "seconds": 7.5,
+  "status": "works",
+  "synkopa": "0.9.50",
+  "tool": "synkopa-plugin-check",
+  "version": "0.3.2",
+  "date": "2026-12-09",
+  "platform": "windows-x64"
+}

@@ -1,0 +1,88 @@
+{
+  "arch": "x86_64",
+  "checks": [
+    {
+      "check": "scan",
+      "detail": "1 class(es) in 67 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "instantiate",
+      "detail": "1 of 1 class(es) loaded; slowest 10 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "audio",
+      "detail": "finite output, peak 0.35, 0.1% of one core at 48 kHz/512",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "rates",
+      "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "state",
+      "detail": "300 bytes; 1 parameters restore",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "editor",
+      "detail": "opened in 89 ms and stays open",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "screenshot",
+      "detail": "825x330",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "teardown",
+      "detail": "closed and unloaded cleanly",
+      "ok": true,
+      "warn": false
+    }
+  ],
+  "classes": [
+    {
+      "category": "Fx",
+      "cid": "50545356666A736A286D2965786F7363",
+      "file": "sMexoscope.vst3",
+      "kind": "effect",
+      "name": "s(M)exoscope",
+      "vendor": "Smartelectronix"
+    }
+  ],
+  "metrics": {
+    "block_us_max": 29.3,
+    "block_us_mean": 12.0,
+    "classes": 1,
+    "cpu_pct": 0.1,
+    "editor_open_ms": 88.7,
+    "instantiate_ms": 9.7,
+    "output_peak": 0.35,
+    "params": 1,
+    "scan_ms": 66.8,
+    "state_bytes": 300,
+    "window_size": [
+      825,
+      330
+    ]
+  },
+  "os": "windows",
+  "screenshot": true,
+  "seconds": 4.3,
+  "status": "works",
+  "synkopa": "0.9.50",
+  "tool": "synkopa-plugin-check",
+  "version": "1.0.2",
+  "date": "2026-12-09",
+  "platform": "windows-x64"
+}

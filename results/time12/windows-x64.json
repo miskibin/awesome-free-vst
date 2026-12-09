@@ -3,7 +3,7 @@
   "checks": [
     {
       "check": "scan",
-      "detail": "1 class(es) in 66 ms",
+      "detail": "1 class(es) in 68 ms",
       "ok": true,
       "warn": false
     },
@@ -33,8 +33,20 @@
     },
     {
       "check": "editor",
-      "detail": "the plugin crashed during `editor` (exit code: 0xc0000005)",
-      "ok": false,
+      "detail": "opened in 98 ms and stays open",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "screenshot",
+      "detail": "656x678",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "teardown",
+      "detail": "closed and unloaded cleanly",
+      "ok": true,
       "warn": false
     }
   ],
@@ -49,20 +61,25 @@
     }
   ],
   "metrics": {
-    "block_us_max": 46.4,
-    "block_us_mean": 35.2,
+    "block_us_max": 69.0,
+    "block_us_mean": 33.4,
     "classes": 1,
     "cpu_pct": 0.3,
-    "instantiate_ms": 15.8,
+    "editor_open_ms": 97.5,
+    "instantiate_ms": 15.9,
     "output_peak": 0.35,
     "params": 2107,
-    "scan_ms": 66.4,
-    "state_bytes": 1743
+    "scan_ms": 67.5,
+    "state_bytes": 1743,
+    "window_size": [
+      656,
+      678
+    ]
   },
   "os": "windows",
-  "screenshot": false,
-  "seconds": 0.3,
-  "status": "fails",
+  "screenshot": true,
+  "seconds": 4.3,
+  "status": "works",
   "synkopa": "0.9.50",
   "tool": "synkopa-plugin-check",
   "version": "1.2.3",

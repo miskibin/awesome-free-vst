@@ -1,0 +1,96 @@
+{
+  "arch": "x86_64",
+  "checks": [
+    {
+      "check": "scan",
+      "detail": "2 class(es) in 21 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "instantiate",
+      "detail": "2 of 2 class(es) loaded; slowest 55 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "audio",
+      "detail": "finite output, peak 0.50, 2.0% of one core at 48 kHz/512",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "rates",
+      "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "state",
+      "detail": "8 of 8 changed parameters (of 4650) come back different after loading the saved state (Main Attack Shape, Main Decay Shape, Main LFO Deform, Main LFO Depth, Main LFO Rate, Main Mod Depth 0, Main Mod Depth 1, Main Mod Depth 2)",
+      "ok": true,
+      "warn": true
+    },
+    {
+      "check": "editor",
+      "detail": "opened in 65 ms and stays open",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "screenshot",
+      "detail": "1056x724",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "teardown",
+      "detail": "closed and unloaded cleanly",
+      "ok": true,
+      "warn": false
+    }
+  ],
+  "classes": [
+    {
+      "category": "Instrument|Synth",
+      "cid": "48C6D230AACC57BA976D20DEFF9B93C1",
+      "file": "Six Sines.vst3",
+      "kind": "instrument",
+      "name": "Six Sines",
+      "vendor": "BaconPaul"
+    },
+    {
+      "category": "Instrument|Synth",
+      "cid": "37A66D34E2835683B952CD15E50BAA6C",
+      "file": "Six Sines.vst3",
+      "kind": "instrument",
+      "name": "Six Sines, Seven Outs",
+      "vendor": "BaconPaul"
+    }
+  ],
+  "metrics": {
+    "block_us_max": 277.6,
+    "block_us_mean": 213.8,
+    "classes": 2,
+    "cpu_pct": 2.0,
+    "editor_open_ms": 65.5,
+    "instantiate_ms": 54.6,
+    "output_peak": 0.5,
+    "params": 4650,
+    "scan_ms": 20.8,
+    "state_bytes": 74057,
+    "window_size": [
+      1056,
+      724
+    ]
+  },
+  "os": "linux",
+  "screenshot": true,
+  "seconds": 5.5,
+  "status": "issues",
+  "synkopa": "0.9.50",
+  "tool": "synkopa-plugin-check",
+  "version": "1.2.1",
+  "date": "2026-12-09",
+  "platform": "linux-x64"
+}

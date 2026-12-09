@@ -1,0 +1,88 @@
+{
+  "arch": "x86_64",
+  "checks": [
+    {
+      "check": "scan",
+      "detail": "1 class(es) in 21 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "instantiate",
+      "detail": "1 of 1 class(es) loaded; slowest 14 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "audio",
+      "detail": "finite output, peak 0.33, 0.1% of one core at 48 kHz/512",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "rates",
+      "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "state",
+      "detail": "3905 bytes; 8 changed parameters (of 83) restore",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "editor",
+      "detail": "opened in 38 ms and stays open",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "screenshot",
+      "detail": "608x405",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "teardown",
+      "detail": "closed and unloaded cleanly",
+      "ok": true,
+      "warn": false
+    }
+  ],
+  "classes": [
+    {
+      "category": "Fx|Dynamics",
+      "cid": "ABCDEF019182FAEB5A6C6975436F6D70",
+      "file": "ZL Compressor.vst3",
+      "kind": "effect",
+      "name": "ZL Compressor",
+      "vendor": "ZL"
+    }
+  ],
+  "metrics": {
+    "block_us_max": 36.5,
+    "block_us_mean": 14.8,
+    "classes": 1,
+    "cpu_pct": 0.1,
+    "editor_open_ms": 38.4,
+    "instantiate_ms": 14.4,
+    "output_peak": 0.33,
+    "params": 83,
+    "scan_ms": 20.8,
+    "state_bytes": 3905,
+    "window_size": [
+      608,
+      405
+    ]
+  },
+  "os": "linux",
+  "screenshot": true,
+  "seconds": 3.8,
+  "status": "works",
+  "synkopa": "0.9.50",
+  "tool": "synkopa-plugin-check",
+  "version": "0.6.1",
+  "date": "2026-12-09",
+  "platform": "linux-x64"
+}

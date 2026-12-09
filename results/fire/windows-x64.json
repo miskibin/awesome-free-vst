@@ -1,0 +1,88 @@
+{
+  "arch": "x86_64",
+  "checks": [
+    {
+      "check": "scan",
+      "detail": "1 class(es) in 210 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "instantiate",
+      "detail": "1 of 1 class(es) loaded; slowest 293 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "audio",
+      "detail": "finite output, peak 0.50, 4.0% of one core at 48 kHz/512",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "rates",
+      "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "state",
+      "detail": "658150 bytes; 8 changed parameters (of 9861) restore",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "editor",
+      "detail": "opened in 139 ms and stays open",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "screenshot",
+      "detail": "1008x538 (clipped by the screen edge)",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "teardown",
+      "detail": "closed and unloaded cleanly",
+      "ok": true,
+      "warn": false
+    }
+  ],
+  "classes": [
+    {
+      "category": "Fx",
+      "cid": "01EFCDAB8291EBFA57696E6746697265",
+      "file": "Fire.vst3",
+      "kind": "effect",
+      "name": "Fire",
+      "vendor": "Blue Wings Music"
+    }
+  ],
+  "metrics": {
+    "block_us_max": 519.2,
+    "block_us_mean": 426.7,
+    "classes": 1,
+    "cpu_pct": 4.0,
+    "editor_open_ms": 139.2,
+    "instantiate_ms": 293.1,
+    "output_peak": 0.504,
+    "params": 9861,
+    "scan_ms": 210.3,
+    "state_bytes": 658150,
+    "window_size": [
+      1016,
+      538
+    ]
+  },
+  "os": "windows",
+  "screenshot": true,
+  "seconds": 6.2,
+  "status": "works",
+  "synkopa": "0.9.50",
+  "tool": "synkopa-plugin-check",
+  "version": "2.1.0",
+  "date": "2026-12-09",
+  "platform": "windows-x64"
+}
