@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-09T10:02:11Z",
+ "generated": "2026-12-09T10:04:40Z",
  "plugins": [
   {
    "id": "aida-x",
@@ -325,7 +325,7 @@
     }
    },
    "screenshot": {
-    "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/airwindows-consolidated-windows-x64.png",
+    "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/airwindows-consolidated-linux-x64.png",
     "width": 600,
     "height": 630
    }
@@ -608,7 +608,7 @@
     }
    },
    "screenshot": {
-    "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/dexed-windows-x64.png",
+    "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/dexed-linux-x64.png",
     "width": 866,
     "height": 704
    }
@@ -804,7 +804,7 @@
     }
    },
    "screenshot": {
-    "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/dragonfly-reverb-windows-x64.png",
+    "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/dragonfly-reverb-linux-x64.png",
     "width": 920,
     "height": 375
    }
@@ -1519,7 +1519,7 @@
     }
    },
    "screenshot": {
-    "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/ripplerx-windows-x64.png",
+    "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/ripplerx-linux-x64.png",
     "width": 650,
     "height": 515
    }
@@ -1736,7 +1736,7 @@
     }
    },
    "screenshot": {
-    "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/stochas-windows-x64.png",
+    "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/stochas-linux-x64.png",
     "width": 872,
     "height": 740
    }
@@ -1928,9 +1928,9 @@
     }
    },
    "screenshot": {
-    "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/surge-xt-windows-x64.png",
-    "width": 929,
-    "height": 607
+    "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/surge-xt-linux-x64.png",
+    "width": 1605,
+    "height": 1029
    }
   },
   {

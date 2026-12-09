@@ -310,9 +310,10 @@ def entry(pid: str) -> dict:
             if r.get("version") == d["version"]:
                 verified[plat] = {k: r.get(k) for k in ("status", "synkopa", "date", "checks", "metrics") if k in r}
     d["verified"] = verified
-    # the editor as a current check captured it: Windows first, Linux when Windows drew nothing
-    # (a file is only trusted when the result for the listed version says it was captured)
-    for plat in ("windows-x64", "linux-x64"):
+    # the editor as a current check captured it: Linux first (its own X server draws the window
+    # and nothing else), Windows when Linux has none. A file is only trusted when the result for
+    # the listed version says it was captured.
+    for plat in ("linux-x64", "windows-x64"):
         r, shot = RESULTS / pid / f"{plat}.json", SHOTS / f"{pid}-{plat}.png"
         if not (r.exists() and shot.exists()):
             continue
