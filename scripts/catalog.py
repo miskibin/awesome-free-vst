@@ -245,6 +245,7 @@ def cmd_check(args) -> int:
         out_dir = RESULTS / pid
         out_dir.mkdir(parents=True, exist_ok=True)
         report_path = out_dir / f"{plat}.json"
+        drew = False
         with tempfile.TemporaryDirectory() as tmp:
             a = Path(tmp) / "archive"
             try:
@@ -271,7 +272,8 @@ def cmd_check(args) -> int:
                     report = json.loads((Path(tmp) / "r.json").read_text(encoding="utf-8"))
                 except FileNotFoundError:
                     report = {"status": "fails", "checks": [{"check": "checker", "ok": False, "warn": False, "detail": "the checker produced no report"}]}
-                if shot.exists() and report.get("screenshot"):
+                drew = shot.exists() and bool(report.get("screenshot"))
+                if drew:
                     SHOTS.mkdir(exist_ok=True)
                     # Windows is the reference screenshot; Linux fills in when Windows has none
                     target = SHOTS / f"{pid}.png"
@@ -279,7 +281,8 @@ def cmd_check(args) -> int:
                         shutil.copy2(shot, target)
         report.update(version=d["version"], date=dt.date.today().isoformat(), platform=plat)
         report.pop("target", None)
-        report.pop("screenshot", None)
+        # whether this run captured a drawn editor: a blank one never shows in the catalog
+        report["screenshot"] = drew
         report_path.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         status = report.get("status")
         print(f"{pid} {plat}: {status}")
@@ -311,7 +314,13 @@ def entry(pid: str) -> dict:
                 verified[plat] = {k: r.get(k) for k in ("status", "synkopa", "date", "checks", "metrics") if k in r}
     d["verified"] = verified
     shot = SHOTS / f"{pid}.png"
-    if shot.exists() and (size := png_size(shot)):
+    # only a screenshot a current check captured (an older blank or stale one is not shown)
+    drawn = any(
+        json.loads(p.read_text(encoding="utf-8")).get("screenshot") is True
+        for p in (RESULTS / pid).glob("*.json")
+        if json.loads(p.read_text(encoding="utf-8")).get("version") == d["version"]
+    ) if (RESULTS / pid).is_dir() else False
+    if drawn and shot.exists() and (size := png_size(shot)):
         d["screenshot"] = {"url": f"{RAW}/screenshots/{pid}.png", "width": size[0], "height": size[1]}
     return d
 

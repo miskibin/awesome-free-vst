@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-09T09:40:44Z",
+ "generated": "2026-12-09T09:46:38Z",
  "plugins": [
   {
    "id": "aida-x",
@@ -133,11 +133,6 @@
       ]
      }
     }
-   },
-   "screenshot": {
-    "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/aida-x.png",
-    "width": 940,
-    "height": 408
    }
   },
   {
@@ -323,11 +318,6 @@
       ]
      }
     }
-   },
-   "screenshot": {
-    "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/airwindows-consolidated.png",
-    "width": 600,
-    "height": 630
    }
   },
   {
@@ -606,11 +596,6 @@
       ]
      }
     }
-   },
-   "screenshot": {
-    "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/dexed.png",
-    "width": 866,
-    "height": 704
    }
   },
   {
@@ -802,11 +787,6 @@
       ]
      }
     }
-   },
-   "screenshot": {
-    "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/dragonfly-reverb.png",
-    "width": 920,
-    "height": 375
    }
   },
   {
@@ -1495,11 +1475,6 @@
       ]
      }
     }
-   },
-   "screenshot": {
-    "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/ripplerx.png",
-    "width": 650,
-    "height": 515
    }
   },
   {
@@ -1712,11 +1687,6 @@
       ]
      }
     }
-   },
-   "screenshot": {
-    "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/stochas.png",
-    "width": 872,
-    "height": 740
    }
   },
   {
@@ -1904,11 +1874,6 @@
       ]
      }
     }
-   },
-   "screenshot": {
-    "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/surge-xt.png",
-    "width": 929,
-    "height": 607
    }
   },
   {
@@ -2242,11 +2207,6 @@
       ]
      }
     }
-   },
-   "screenshot": {
-    "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/wolf-shaper.png",
-    "width": 627,
-    "height": 700
    }
   },
   {
@@ -2464,11 +2424,6 @@
       ]
      }
     }
-   },
-   "screenshot": {
-    "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/zam-plugins.png",
-    "width": 212,
-    "height": 123
    }
   }
  ]
