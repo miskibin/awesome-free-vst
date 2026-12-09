@@ -141,4 +141,6 @@ jobs:
           git add results screenshots catalog.json README.md
           git diff --cached --quiet && exit 0
           git commit -m "Update plugin check results"
-          git push
+          # someone may have pushed while the checks ran; results never conflict with manifests
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1
