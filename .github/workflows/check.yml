@@ -33,6 +33,7 @@ concurrency:
   cancel-in-progress: true
 
 env:
+  PYTHONIOENCODING: utf-8
   SYNKOPA_REF: ${{ github.event.inputs.synkopa_ref || 'main' }}
 
 jobs:
@@ -88,7 +89,7 @@ jobs:
           workspaces: synkopa
           key: plugin-check
       - if: runner.os == 'Linux'
-        run: sudo apt-get update && sudo apt-get install -y xvfb libasound2-dev
+        run: sudo apt-get update && sudo apt-get install -y xvfb pkg-config libasound2-dev libdbus-1-dev
       - name: Build synkopa-plugin-check
         run: cargo build --release -p wave-plugin-check --manifest-path synkopa/Cargo.toml
       - name: Check plugins
@@ -101,9 +102,11 @@ jobs:
             python scripts/catalog.py check ${{ needs.select.outputs.ids }} --checker "$checker" --platform ${{ matrix.platform }}
           fi
       - name: Summary
+        if: always()
         shell: bash
         run: python scripts/catalog.py summary ${{ matrix.platform }} >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: results-${{ matrix.platform }}
           path: |
