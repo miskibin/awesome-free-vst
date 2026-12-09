@@ -92,6 +92,14 @@ _32 plugins · 32 open source · 7 verified working in Synkopa_
 
 <!-- catalog:end -->
 
+## Install them in one click with Synkopa
+
+[**Synkopa**](https://github.com/miskibin/synkopa) is a free DAW for Windows, Linux and macOS, and the
+host these checks run in. Its **File ▸ Get free plugins…** window reads this catalog: it shows each
+plugin's screenshot and its check result for your system, downloads the pinned archive, verifies the
+checksum and installs it into your VST3 folder. The plugin then appears in the effect picker and
+under **+ Channel**. Every plugin here also works in any other VST3 host.
+
 ## What "tested" means
 
 Each archive is unpacked and its `.vst3` bundles are run through
