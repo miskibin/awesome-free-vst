@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "six-sines",
+  "name": "Six Sines",
+  "developer": "Paul Walker (baconpaul)",
+  "description": "Six-operator phase-modulation synth with a free routing matrix, per-operator envelopes and LFOs, and a large preset library.",
+  "kind": "instrument",
+  "category": "synth",
+  "tags": [
+    "fm",
+    "phase-modulation",
+    "presets",
+    "mpe"
+  ],
+  "license": "MIT",
+  "source": "https://github.com/baconpaul/six-sines",
+  "homepage": "https://github.com/baconpaul/six-sines",
+  "version": "1.2.1",
+  "released": "2026-07-20",
+  "class": "Six Sines",
+  "notes": "Also installs \"Six Sines, Seven Outs\", a multi-output variant. A CLAP build is in the same archive.",
+  "downloads": {
+    "windows-x64": {
+      "type": "zip",
+      "url": "https://github.com/baconpaul/six-sines/releases/download/v1.2.1/six-sines-Windows-2026-07-20-18ecb36.zip",
+      "sha256": "9f7c7fa5cb1c5e11b53c0a9306ee443149cc7bc0a109380dbbe1578f3a7b6e5d",
+      "size": 22398434,
+      "bundles": [
+        "installer_copy/Six Sines.vst3"
+      ]
+    },
+    "linux-x64": {
+      "type": "zip",
+      "url": "https://github.com/baconpaul/six-sines/releases/download/v1.2.1/six-sines-Linux-2026-07-20-18ecb36.zip",
+      "sha256": "9b5353eebfec3e462c80ed8c0f53c965e6262bb38537518159cce71de7eace41",
+      "size": 28862299,
+      "bundles": [
+        "six-sines_assets/Six Sines.vst3"
+      ]
+    }
+  }
+}

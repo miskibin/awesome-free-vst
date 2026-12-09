@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "zl-compressor",
+  "name": "ZL Compressor",
+  "developer": "ZL Audio",
+  "description": "Compressor with clean, classic, optical and vocal styles, a sidechain EQ, lookahead, oversampling and mid/side modes.",
+  "kind": "effect",
+  "category": "dynamics",
+  "tags": [
+    "compressor",
+    "sidechain",
+    "lookahead",
+    "mixing",
+    "mastering"
+  ],
+  "license": "AGPL-3.0",
+  "source": "https://github.com/ZL-Audio/ZLCompressor",
+  "homepage": "https://zl-audio.github.io/plugins/zlcompressor/",
+  "version": "0.6.1",
+  "released": "2026-09-28",
+  "notes": "Windows ships only as an .msi installer. AVX2-optimised builds are on the release page for newer CPUs.",
+  "downloads": {
+    "windows-x64": {
+      "type": "installer",
+      "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-Windows-x86-64.msi"
+    },
+    "linux-x64": {
+      "type": "zip",
+      "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-Linux-x86-64.zip",
+      "bundles": [
+        "VST3/ZL Compressor.vst3"
+      ],
+      "sha256": "00d7201fc9643f7b7c49d9791d1e5fc73528835a5dba40a3866fd4a274767ae6",
+      "size": 8943456
+    }
+  }
+}
