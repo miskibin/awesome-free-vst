@@ -275,10 +275,7 @@ def cmd_check(args) -> int:
                 drew = shot.exists() and bool(report.get("screenshot"))
                 if drew:
                     SHOTS.mkdir(exist_ok=True)
-                    # Windows is the reference screenshot; Linux fills in when Windows has none
-                    target = SHOTS / f"{pid}.png"
-                    if plat == "windows-x64" or not target.exists():
-                        shutil.copy2(shot, target)
+                    shutil.copy2(shot, SHOTS / f"{pid}-{plat}.png")
         report.update(version=d["version"], date=dt.date.today().isoformat(), platform=plat)
         report.pop("target", None)
         # whether this run captured a drawn editor: a blank one never shows in the catalog
@@ -313,15 +310,16 @@ def entry(pid: str) -> dict:
             if r.get("version") == d["version"]:
                 verified[plat] = {k: r.get(k) for k in ("status", "synkopa", "date", "checks", "metrics") if k in r}
     d["verified"] = verified
-    shot = SHOTS / f"{pid}.png"
-    # only a screenshot a current check captured (an older blank or stale one is not shown)
-    drawn = any(
-        json.loads(p.read_text(encoding="utf-8")).get("screenshot") is True
-        for p in (RESULTS / pid).glob("*.json")
-        if json.loads(p.read_text(encoding="utf-8")).get("version") == d["version"]
-    ) if (RESULTS / pid).is_dir() else False
-    if drawn and shot.exists() and (size := png_size(shot)):
-        d["screenshot"] = {"url": f"{RAW}/screenshots/{pid}.png", "width": size[0], "height": size[1]}
+    # the editor as a current check captured it: Windows first, Linux when Windows drew nothing
+    # (a file is only trusted when the result for the listed version says it was captured)
+    for plat in ("windows-x64", "linux-x64"):
+        r, shot = RESULTS / pid / f"{plat}.json", SHOTS / f"{pid}-{plat}.png"
+        if not (r.exists() and shot.exists()):
+            continue
+        res = json.loads(r.read_text(encoding="utf-8"))
+        if res.get("version") == d["version"] and res.get("screenshot") is True and (size := png_size(shot)):
+            d["screenshot"] = {"url": f"{RAW}/screenshots/{pid}-{plat}.png", "width": size[0], "height": size[1]}
+            break
     return d
 
 

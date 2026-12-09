@@ -134,7 +134,7 @@ jobs:
           name: results-linux-x64
           path: .
         continue-on-error: true
-      # Windows last: its screenshot is the reference one
+      # each platform writes its own results and screenshots
       - uses: actions/download-artifact@v4
         with:
           name: results-windows-x64
