@@ -9,7 +9,7 @@
     },
     {
       "check": "instantiate",
-      "detail": "1 of 1 class(es) loaded; slowest 13 ms",
+      "detail": "1 of 1 class(es) loaded; slowest 14 ms",
       "ok": true,
       "warn": false
     },
@@ -33,8 +33,20 @@
     },
     {
       "check": "editor",
-      "detail": "the plugin crashed during `editor` (exit status: 1)",
-      "ok": false,
+      "detail": "opened in 168 ms and stays open",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "screenshot",
+      "detail": "872x740",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "teardown",
+      "detail": "closed and unloaded cleanly",
+      "ok": true,
       "warn": false
     }
   ],
@@ -49,19 +61,24 @@
     }
   ],
   "metrics": {
-    "block_us_max": 2.6,
+    "block_us_max": 2.5,
     "block_us_mean": 0.8,
     "classes": 1,
     "cpu_pct": 0.0,
-    "instantiate_ms": 13.3,
+    "editor_open_ms": 168.1,
+    "instantiate_ms": 14.0,
     "output_peak": 0.0,
     "params": 2136,
     "scan_ms": 20.9,
-    "state_bytes": 19357
+    "state_bytes": 19357,
+    "window_size": [
+      872,
+      740
+    ]
   },
   "os": "linux",
-  "seconds": 0.2,
-  "status": "fails",
+  "seconds": 3.9,
+  "status": "issues",
   "synkopa": "0.9.50",
   "tool": "synkopa-plugin-check",
   "version": "1.4.0",

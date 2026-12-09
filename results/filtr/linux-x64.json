@@ -27,13 +27,13 @@
     },
     {
       "check": "state",
-      "detail": "3074 bytes; 2137 parameters restore",
+      "detail": "3 of 8 changed parameters (of 2137) come back different after loading the saved state",
       "ok": true,
-      "warn": false
+      "warn": true
     },
     {
       "check": "editor",
-      "detail": "the plugin crashed during `editor` (exit status: 1)",
+      "detail": "the plugin crashed during `editor` (signal: 11 (SIGSEGV) (core dumped))",
       "ok": false,
       "warn": false
     }
@@ -49,18 +49,18 @@
     }
   ],
   "metrics": {
-    "block_us_max": 303.6,
-    "block_us_mean": 275.5,
+    "block_us_max": 323.4,
+    "block_us_mean": 274.8,
     "classes": 1,
     "cpu_pct": 2.6,
-    "instantiate_ms": 9.6,
+    "instantiate_ms": 10.0,
     "output_peak": 0.361,
     "params": 2137,
     "scan_ms": 20.9,
-    "state_bytes": 3074
+    "state_bytes": 3125
   },
   "os": "linux",
-  "seconds": 0.2,
+  "seconds": 0.4,
   "status": "fails",
   "synkopa": "0.9.50",
   "tool": "synkopa-plugin-check",

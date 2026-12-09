@@ -3,19 +3,19 @@
   "checks": [
     {
       "check": "scan",
-      "detail": "1 class(es) in 117 ms",
+      "detail": "1 class(es) in 602 ms",
       "ok": true,
       "warn": false
     },
     {
       "check": "instantiate",
-      "detail": "1 of 1 class(es) loaded; slowest 13 ms",
+      "detail": "1 of 1 class(es) loaded; slowest 16 ms",
       "ok": true,
       "warn": false
     },
     {
       "check": "audio",
-      "detail": "finite output, peak 1.25, 1.8% of one core at 48 kHz/512",
+      "detail": "finite output, peak 1.25, 2.2% of one core at 48 kHz/512",
       "ok": true,
       "warn": false
     },
@@ -27,13 +27,13 @@
     },
     {
       "check": "state",
-      "detail": "3155 bytes; 2159 parameters restore",
+      "detail": "2 of 8 changed parameters (of 2159) come back different after loading the saved state",
       "ok": true,
-      "warn": false
+      "warn": true
     },
     {
       "check": "editor",
-      "detail": "opened in 923 ms and stays open",
+      "detail": "opened in 383 ms and stays open",
       "ok": true,
       "warn": false
     },
@@ -61,24 +61,24 @@
     }
   ],
   "metrics": {
-    "block_us_max": 314.3,
-    "block_us_mean": 195.8,
+    "block_us_max": 356.4,
+    "block_us_mean": 237.0,
     "classes": 1,
-    "cpu_pct": 1.8,
-    "editor_open_ms": 923.3,
-    "instantiate_ms": 12.9,
+    "cpu_pct": 2.2,
+    "editor_open_ms": 382.7,
+    "instantiate_ms": 16.3,
     "output_peak": 1.25,
     "params": 2159,
-    "scan_ms": 117.0,
-    "state_bytes": 3155,
+    "scan_ms": 602.2,
+    "state_bytes": 3177,
     "window_size": [
       650,
       515
     ]
   },
   "os": "windows",
-  "seconds": 5.1,
-  "status": "works",
+  "seconds": 4.9,
+  "status": "issues",
   "synkopa": "0.9.50",
   "tool": "synkopa-plugin-check",
   "version": "1.5.20",

@@ -3,7 +3,7 @@
   "checks": [
     {
       "check": "scan",
-      "detail": "1 class(es) in 107 ms",
+      "detail": "1 class(es) in 56 ms",
       "ok": true,
       "warn": false
     },
@@ -27,9 +27,9 @@
     },
     {
       "check": "state",
-      "detail": "1695 bytes; 2107 parameters restore",
+      "detail": "4 of 8 changed parameters (of 2107) come back different after loading the saved state",
       "ok": true,
-      "warn": false
+      "warn": true
     },
     {
       "check": "editor",
@@ -49,18 +49,18 @@
     }
   ],
   "metrics": {
-    "block_us_max": 41.6,
-    "block_us_mean": 25.9,
+    "block_us_max": 33.6,
+    "block_us_mean": 24.8,
     "classes": 1,
     "cpu_pct": 0.2,
-    "instantiate_ms": 12.5,
+    "instantiate_ms": 12.9,
     "output_peak": 0.35,
     "params": 2107,
-    "scan_ms": 106.5,
-    "state_bytes": 1695
+    "scan_ms": 56.0,
+    "state_bytes": 1743
   },
   "os": "windows",
-  "seconds": 0.3,
+  "seconds": 0.2,
   "status": "fails",
   "synkopa": "0.9.50",
   "tool": "synkopa-plugin-check",

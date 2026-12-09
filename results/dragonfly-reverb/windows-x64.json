@@ -3,19 +3,19 @@
   "checks": [
     {
       "check": "scan",
-      "detail": "4 class(es) in 1557 ms",
+      "detail": "4 class(es) in 683 ms",
       "ok": true,
       "warn": false
     },
     {
       "check": "instantiate",
-      "detail": "4 of 4 class(es) loaded; slowest 5 ms",
+      "detail": "4 of 4 class(es) loaded; slowest 6 ms",
       "ok": true,
       "warn": false
     },
     {
       "check": "audio",
-      "detail": "finite output, peak 0.40, 1.1% of one core at 48 kHz/512",
+      "detail": "finite output, peak 0.40, 1.4% of one core at 48 kHz/512",
       "ok": true,
       "warn": false
     },
@@ -27,13 +27,13 @@
     },
     {
       "check": "state",
-      "detail": "377 bytes; 18 parameters restore",
+      "detail": "378 bytes; 8 changed parameters (of 18) restore",
       "ok": true,
       "warn": false
     },
     {
       "check": "editor",
-      "detail": "opened in 322 ms and stays open",
+      "detail": "opened in 189 ms and stays open",
       "ok": true,
       "warn": false
     },
@@ -85,23 +85,23 @@
     }
   ],
   "metrics": {
-    "block_us_max": 188.6,
-    "block_us_mean": 117.7,
+    "block_us_max": 237.7,
+    "block_us_mean": 151.0,
     "classes": 4,
-    "cpu_pct": 1.1,
-    "editor_open_ms": 322.2,
-    "instantiate_ms": 4.0,
+    "cpu_pct": 1.4,
+    "editor_open_ms": 189.5,
+    "instantiate_ms": 4.6,
     "output_peak": 0.398,
     "params": 18,
-    "scan_ms": 1556.8,
-    "state_bytes": 377,
+    "scan_ms": 682.9,
+    "state_bytes": 378,
     "window_size": [
       920,
       375
     ]
   },
   "os": "windows",
-  "seconds": 5.8,
+  "seconds": 4.8,
   "status": "works",
   "synkopa": "0.9.50",
   "tool": "synkopa-plugin-check",

@@ -3,19 +3,19 @@
   "checks": [
     {
       "check": "scan",
-      "detail": "1 class(es) in 138 ms",
+      "detail": "1 class(es) in 169 ms",
       "ok": true,
       "warn": false
     },
     {
       "check": "instantiate",
-      "detail": "1 of 1 class(es) loaded; slowest 12 ms",
+      "detail": "1 of 1 class(es) loaded; slowest 13 ms",
       "ok": true,
       "warn": false
     },
     {
       "check": "audio",
-      "detail": "finite output, peak 0.36, 1.9% of one core at 48 kHz/512",
+      "detail": "finite output, peak 0.36, 2.2% of one core at 48 kHz/512",
       "ok": true,
       "warn": false
     },
@@ -27,9 +27,9 @@
     },
     {
       "check": "state",
-      "detail": "3074 bytes; 2137 parameters restore",
+      "detail": "3 of 8 changed parameters (of 2137) come back different after loading the saved state",
       "ok": true,
-      "warn": false
+      "warn": true
     },
     {
       "check": "editor",
@@ -49,15 +49,15 @@
     }
   ],
   "metrics": {
-    "block_us_max": 260.0,
-    "block_us_mean": 200.8,
+    "block_us_max": 397.0,
+    "block_us_mean": 236.8,
     "classes": 1,
-    "cpu_pct": 1.9,
-    "instantiate_ms": 12.2,
+    "cpu_pct": 2.2,
+    "instantiate_ms": 12.9,
     "output_peak": 0.361,
     "params": 2137,
-    "scan_ms": 138.4,
-    "state_bytes": 3074
+    "scan_ms": 168.9,
+    "state_bytes": 3125
   },
   "os": "windows",
   "seconds": 0.4,

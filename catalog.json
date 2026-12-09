@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-09T09:31:23Z",
+ "generated": "2026-12-09T09:40:44Z",
  "plugins": [
   {
    "id": "aida-x",
@@ -49,7 +49,7 @@
      "checks": [
       {
        "check": "scan",
-       "detail": "the scanner blocked C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\tmp42ru4082\\vst3\\AIDA-X.vst3: it crashed or hung while being opened",
+       "detail": "the scanner blocked C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\tmp0hcjmaiz\\vst3\\AIDA-X.vst3: it crashed or hung while being opened",
        "ok": false,
        "warn": false
       },
@@ -93,13 +93,13 @@
       },
       {
        "check": "state",
-       "detail": "375 bytes; 21 parameters restore",
+       "detail": "429 bytes; 8 changed parameters (of 21) restore",
        "ok": true,
        "warn": false
       },
       {
        "check": "editor",
-       "detail": "opened in 1973 ms and stays open",
+       "detail": "opened in 2004 ms and stays open",
        "ok": true,
        "warn": false
       },
@@ -117,16 +117,16 @@
       }
      ],
      "metrics": {
-      "block_us_max": 230.5,
-      "block_us_mean": 209.1,
+      "block_us_max": 234.9,
+      "block_us_mean": 208.9,
       "classes": 1,
       "cpu_pct": 2.0,
-      "editor_open_ms": 1973.1,
-      "instantiate_ms": 20.9,
+      "editor_open_ms": 2004.4,
+      "instantiate_ms": 21.1,
       "output_peak": 0.537,
       "params": 21,
       "scan_ms": 30.9,
-      "state_bytes": 375,
+      "state_bytes": 429,
       "window_size": [
        940,
        408
@@ -188,19 +188,19 @@
      "checks": [
       {
        "check": "scan",
-       "detail": "1 class(es) in 157 ms",
+       "detail": "1 class(es) in 106 ms",
        "ok": true,
        "warn": false
       },
       {
        "check": "instantiate",
-       "detail": "1 of 1 class(es) loaded; slowest 9 ms",
+       "detail": "1 of 1 class(es) loaded; slowest 11 ms",
        "ok": true,
        "warn": false
       },
       {
        "check": "audio",
-       "detail": "finite output, peak 0.29, 0.3% of one core at 48 kHz/512",
+       "detail": "finite output, peak 0.29, 0.5% of one core at 48 kHz/512",
        "ok": true,
        "warn": false
       },
@@ -212,13 +212,13 @@
       },
       {
        "check": "state",
-       "detail": "369 bytes; 14 parameters restore",
+       "detail": "414 bytes; 5 changed parameters (of 14) restore",
        "ok": true,
        "warn": false
       },
       {
        "check": "editor",
-       "detail": "opened in 90 ms and stays open",
+       "detail": "opened in 102 ms and stays open",
        "ok": true,
        "warn": false
       },
@@ -236,16 +236,16 @@
       }
      ],
      "metrics": {
-      "block_us_max": 53.1,
-      "block_us_mean": 36.4,
+      "block_us_max": 70.3,
+      "block_us_mean": 48.9,
       "classes": 1,
-      "cpu_pct": 0.3,
-      "editor_open_ms": 90.1,
-      "instantiate_ms": 9.4,
+      "cpu_pct": 0.5,
+      "editor_open_ms": 102.3,
+      "instantiate_ms": 10.7,
       "output_peak": 0.289,
       "params": 14,
-      "scan_ms": 157.2,
-      "state_bytes": 369,
+      "scan_ms": 106.1,
+      "state_bytes": 414,
       "window_size": [
        600,
        630
@@ -253,7 +253,7 @@
      }
     },
     "linux-x64": {
-     "status": "fails",
+     "status": "works",
      "synkopa": "0.9.50",
      "date": "2026-12-09",
      "checks": [
@@ -265,13 +265,13 @@
       },
       {
        "check": "instantiate",
-       "detail": "1 of 1 class(es) loaded; slowest 20 ms",
+       "detail": "1 of 1 class(es) loaded; slowest 10 ms",
        "ok": true,
        "warn": false
       },
       {
        "check": "audio",
-       "detail": "finite output, peak 0.34, 0.6% of one core at 48 kHz/512",
+       "detail": "finite output, peak 0.30, 0.6% of one core at 48 kHz/512",
        "ok": true,
        "warn": false
       },
@@ -283,27 +283,44 @@
       },
       {
        "check": "state",
-       "detail": "369 bytes; 14 parameters restore",
+       "detail": "414 bytes; 5 changed parameters (of 14) restore",
        "ok": true,
        "warn": false
       },
       {
        "check": "editor",
-       "detail": "the plugin crashed during `editor` (exit status: 1)",
-       "ok": false,
+       "detail": "opened in 201 ms and stays open",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "screenshot",
+       "detail": "600x630",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "teardown",
+       "detail": "closed and unloaded cleanly",
+       "ok": true,
        "warn": false
       }
      ],
      "metrics": {
-      "block_us_max": 89.5,
-      "block_us_mean": 61.0,
+      "block_us_max": 84.5,
+      "block_us_mean": 60.8,
       "classes": 1,
       "cpu_pct": 0.6,
-      "instantiate_ms": 19.7,
-      "output_peak": 0.338,
+      "editor_open_ms": 200.5,
+      "instantiate_ms": 9.8,
+      "output_peak": 0.298,
       "params": 14,
       "scan_ms": 20.8,
-      "state_bytes": 369
+      "state_bytes": 414,
+      "window_size": [
+       600,
+       630
+      ]
      }
     }
    },
@@ -448,25 +465,25 @@
    "open_source": true,
    "verified": {
     "windows-x64": {
-     "status": "works",
+     "status": "issues",
      "synkopa": "0.9.50",
      "date": "2026-12-09",
      "checks": [
       {
        "check": "scan",
-       "detail": "1 class(es) in 127 ms",
+       "detail": "1 class(es) in 200 ms",
        "ok": true,
        "warn": false
       },
       {
        "check": "instantiate",
-       "detail": "1 of 1 class(es) loaded; slowest 414 ms",
+       "detail": "1 of 1 class(es) loaded; slowest 862 ms",
        "ok": true,
        "warn": false
       },
       {
        "check": "audio",
-       "detail": "finite output, peak 0.43, 0.3% of one core at 48 kHz/512",
+       "detail": "finite output, peak 0.43, 0.2% of one core at 48 kHz/512",
        "ok": true,
        "warn": false
       },
@@ -478,13 +495,13 @@
       },
       {
        "check": "state",
-       "detail": "12690 bytes; 2264 parameters restore",
+       "detail": "7 of 8 changed parameters (of 2264) come back different after loading the saved state",
        "ok": true,
-       "warn": false
+       "warn": true
       },
       {
        "check": "editor",
-       "detail": "opened in 75 ms and stays open",
+       "detail": "opened in 74 ms and stays open",
        "ok": true,
        "warn": false
       },
@@ -502,16 +519,16 @@
       }
      ],
      "metrics": {
-      "block_us_max": 265.6,
-      "block_us_mean": 30.1,
+      "block_us_max": 65.0,
+      "block_us_mean": 24.0,
       "classes": 1,
-      "cpu_pct": 0.3,
-      "editor_open_ms": 75.0,
-      "instantiate_ms": 414.3,
+      "cpu_pct": 0.2,
+      "editor_open_ms": 74.3,
+      "instantiate_ms": 862.4,
       "output_peak": 0.432,
       "params": 2264,
-      "scan_ms": 127.5,
-      "state_bytes": 12690,
+      "scan_ms": 199.8,
+      "state_bytes": 12708,
       "window_size": [
        866,
        704
@@ -519,7 +536,7 @@
      }
     },
     "linux-x64": {
-     "status": "fails",
+     "status": "issues",
      "synkopa": "0.9.50",
      "date": "2026-12-09",
      "checks": [
@@ -531,7 +548,7 @@
       },
       {
        "check": "instantiate",
-       "detail": "1 of 1 class(es) loaded; slowest 29 ms",
+       "detail": "1 of 1 class(es) loaded; slowest 26 ms",
        "ok": true,
        "warn": false
       },
@@ -549,27 +566,44 @@
       },
       {
        "check": "state",
-       "detail": "12690 bytes; 2264 parameters restore",
+       "detail": "7 of 8 changed parameters (of 2264) come back different after loading the saved state",
+       "ok": true,
+       "warn": true
+      },
+      {
+       "check": "editor",
+       "detail": "opened in 38 ms and stays open",
        "ok": true,
        "warn": false
       },
       {
-       "check": "editor",
-       "detail": "the plugin crashed during `editor` (exit status: 1)",
-       "ok": false,
+       "check": "screenshot",
+       "detail": "866x704",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "teardown",
+       "detail": "closed and unloaded cleanly",
+       "ok": true,
        "warn": false
       }
      ],
      "metrics": {
-      "block_us_max": 64.2,
-      "block_us_mean": 29.8,
+      "block_us_max": 73.6,
+      "block_us_mean": 30.2,
       "classes": 1,
       "cpu_pct": 0.3,
-      "instantiate_ms": 29.4,
+      "editor_open_ms": 37.7,
+      "instantiate_ms": 26.4,
       "output_peak": 0.432,
       "params": 2264,
       "scan_ms": 20.9,
-      "state_bytes": 12690
+      "state_bytes": 12708,
+      "window_size": [
+       866,
+       704
+      ]
      }
     }
    },
@@ -633,19 +667,19 @@
      "checks": [
       {
        "check": "scan",
-       "detail": "4 class(es) in 1557 ms",
+       "detail": "4 class(es) in 683 ms",
        "ok": true,
        "warn": false
       },
       {
        "check": "instantiate",
-       "detail": "4 of 4 class(es) loaded; slowest 5 ms",
+       "detail": "4 of 4 class(es) loaded; slowest 6 ms",
        "ok": true,
        "warn": false
       },
       {
        "check": "audio",
-       "detail": "finite output, peak 0.40, 1.1% of one core at 48 kHz/512",
+       "detail": "finite output, peak 0.40, 1.4% of one core at 48 kHz/512",
        "ok": true,
        "warn": false
       },
@@ -657,13 +691,13 @@
       },
       {
        "check": "state",
-       "detail": "377 bytes; 18 parameters restore",
+       "detail": "378 bytes; 8 changed parameters (of 18) restore",
        "ok": true,
        "warn": false
       },
       {
        "check": "editor",
-       "detail": "opened in 322 ms and stays open",
+       "detail": "opened in 189 ms and stays open",
        "ok": true,
        "warn": false
       },
@@ -681,16 +715,16 @@
       }
      ],
      "metrics": {
-      "block_us_max": 188.6,
-      "block_us_mean": 117.7,
+      "block_us_max": 237.7,
+      "block_us_mean": 151.0,
       "classes": 4,
-      "cpu_pct": 1.1,
-      "editor_open_ms": 322.2,
-      "instantiate_ms": 4.0,
+      "cpu_pct": 1.4,
+      "editor_open_ms": 189.5,
+      "instantiate_ms": 4.6,
       "output_peak": 0.398,
       "params": 18,
-      "scan_ms": 1556.8,
-      "state_bytes": 377,
+      "scan_ms": 682.9,
+      "state_bytes": 378,
       "window_size": [
        920,
        375
@@ -710,7 +744,7 @@
       },
       {
        "check": "instantiate",
-       "detail": "4 of 4 class(es) loaded; slowest 6 ms",
+       "detail": "4 of 4 class(es) loaded; slowest 5 ms",
        "ok": true,
        "warn": false
       },
@@ -728,13 +762,13 @@
       },
       {
        "check": "state",
-       "detail": "377 bytes; 18 parameters restore",
+       "detail": "378 bytes; 8 changed parameters (of 18) restore",
        "ok": true,
        "warn": false
       },
       {
        "check": "editor",
-       "detail": "opened in 46 ms and stays open",
+       "detail": "opened in 48 ms and stays open",
        "ok": true,
        "warn": false
       },
@@ -752,16 +786,16 @@
       }
      ],
      "metrics": {
-      "block_us_max": 225.7,
-      "block_us_mean": 184.6,
+      "block_us_max": 236.2,
+      "block_us_mean": 185.1,
       "classes": 4,
       "cpu_pct": 1.7,
-      "editor_open_ms": 45.9,
-      "instantiate_ms": 2.1,
+      "editor_open_ms": 47.9,
+      "instantiate_ms": 2.2,
       "output_peak": 0.398,
       "params": 18,
-      "scan_ms": 83.1,
-      "state_bytes": 377,
+      "scan_ms": 83.3,
+      "state_bytes": 378,
       "window_size": [
        920,
        375
@@ -821,19 +855,19 @@
      "checks": [
       {
        "check": "scan",
-       "detail": "1 class(es) in 138 ms",
+       "detail": "1 class(es) in 169 ms",
        "ok": true,
        "warn": false
       },
       {
        "check": "instantiate",
-       "detail": "1 of 1 class(es) loaded; slowest 12 ms",
+       "detail": "1 of 1 class(es) loaded; slowest 13 ms",
        "ok": true,
        "warn": false
       },
       {
        "check": "audio",
-       "detail": "finite output, peak 0.36, 1.9% of one core at 48 kHz/512",
+       "detail": "finite output, peak 0.36, 2.2% of one core at 48 kHz/512",
        "ok": true,
        "warn": false
       },
@@ -845,9 +879,9 @@
       },
       {
        "check": "state",
-       "detail": "3074 bytes; 2137 parameters restore",
+       "detail": "3 of 8 changed parameters (of 2137) come back different after loading the saved state",
        "ok": true,
-       "warn": false
+       "warn": true
       },
       {
        "check": "editor",
@@ -857,15 +891,15 @@
       }
      ],
      "metrics": {
-      "block_us_max": 260.0,
-      "block_us_mean": 200.8,
+      "block_us_max": 397.0,
+      "block_us_mean": 236.8,
       "classes": 1,
-      "cpu_pct": 1.9,
-      "instantiate_ms": 12.2,
+      "cpu_pct": 2.2,
+      "instantiate_ms": 12.9,
       "output_peak": 0.361,
       "params": 2137,
-      "scan_ms": 138.4,
-      "state_bytes": 3074
+      "scan_ms": 168.9,
+      "state_bytes": 3125
      }
     },
     "linux-x64": {
@@ -899,27 +933,27 @@
       },
       {
        "check": "state",
-       "detail": "3074 bytes; 2137 parameters restore",
+       "detail": "3 of 8 changed parameters (of 2137) come back different after loading the saved state",
        "ok": true,
-       "warn": false
+       "warn": true
       },
       {
        "check": "editor",
-       "detail": "the plugin crashed during `editor` (exit status: 1)",
+       "detail": "the plugin crashed during `editor` (signal: 11 (SIGSEGV) (core dumped))",
        "ok": false,
        "warn": false
       }
      ],
      "metrics": {
-      "block_us_max": 303.6,
-      "block_us_mean": 275.5,
+      "block_us_max": 323.4,
+      "block_us_mean": 274.8,
       "classes": 1,
       "cpu_pct": 2.6,
-      "instantiate_ms": 9.6,
+      "instantiate_ms": 10.0,
       "output_peak": 0.361,
       "params": 2137,
       "scan_ms": 20.9,
-      "state_bytes": 3074
+      "state_bytes": 3125
      }
     }
    }
@@ -971,7 +1005,7 @@
      "checks": [
       {
        "check": "scan",
-       "detail": "1 class(es) in 106 ms",
+       "detail": "1 class(es) in 66 ms",
        "ok": true,
        "warn": false
       },
@@ -995,9 +1029,9 @@
       },
       {
        "check": "state",
-       "detail": "1949 bytes; 2110 parameters restore",
+       "detail": "3 of 8 changed parameters (of 2110) come back different after loading the saved state",
        "ok": true,
-       "warn": false
+       "warn": true
       },
       {
        "check": "editor",
@@ -1007,15 +1041,15 @@
       }
      ],
      "metrics": {
-      "block_us_max": 58.0,
-      "block_us_mean": 35.8,
+      "block_us_max": 50.8,
+      "block_us_mean": 36.4,
       "classes": 1,
       "cpu_pct": 0.3,
-      "instantiate_ms": 11.5,
+      "instantiate_ms": 12.4,
       "output_peak": 0.004,
       "params": 2110,
-      "scan_ms": 106.4,
-      "state_bytes": 1949
+      "scan_ms": 65.8,
+      "state_bytes": 2000
      }
     },
     "linux-x64": {
@@ -1031,7 +1065,7 @@
       },
       {
        "check": "instantiate",
-       "detail": "1 of 1 class(es) loaded; slowest 9 ms",
+       "detail": "1 of 1 class(es) loaded; slowest 10 ms",
        "ok": true,
        "warn": false
       },
@@ -1049,27 +1083,27 @@
       },
       {
        "check": "state",
-       "detail": "1949 bytes; 2110 parameters restore",
+       "detail": "3 of 8 changed parameters (of 2110) come back different after loading the saved state",
        "ok": true,
-       "warn": false
+       "warn": true
       },
       {
        "check": "editor",
-       "detail": "the plugin crashed during `editor` (exit status: 1)",
+       "detail": "the plugin crashed during `editor` (signal: 11 (SIGSEGV) (core dumped))",
        "ok": false,
        "warn": false
       }
      ],
      "metrics": {
-      "block_us_max": 74.7,
-      "block_us_mean": 43.6,
+      "block_us_max": 63.3,
+      "block_us_mean": 44.5,
       "classes": 1,
       "cpu_pct": 0.4,
-      "instantiate_ms": 9.4,
+      "instantiate_ms": 9.7,
       "output_peak": 0.004,
       "params": 2110,
       "scan_ms": 20.8,
-      "state_bytes": 1949
+      "state_bytes": 2000
      }
     }
    }
@@ -1176,19 +1210,19 @@
      "checks": [
       {
        "check": "scan",
-       "detail": "1 class(es) in 188 ms",
+       "detail": "1 class(es) in 65 ms",
        "ok": true,
        "warn": false
       },
       {
        "check": "instantiate",
-       "detail": "1 of 1 class(es) loaded; slowest 26 ms",
+       "detail": "1 of 1 class(es) loaded; slowest 30 ms",
        "ok": true,
        "warn": false
       },
       {
        "check": "audio",
-       "detail": "finite output, peak 0.40, 2.1% of one core at 48 kHz/512",
+       "detail": "finite output, peak 0.40, 2.2% of one core at 48 kHz/512",
        "ok": true,
        "warn": false
       },
@@ -1200,9 +1234,9 @@
       },
       {
        "check": "state",
-       "detail": "5451 bytes; 2187 parameters restore",
+       "detail": "3 of 8 changed parameters (of 2187) come back different after loading the saved state",
        "ok": true,
-       "warn": false
+       "warn": true
       },
       {
        "check": "editor",
@@ -1212,15 +1246,15 @@
       }
      ],
      "metrics": {
-      "block_us_max": 559.3,
-      "block_us_mean": 228.4,
+      "block_us_max": 430.6,
+      "block_us_mean": 237.0,
       "classes": 1,
-      "cpu_pct": 2.1,
-      "instantiate_ms": 25.9,
+      "cpu_pct": 2.2,
+      "instantiate_ms": 29.6,
       "output_peak": 0.397,
       "params": 2187,
-      "scan_ms": 187.8,
-      "state_bytes": 5451
+      "scan_ms": 65.4,
+      "state_bytes": 5515
      }
     },
     "linux-x64": {
@@ -1254,27 +1288,27 @@
       },
       {
        "check": "state",
-       "detail": "5451 bytes; 2187 parameters restore",
+       "detail": "3 of 8 changed parameters (of 2187) come back different after loading the saved state",
        "ok": true,
-       "warn": false
+       "warn": true
       },
       {
        "check": "editor",
-       "detail": "the plugin crashed during `editor` (exit status: 1)",
+       "detail": "the plugin crashed during `editor` (signal: 11 (SIGSEGV) (core dumped))",
        "ok": false,
        "warn": false
       }
      ],
      "metrics": {
-      "block_us_max": 504.4,
-      "block_us_mean": 180.8,
+      "block_us_max": 537.3,
+      "block_us_mean": 182.0,
       "classes": 1,
       "cpu_pct": 1.7,
-      "instantiate_ms": 25.5,
+      "instantiate_ms": 25.8,
       "output_peak": 0.397,
       "params": 2187,
       "scan_ms": 20.9,
-      "state_bytes": 5451
+      "state_bytes": 5515
      }
     }
    }
@@ -1320,90 +1354,19 @@
    "open_source": true,
    "verified": {
     "windows-x64": {
-     "status": "works",
+     "status": "issues",
      "synkopa": "0.9.50",
      "date": "2026-12-09",
      "checks": [
       {
        "check": "scan",
-       "detail": "1 class(es) in 117 ms",
+       "detail": "1 class(es) in 602 ms",
        "ok": true,
        "warn": false
       },
       {
        "check": "instantiate",
-       "detail": "1 of 1 class(es) loaded; slowest 13 ms",
-       "ok": true,
-       "warn": false
-      },
-      {
-       "check": "audio",
-       "detail": "finite output, peak 1.25, 1.8% of one core at 48 kHz/512",
-       "ok": true,
-       "warn": false
-      },
-      {
-       "check": "rates",
-       "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
-       "ok": true,
-       "warn": false
-      },
-      {
-       "check": "state",
-       "detail": "3155 bytes; 2159 parameters restore",
-       "ok": true,
-       "warn": false
-      },
-      {
-       "check": "editor",
-       "detail": "opened in 923 ms and stays open",
-       "ok": true,
-       "warn": false
-      },
-      {
-       "check": "screenshot",
-       "detail": "650x515",
-       "ok": true,
-       "warn": false
-      },
-      {
-       "check": "teardown",
-       "detail": "closed and unloaded cleanly",
-       "ok": true,
-       "warn": false
-      }
-     ],
-     "metrics": {
-      "block_us_max": 314.3,
-      "block_us_mean": 195.8,
-      "classes": 1,
-      "cpu_pct": 1.8,
-      "editor_open_ms": 923.3,
-      "instantiate_ms": 12.9,
-      "output_peak": 1.25,
-      "params": 2159,
-      "scan_ms": 117.0,
-      "state_bytes": 3155,
-      "window_size": [
-       650,
-       515
-      ]
-     }
-    },
-    "linux-x64": {
-     "status": "fails",
-     "synkopa": "0.9.50",
-     "date": "2026-12-09",
-     "checks": [
-      {
-       "check": "scan",
-       "detail": "1 class(es) in 21 ms",
-       "ok": true,
-       "warn": false
-      },
-      {
-       "check": "instantiate",
-       "detail": "1 of 1 class(es) loaded; slowest 12 ms",
+       "detail": "1 of 1 class(es) loaded; slowest 16 ms",
        "ok": true,
        "warn": false
       },
@@ -1421,27 +1384,115 @@
       },
       {
        "check": "state",
-       "detail": "3155 bytes; 2159 parameters restore",
+       "detail": "2 of 8 changed parameters (of 2159) come back different after loading the saved state",
+       "ok": true,
+       "warn": true
+      },
+      {
+       "check": "editor",
+       "detail": "opened in 383 ms and stays open",
        "ok": true,
        "warn": false
       },
       {
-       "check": "editor",
-       "detail": "the plugin crashed during `editor` (exit status: 1)",
-       "ok": false,
+       "check": "screenshot",
+       "detail": "650x515",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "teardown",
+       "detail": "closed and unloaded cleanly",
+       "ok": true,
        "warn": false
       }
      ],
      "metrics": {
-      "block_us_max": 302.2,
-      "block_us_mean": 232.8,
+      "block_us_max": 356.4,
+      "block_us_mean": 237.0,
       "classes": 1,
       "cpu_pct": 2.2,
-      "instantiate_ms": 12.5,
+      "editor_open_ms": 382.7,
+      "instantiate_ms": 16.3,
+      "output_peak": 1.25,
+      "params": 2159,
+      "scan_ms": 602.2,
+      "state_bytes": 3177,
+      "window_size": [
+       650,
+       515
+      ]
+     }
+    },
+    "linux-x64": {
+     "status": "issues",
+     "synkopa": "0.9.50",
+     "date": "2026-12-09",
+     "checks": [
+      {
+       "check": "scan",
+       "detail": "1 class(es) in 21 ms",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "instantiate",
+       "detail": "1 of 1 class(es) loaded; slowest 13 ms",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "audio",
+       "detail": "finite output, peak 1.25, 2.2% of one core at 48 kHz/512",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "rates",
+       "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "state",
+       "detail": "2 of 8 changed parameters (of 2159) come back different after loading the saved state",
+       "ok": true,
+       "warn": true
+      },
+      {
+       "check": "editor",
+       "detail": "opened in 45 ms and stays open",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "screenshot",
+       "detail": "650x515",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "teardown",
+       "detail": "closed and unloaded cleanly",
+       "ok": true,
+       "warn": false
+      }
+     ],
+     "metrics": {
+      "block_us_max": 303.4,
+      "block_us_mean": 232.5,
+      "classes": 1,
+      "cpu_pct": 2.2,
+      "editor_open_ms": 45.4,
+      "instantiate_ms": 13.0,
       "output_peak": 1.25,
       "params": 2159,
       "scan_ms": 20.8,
-      "state_bytes": 3155
+      "state_bytes": 3177,
+      "window_size": [
+       650,
+       515
+      ]
      }
     }
    },
@@ -1526,7 +1577,78 @@
      "checks": [
       {
        "check": "scan",
-       "detail": "1 class(es) in 66 ms",
+       "detail": "1 class(es) in 168 ms",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "instantiate",
+       "detail": "1 of 1 class(es) loaded; slowest 15 ms",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "audio",
+       "detail": "Stochas stays silent for a held chord with its default settings",
+       "ok": true,
+       "warn": true
+      },
+      {
+       "check": "rates",
+       "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "state",
+       "detail": "19357 bytes; 2136 parameters restore",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "editor",
+       "detail": "opened in 140 ms and stays open",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "screenshot",
+       "detail": "872x740",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "teardown",
+       "detail": "closed and unloaded cleanly",
+       "ok": true,
+       "warn": false
+      }
+     ],
+     "metrics": {
+      "block_us_max": 10.5,
+      "block_us_mean": 0.7,
+      "classes": 1,
+      "cpu_pct": 0.0,
+      "editor_open_ms": 140.2,
+      "instantiate_ms": 15.4,
+      "output_peak": 0.0,
+      "params": 2136,
+      "scan_ms": 168.1,
+      "state_bytes": 19357,
+      "window_size": [
+       872,
+       740
+      ]
+     }
+    },
+    "linux-x64": {
+     "status": "issues",
+     "synkopa": "0.9.50",
+     "date": "2026-12-09",
+     "checks": [
+      {
+       "check": "scan",
+       "detail": "1 class(es) in 21 ms",
        "ok": true,
        "warn": false
       },
@@ -1556,7 +1678,7 @@
       },
       {
        "check": "editor",
-       "detail": "opened in 156 ms and stays open",
+       "detail": "opened in 168 ms and stays open",
        "ok": true,
        "warn": false
       },
@@ -1574,74 +1696,20 @@
       }
      ],
      "metrics": {
-      "block_us_max": 2.4,
+      "block_us_max": 2.5,
       "block_us_mean": 0.8,
       "classes": 1,
       "cpu_pct": 0.0,
-      "editor_open_ms": 155.6,
-      "instantiate_ms": 13.6,
+      "editor_open_ms": 168.1,
+      "instantiate_ms": 14.0,
       "output_peak": 0.0,
       "params": 2136,
-      "scan_ms": 65.6,
+      "scan_ms": 20.9,
       "state_bytes": 19357,
       "window_size": [
        872,
        740
       ]
-     }
-    },
-    "linux-x64": {
-     "status": "fails",
-     "synkopa": "0.9.50",
-     "date": "2026-12-09",
-     "checks": [
-      {
-       "check": "scan",
-       "detail": "1 class(es) in 21 ms",
-       "ok": true,
-       "warn": false
-      },
-      {
-       "check": "instantiate",
-       "detail": "1 of 1 class(es) loaded; slowest 13 ms",
-       "ok": true,
-       "warn": false
-      },
-      {
-       "check": "audio",
-       "detail": "Stochas stays silent for a held chord with its default settings",
-       "ok": true,
-       "warn": true
-      },
-      {
-       "check": "rates",
-       "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
-       "ok": true,
-       "warn": false
-      },
-      {
-       "check": "state",
-       "detail": "19357 bytes; 2136 parameters restore",
-       "ok": true,
-       "warn": false
-      },
-      {
-       "check": "editor",
-       "detail": "the plugin crashed during `editor` (exit status: 1)",
-       "ok": false,
-       "warn": false
-      }
-     ],
-     "metrics": {
-      "block_us_max": 2.6,
-      "block_us_mean": 0.8,
-      "classes": 1,
-      "cpu_pct": 0.0,
-      "instantiate_ms": 13.3,
-      "output_peak": 0.0,
-      "params": 2136,
-      "scan_ms": 20.9,
-      "state_bytes": 19357
      }
     }
    },
@@ -1695,25 +1763,25 @@
    "open_source": true,
    "verified": {
     "windows-x64": {
-     "status": "works",
+     "status": "issues",
      "synkopa": "0.9.50",
      "date": "2026-12-09",
      "checks": [
       {
        "check": "scan",
-       "detail": "2 class(es) in 1676 ms",
+       "detail": "2 class(es) in 295 ms",
        "ok": true,
        "warn": false
       },
       {
        "check": "instantiate",
-       "detail": "2 of 2 class(es) loaded; slowest 147 ms",
+       "detail": "2 of 2 class(es) loaded; slowest 700 ms",
        "ok": true,
        "warn": false
       },
       {
        "check": "audio",
-       "detail": "finite output, peak 0.73, 0.5% of one core at 48 kHz/512",
+       "detail": "finite output, peak 0.86, 0.6% of one core at 48 kHz/512",
        "ok": true,
        "warn": false
       },
@@ -1725,13 +1793,13 @@
       },
       {
        "check": "state",
-       "detail": "50263 bytes; 2855 parameters restore",
+       "detail": "8 of 8 changed parameters (of 2855) come back different after loading the saved state",
        "ok": true,
-       "warn": false
+       "warn": true
       },
       {
        "check": "editor",
-       "detail": "opened in 261 ms and stays open",
+       "detail": "opened in 314 ms and stays open",
        "ok": true,
        "warn": false
       },
@@ -1749,16 +1817,16 @@
       }
      ],
      "metrics": {
-      "block_us_max": 490.5,
-      "block_us_mean": 50.2,
+      "block_us_max": 627.7,
+      "block_us_mean": 65.1,
       "classes": 2,
-      "cpu_pct": 0.5,
-      "editor_open_ms": 260.7,
-      "instantiate_ms": 146.7,
-      "output_peak": 0.725,
+      "cpu_pct": 0.6,
+      "editor_open_ms": 314.2,
+      "instantiate_ms": 700.2,
+      "output_peak": 0.862,
       "params": 2855,
-      "scan_ms": 1676.4,
-      "state_bytes": 50263,
+      "scan_ms": 294.5,
+      "state_bytes": 51877,
       "window_size": [
        929,
        607
@@ -1766,25 +1834,25 @@
      }
     },
     "linux-x64": {
-     "status": "fails",
+     "status": "issues",
      "synkopa": "0.9.50",
      "date": "2026-12-09",
      "checks": [
       {
        "check": "scan",
-       "detail": "2 class(es) in 162 ms",
+       "detail": "2 class(es) in 163 ms",
        "ok": true,
        "warn": false
       },
       {
        "check": "instantiate",
-       "detail": "2 of 2 class(es) loaded; slowest 62 ms",
+       "detail": "2 of 2 class(es) loaded; slowest 63 ms",
        "ok": true,
        "warn": false
       },
       {
        "check": "audio",
-       "detail": "finite output, peak 0.76, 0.7% of one core at 48 kHz/512",
+       "detail": "finite output, peak 1.20, 0.7% of one core at 48 kHz/512",
        "ok": true,
        "warn": false
       },
@@ -1796,27 +1864,44 @@
       },
       {
        "check": "state",
-       "detail": "50263 bytes; 2855 parameters restore",
+       "detail": "8 of 8 changed parameters (of 2855) come back different after loading the saved state",
+       "ok": true,
+       "warn": true
+      },
+      {
+       "check": "editor",
+       "detail": "opened in 178 ms and stays open",
        "ok": true,
        "warn": false
       },
       {
-       "check": "editor",
-       "detail": "the plugin crashed during `editor` (exit status: 1)",
-       "ok": false,
+       "check": "screenshot",
+       "detail": "1605x1029",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "teardown",
+       "detail": "closed and unloaded cleanly",
+       "ok": true,
        "warn": false
       }
      ],
      "metrics": {
-      "block_us_max": 597.2,
-      "block_us_mean": 69.8,
+      "block_us_max": 707.3,
+      "block_us_mean": 70.4,
       "classes": 2,
       "cpu_pct": 0.7,
-      "instantiate_ms": 62.1,
-      "output_peak": 0.758,
+      "editor_open_ms": 178.3,
+      "instantiate_ms": 63.2,
+      "output_peak": 1.2,
       "params": 2855,
-      "scan_ms": 162.5,
-      "state_bytes": 50263
+      "scan_ms": 162.7,
+      "state_bytes": 51877,
+      "window_size": [
+       1605,
+       1029
+      ]
      }
     }
    },
@@ -1873,7 +1958,7 @@
      "checks": [
       {
        "check": "scan",
-       "detail": "1 class(es) in 107 ms",
+       "detail": "1 class(es) in 56 ms",
        "ok": true,
        "warn": false
       },
@@ -1897,9 +1982,9 @@
       },
       {
        "check": "state",
-       "detail": "1695 bytes; 2107 parameters restore",
+       "detail": "4 of 8 changed parameters (of 2107) come back different after loading the saved state",
        "ok": true,
-       "warn": false
+       "warn": true
       },
       {
        "check": "editor",
@@ -1909,15 +1994,15 @@
       }
      ],
      "metrics": {
-      "block_us_max": 41.6,
-      "block_us_mean": 25.9,
+      "block_us_max": 33.6,
+      "block_us_mean": 24.8,
       "classes": 1,
       "cpu_pct": 0.2,
-      "instantiate_ms": 12.5,
+      "instantiate_ms": 12.9,
       "output_peak": 0.35,
       "params": 2107,
-      "scan_ms": 106.5,
-      "state_bytes": 1695
+      "scan_ms": 56.0,
+      "state_bytes": 1743
      }
     },
     "linux-x64": {
@@ -1951,27 +2036,27 @@
       },
       {
        "check": "state",
-       "detail": "1695 bytes; 2107 parameters restore",
+       "detail": "4 of 8 changed parameters (of 2107) come back different after loading the saved state",
        "ok": true,
-       "warn": false
+       "warn": true
       },
       {
        "check": "editor",
-       "detail": "the plugin crashed during `editor` (exit status: 1)",
+       "detail": "the plugin crashed during `editor` (signal: 11 (SIGSEGV) (core dumped))",
        "ok": false,
        "warn": false
       }
      ],
      "metrics": {
-      "block_us_max": 50.3,
-      "block_us_mean": 31.2,
+      "block_us_max": 57.6,
+      "block_us_mean": 31.5,
       "classes": 1,
       "cpu_pct": 0.3,
-      "instantiate_ms": 10.6,
+      "instantiate_ms": 11.2,
       "output_peak": 0.35,
       "params": 2107,
-      "scan_ms": 20.8,
-      "state_bytes": 1695
+      "scan_ms": 20.9,
+      "state_bytes": 1743
      }
     }
    }
@@ -2016,13 +2101,13 @@
    "open_source": true,
    "verified": {
     "windows-x64": {
-     "status": "works",
+     "status": "issues",
      "synkopa": "0.9.50",
      "date": "2026-12-09",
      "checks": [
       {
        "check": "scan",
-       "detail": "1 class(es) in 180 ms",
+       "detail": "1 class(es) in 167 ms",
        "ok": true,
        "warn": false
       },
@@ -2034,7 +2119,7 @@
       },
       {
        "check": "audio",
-       "detail": "finite output, peak 0.35, 0.4% of one core at 48 kHz/512",
+       "detail": "finite output, peak 0.35, 0.5% of one core at 48 kHz/512",
        "ok": true,
        "warn": false
       },
@@ -2046,7 +2131,7 @@
       },
       {
        "check": "state",
-       "detail": "280 bytes; 10 parameters restore",
+       "detail": "292 bytes; 1 changed parameters (of 10) restore",
        "ok": true,
        "warn": false
       },
@@ -2058,9 +2143,9 @@
       },
       {
        "check": "screenshot",
-       "detail": "627x700",
+       "detail": "the editor drew nothing (one flat colour)",
        "ok": true,
-       "warn": false
+       "warn": true
       },
       {
        "check": "teardown",
@@ -2070,16 +2155,16 @@
       }
      ],
      "metrics": {
-      "block_us_max": 134.5,
-      "block_us_mean": 48.0,
+      "block_us_max": 66.6,
+      "block_us_mean": 50.9,
       "classes": 1,
-      "cpu_pct": 0.4,
-      "editor_open_ms": 20.8,
-      "instantiate_ms": 3.2,
+      "cpu_pct": 0.5,
+      "editor_open_ms": 21.1,
+      "instantiate_ms": 3.5,
       "output_peak": 0.35,
       "params": 10,
-      "scan_ms": 179.7,
-      "state_bytes": 280,
+      "scan_ms": 167.1,
+      "state_bytes": 292,
       "window_size": [
        627,
        700
@@ -2117,13 +2202,13 @@
       },
       {
        "check": "state",
-       "detail": "280 bytes; 10 parameters restore",
+       "detail": "292 bytes; 1 changed parameters (of 10) restore",
        "ok": true,
        "warn": false
       },
       {
        "check": "editor",
-       "detail": "opened in 71 ms and stays open",
+       "detail": "opened in 74 ms and stays open",
        "ok": true,
        "warn": false
       },
@@ -2141,16 +2226,16 @@
       }
      ],
      "metrics": {
-      "block_us_max": 79.0,
-      "block_us_mean": 51.8,
+      "block_us_max": 87.6,
+      "block_us_mean": 52.1,
       "classes": 1,
       "cpu_pct": 0.5,
-      "editor_open_ms": 71.5,
-      "instantiate_ms": 1.5,
+      "editor_open_ms": 74.1,
+      "instantiate_ms": 1.4,
       "output_peak": 0.35,
       "params": 10,
-      "scan_ms": 20.9,
-      "state_bytes": 280,
+      "scan_ms": 20.8,
+      "state_bytes": 292,
       "window_size": [
        619,
        696
@@ -2248,7 +2333,7 @@
      "checks": [
       {
        "check": "scan",
-       "detail": "19 class(es) in 3545 ms",
+       "detail": "19 class(es) in 3683 ms",
        "ok": true,
        "warn": false
       },
@@ -2278,7 +2363,7 @@
       },
       {
        "check": "editor",
-       "detail": "opened in 27 ms and stays open",
+       "detail": "opened in 22 ms and stays open",
        "ok": true,
        "warn": false
       },
@@ -2296,14 +2381,14 @@
       }
      ],
      "metrics": {
-      "block_us_max": 20.0,
-      "block_us_mean": 6.1,
+      "block_us_max": 40.8,
+      "block_us_mean": 7.6,
       "classes": 19,
       "cpu_pct": 0.1,
-      "editor_open_ms": 27.3,
-      "instantiate_ms": 4.7,
+      "editor_open_ms": 22.2,
+      "instantiate_ms": 5.0,
       "output_peak": 0.49,
-      "scan_ms": 3544.7,
+      "scan_ms": 3683.3,
       "window_size": [
        212,
        123
@@ -2347,7 +2432,7 @@
       },
       {
        "check": "editor",
-       "detail": "opened in 39 ms and stays open",
+       "detail": "opened in 41 ms and stays open",
        "ok": true,
        "warn": false
       },
@@ -2365,14 +2450,14 @@
       }
      ],
      "metrics": {
-      "block_us_max": 30.7,
-      "block_us_mean": 9.4,
+      "block_us_max": 29.4,
+      "block_us_mean": 9.3,
       "classes": 19,
       "cpu_pct": 0.1,
-      "editor_open_ms": 38.7,
-      "instantiate_ms": 1.5,
+      "editor_open_ms": 41.5,
+      "instantiate_ms": 1.6,
       "output_peak": 0.49,
-      "scan_ms": 858.6,
+      "scan_ms": 858.7,
       "window_size": [
        212,
        123

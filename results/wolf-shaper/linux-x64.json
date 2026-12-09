@@ -27,13 +27,13 @@
     },
     {
       "check": "state",
-      "detail": "280 bytes; 10 parameters restore",
+      "detail": "292 bytes; 1 changed parameters (of 10) restore",
       "ok": true,
       "warn": false
     },
     {
       "check": "editor",
-      "detail": "opened in 71 ms and stays open",
+      "detail": "opened in 74 ms and stays open",
       "ok": true,
       "warn": false
     },
@@ -61,16 +61,16 @@
     }
   ],
   "metrics": {
-    "block_us_max": 79.0,
-    "block_us_mean": 51.8,
+    "block_us_max": 87.6,
+    "block_us_mean": 52.1,
     "classes": 1,
     "cpu_pct": 0.5,
-    "editor_open_ms": 71.5,
-    "instantiate_ms": 1.5,
+    "editor_open_ms": 74.1,
+    "instantiate_ms": 1.4,
     "output_peak": 0.35,
     "params": 10,
-    "scan_ms": 20.9,
-    "state_bytes": 280,
+    "scan_ms": 20.8,
+    "state_bytes": 292,
     "window_size": [
       619,
       696

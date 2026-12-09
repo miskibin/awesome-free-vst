@@ -9,7 +9,7 @@
     },
     {
       "check": "instantiate",
-      "detail": "4 of 4 class(es) loaded; slowest 6 ms",
+      "detail": "4 of 4 class(es) loaded; slowest 5 ms",
       "ok": true,
       "warn": false
     },
@@ -27,13 +27,13 @@
     },
     {
       "check": "state",
-      "detail": "377 bytes; 18 parameters restore",
+      "detail": "378 bytes; 8 changed parameters (of 18) restore",
       "ok": true,
       "warn": false
     },
     {
       "check": "editor",
-      "detail": "opened in 46 ms and stays open",
+      "detail": "opened in 48 ms and stays open",
       "ok": true,
       "warn": false
     },
@@ -85,16 +85,16 @@
     }
   ],
   "metrics": {
-    "block_us_max": 225.7,
-    "block_us_mean": 184.6,
+    "block_us_max": 236.2,
+    "block_us_mean": 185.1,
     "classes": 4,
     "cpu_pct": 1.7,
-    "editor_open_ms": 45.9,
-    "instantiate_ms": 2.1,
+    "editor_open_ms": 47.9,
+    "instantiate_ms": 2.2,
     "output_peak": 0.398,
     "params": 18,
-    "scan_ms": 83.1,
-    "state_bytes": 377,
+    "scan_ms": 83.3,
+    "state_bytes": 378,
     "window_size": [
       920,
       375

@@ -3,7 +3,7 @@
   "checks": [
     {
       "check": "scan",
-      "detail": "1 class(es) in 106 ms",
+      "detail": "1 class(es) in 66 ms",
       "ok": true,
       "warn": false
     },
@@ -27,9 +27,9 @@
     },
     {
       "check": "state",
-      "detail": "1949 bytes; 2110 parameters restore",
+      "detail": "3 of 8 changed parameters (of 2110) come back different after loading the saved state",
       "ok": true,
-      "warn": false
+      "warn": true
     },
     {
       "check": "editor",
@@ -49,15 +49,15 @@
     }
   ],
   "metrics": {
-    "block_us_max": 58.0,
-    "block_us_mean": 35.8,
+    "block_us_max": 50.8,
+    "block_us_mean": 36.4,
     "classes": 1,
     "cpu_pct": 0.3,
-    "instantiate_ms": 11.5,
+    "instantiate_ms": 12.4,
     "output_peak": 0.004,
     "params": 2110,
-    "scan_ms": 106.4,
-    "state_bytes": 1949
+    "scan_ms": 65.8,
+    "state_bytes": 2000
   },
   "os": "windows",
   "seconds": 0.3,
