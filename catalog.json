@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-09T12:19:55Z",
+ "generated": "2026-12-09T12:59:42Z",
  "plugins": [
   {
    "id": "aida-x",
@@ -134,6 +134,7 @@
      }
     }
    },
+   "stars": 280,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/aida-x-linux-x64.png",
     "width": 940,
@@ -324,6 +325,7 @@
      }
     }
    },
+   "stars": 764,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/airwindows-consolidated-linux-x64.png",
     "width": 600,
@@ -359,7 +361,8 @@
     }
    },
    "open_source": true,
-   "verified": {}
+   "verified": {},
+   "stars": 601
   },
   {
    "id": "ca-72",
@@ -546,6 +549,7 @@
      }
     }
    },
+   "stars": 234,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/ca-72-linux-x64.png",
     "width": 2048,
@@ -582,7 +586,8 @@
     }
    },
    "open_source": true,
-   "verified": {}
+   "verified": {},
+   "stars": 3299
   },
   {
    "id": "chow-tape-model",
@@ -613,7 +618,8 @@
     }
    },
    "open_source": true,
-   "verified": {}
+   "verified": {},
+   "stars": 1476
   },
   {
    "id": "dexed",
@@ -798,6 +804,7 @@
      }
     }
    },
+   "stars": 3711,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/dexed-linux-x64.png",
     "width": 866,
@@ -994,6 +1001,7 @@
      }
     }
    },
+   "stars": 1183,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/dragonfly-reverb-linux-x64.png",
     "width": 920,
@@ -1182,6 +1190,7 @@
      }
     }
    },
+   "stars": 184,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/filtr-linux-x64.png",
     "width": 648,
@@ -1372,6 +1381,7 @@
      }
     }
    },
+   "stars": 657,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/fire-linux-x64.png",
     "width": 1008,
@@ -1561,6 +1571,7 @@
      }
     }
    },
+   "stars": 333,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/gate12-linux-x64.png",
     "width": 648,
@@ -1674,6 +1685,7 @@
      }
     }
    },
+   "stars": 203,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/geonkick-linux-x64.png",
     "width": 940,
@@ -1865,6 +1877,7 @@
      }
     }
    },
+   "stars": 325,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/jc303-linux-x64.png",
     "width": 930,
@@ -2054,6 +2067,7 @@
      }
     }
    },
+   "stars": 548,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/ob-xf-linux-x64.png",
     "width": 1158,
@@ -2244,6 +2258,7 @@
      }
     }
    },
+   "stars": 88,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/overtonium-linux-x64.png",
     "width": 1358,
@@ -2434,7 +2449,8 @@
       ]
      }
     }
-   }
+   },
+   "stars": 85
   },
   {
    "id": "reevr",
@@ -2618,6 +2634,7 @@
      }
     }
    },
+   "stars": 308,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/reevr-linux-x64.png",
     "width": 698,
@@ -2807,6 +2824,7 @@
      }
     }
    },
+   "stars": 674,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/ripplerx-linux-x64.png",
     "width": 650,
@@ -2838,7 +2856,8 @@
     }
    },
    "open_source": true,
-   "verified": {}
+   "verified": {},
+   "stars": 103
   },
   {
    "id": "six-sines",
@@ -3024,6 +3043,7 @@
      }
     }
    },
+   "stars": 318,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/six-sines-linux-x64.png",
     "width": 1056,
@@ -3214,6 +3234,7 @@
      }
     }
    },
+   "stars": 86,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/smexoscope-linux-x64.png",
     "width": 825,
@@ -3404,6 +3425,7 @@
      }
     }
    },
+   "stars": 569,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/stochas-linux-x64.png",
     "width": 872,
@@ -3596,6 +3618,7 @@
      }
     }
    },
+   "stars": 4212,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/surge-xt-linux-x64.png",
     "width": 1605,
@@ -3785,6 +3808,7 @@
      }
     }
    },
+   "stars": 322,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/time12-linux-x64.png",
     "width": 648,
@@ -4051,6 +4075,7 @@
      }
     }
    },
+   "stars": 395,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/uhhyou-plugins-linux-x64.png",
     "width": 970,
@@ -4242,6 +4267,7 @@
      }
     }
    },
+   "stars": 20,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/unravel-linux-x64.png",
     "width": 488,
@@ -4432,6 +4458,7 @@
      }
     }
    },
+   "stars": 73,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/warpcore-linux-x64.png",
     "width": 488,
@@ -4623,6 +4650,7 @@
      }
     }
    },
+   "stars": 43,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/wetdelay-linux-x64.png",
     "width": 526,
@@ -4813,6 +4841,7 @@
      }
     }
    },
+   "stars": 39,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/wetreverb-linux-x64.png",
     "width": 526,
@@ -5001,6 +5030,7 @@
      }
     }
    },
+   "stars": 266,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/wolf-shaper-linux-x64.png",
     "width": 619,
@@ -5116,6 +5146,7 @@
      }
     }
    },
+   "stars": 243,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/zl-compressor-linux-x64.png",
     "width": 608,
@@ -5230,7 +5261,8 @@
       ]
      }
     }
-   }
+   },
+   "stars": 1108
   }
  ]
 }

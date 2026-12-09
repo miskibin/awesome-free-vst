@@ -5,6 +5,7 @@
     python scripts/catalog.py pin <id> [<id>...]  # download, fill sha256 / size / bundles
     python scripts/catalog.py check <id> --checker PATH [--platform windows-x64]
                                                   # run synkopa-plugin-check, write results/ + screenshots/
+    python scripts/catalog.py stars               # stars.json: GitHub stars of each `source` repository
     python scripts/catalog.py build               # catalog.json + the README table
     python scripts/catalog.py changed <base-ref>  # ids whose manifest changed since base-ref
     python scripts/catalog.py summary <platform>  # Markdown table of the results (CI job summary)
@@ -31,6 +32,7 @@ ROOT = Path(__file__).resolve().parent.parent
 PLUGINS = ROOT / "plugins"
 RESULTS = ROOT / "results"
 SHOTS = ROOT / "screenshots"
+STARS = ROOT / "stars.json"
 RAW = "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main"
 
 PLATFORMS = ["windows-x64", "linux-x64", "macos-universal", "macos-arm64", "macos-x64"]
@@ -287,6 +289,49 @@ def cmd_check(args) -> int:
     return worst if args.strict else 0
 
 
+# ---------------------------------------------------------------- stars
+
+GITHUB_REPO = re.compile(r"^https://github\.com/([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+?)(?:\.git)?/?$")
+
+
+def github_repo(url: str | None) -> str | None:
+    m = GITHUB_REPO.match(url or "")
+    return f"{m[1]}/{m[2]}" if m else None
+
+
+def load_stars() -> dict:
+    try:
+        return json.loads(STARS.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return {}
+
+
+def cmd_stars(_args) -> int:
+    """Asks GitHub how many stars each plugin's repository has. A repository that cannot be read
+    this time keeps its last count, so one bad request never drops a number from the catalog."""
+    old, out, failed = load_stars(), {}, 0
+    headers = {"User-Agent": UA, "Accept": "application/vnd.github+json"}
+    if token := os.environ.get("GITHUB_TOKEN"):
+        headers["Authorization"] = f"Bearer {token}"
+    for pid in all_ids():
+        repo = github_repo(load(pid).get("source"))
+        if not repo:
+            continue
+        try:
+            req = urllib.request.Request(f"https://api.github.com/repos/{repo}", headers=headers)
+            with urllib.request.urlopen(req, timeout=30) as r:
+                n = json.load(r)["stargazers_count"]
+            out[pid] = {"repo": repo, "stars": int(n), "date": dt.date.today().isoformat()}
+        except Exception as e:  # noqa: BLE001 - keep the last count
+            failed += 1
+            print(f"{pid}: {repo}: {e}")
+            if old.get(pid, {}).get("repo") == repo:
+                out[pid] = old[pid]
+    STARS.write_text(json.dumps(out, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    print(f"stars.json: {len(out)} repositories, {failed} not read")
+    return 0
+
+
 # ---------------------------------------------------------------- build
 
 def png_size(path: Path) -> tuple[int, int] | None:
@@ -296,7 +341,7 @@ def png_size(path: Path) -> tuple[int, int] | None:
     return int.from_bytes(head[16:20], "big"), int.from_bytes(head[20:24], "big")
 
 
-def entry(pid: str) -> dict:
+def entry(pid: str, stars: dict) -> dict:
     d = load(pid)
     d.pop("$schema", None)
     d.pop("class", None)
@@ -310,6 +355,9 @@ def entry(pid: str) -> dict:
             if r.get("version") == d["version"]:
                 verified[plat] = {k: r.get(k) for k in ("status", "synkopa", "date", "checks", "metrics") if k in r}
     d["verified"] = verified
+    # GitHub stars of the `source` repository, as `catalog.py stars` last read them
+    if (s := stars.get(pid)) and s.get("repo") == github_repo(d.get("source")):
+        d["stars"] = s["stars"]
     # the editor as a current check captured it: Linux first (its own X server draws the window
     # and nothing else), Windows when Linux has none. A file is only trusted when the result for
     # the listed version says it was captured.
@@ -337,6 +385,10 @@ def status_cell(e: dict, plat: str) -> str:
     return "📦" if dl["type"] in ("installer", "page") else "⏳"
 
 
+def stars_text(n: int) -> str:
+    return f"{n / 1000:.1f}k".replace(".0k", "k") if n >= 1000 else str(n)
+
+
 def table(entries: list[dict]) -> str:
     groups = [("Instruments", "instrument"), ("Effects", "effect"), ("Bundles", "bundle")]
     out = []
@@ -349,7 +401,8 @@ def table(entries: list[dict]) -> str:
         out.append("|---|---|---|:-:|:-:|")
         for e in sorted(rows, key=lambda e: e["name"].lower()):
             lic = f"[{e['license']}]({e['source']})" if e["open_source"] else "freeware"
-            name = f"[**{e['name']}**]({e['homepage']})<br><sub>{e['developer']} · {e['category']} · v{e['version']}</sub>"
+            star = f" · ★ {stars_text(e['stars'])}" if "stars" in e else ""
+            name = f"[**{e['name']}**]({e['homepage']})<br><sub>{e['developer']} · {e['category']} · v{e['version']}{star}</sub>"
             out.append(f"| {name} | {e['description']} | {lic} | {status_cell(e, 'windows-x64')} | {status_cell(e, 'linux-x64')} |")
         out.append("")
     return "\n".join(out)
@@ -358,7 +411,8 @@ def table(entries: list[dict]) -> str:
 def cmd_build(_args) -> int:
     if cmd_validate(None):
         return 1
-    entries = [entry(pid) for pid in all_ids()]
+    stars = load_stars()
+    entries = [entry(pid, stars) for pid in all_ids()]
     catalog = {
         "schema": 1,
         "generated": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
@@ -410,6 +464,7 @@ def main() -> int:
     p.add_argument("--timeout", type=int, default=120)
     p.add_argument("--strict", action="store_true", help="exit 1 when a plugin fails")
     p.set_defaults(fn=cmd_check)
+    sub.add_parser("stars").set_defaults(fn=cmd_stars)
     sub.add_parser("build").set_defaults(fn=cmd_build)
     p = sub.add_parser("summary")
     p.add_argument("platform")
