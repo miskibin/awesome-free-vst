@@ -3,19 +3,19 @@
   "checks": [
     {
       "check": "scan",
-      "detail": "1 class(es) in 120 ms",
+      "detail": "1 class(es) in 66 ms",
       "ok": true,
       "warn": false
     },
     {
       "check": "instantiate",
-      "detail": "1 of 1 class(es) loaded; slowest 12 ms",
+      "detail": "1 of 1 class(es) loaded; slowest 15 ms",
       "ok": true,
       "warn": false
     },
     {
       "check": "audio",
-      "detail": "finite output, peak 0.36, 1.9% of one core at 48 kHz/512",
+      "detail": "finite output, peak 0.36, 2.9% of one core at 48 kHz/512",
       "ok": true,
       "warn": false
     },
@@ -33,19 +33,7 @@
     },
     {
       "check": "editor",
-      "detail": "opened in 69 ms and stays open",
-      "ok": true,
-      "warn": false
-    },
-    {
-      "check": "screenshot",
-      "detail": "656x688",
-      "ok": true,
-      "warn": false
-    },
-    {
-      "check": "teardown",
-      "detail": "the plugin crashed during `teardown` (exit code: 0xc0000005)",
+      "detail": "the plugin crashed during `editor` (exit code: 0xc0000005)",
       "ok": false,
       "warn": false
     }
@@ -61,24 +49,19 @@
     }
   ],
   "metrics": {
-    "block_us_max": 348.6,
-    "block_us_mean": 201.0,
+    "block_us_max": 403.3,
+    "block_us_mean": 310.6,
     "classes": 1,
-    "cpu_pct": 1.9,
-    "editor_open_ms": 69.1,
-    "instantiate_ms": 12.5,
+    "cpu_pct": 2.9,
+    "instantiate_ms": 15.1,
     "output_peak": 0.361,
     "params": 2137,
-    "scan_ms": 119.8,
-    "state_bytes": 3125,
-    "window_size": [
-      656,
-      688
-    ]
+    "scan_ms": 66.2,
+    "state_bytes": 3125
   },
   "os": "windows",
-  "screenshot": true,
-  "seconds": 3.8,
+  "screenshot": false,
+  "seconds": 0.4,
   "status": "fails",
   "synkopa": "0.9.50",
   "tool": "synkopa-plugin-check",

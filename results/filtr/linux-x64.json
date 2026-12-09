@@ -15,7 +15,7 @@
     },
     {
       "check": "audio",
-      "detail": "finite output, peak 0.36, 1.7% of one core at 48 kHz/512",
+      "detail": "finite output, peak 0.36, 2.2% of one core at 48 kHz/512",
       "ok": true,
       "warn": false
     },
@@ -49,11 +49,11 @@
     }
   ],
   "metrics": {
-    "block_us_max": 238.2,
-    "block_us_mean": 180.6,
+    "block_us_max": 1577.7,
+    "block_us_mean": 235.5,
     "classes": 1,
-    "cpu_pct": 1.7,
-    "instantiate_ms": 7.8,
+    "cpu_pct": 2.2,
+    "instantiate_ms": 8.5,
     "output_peak": 0.361,
     "params": 2137,
     "scan_ms": 20.8,
