@@ -163,5 +163,10 @@
   "date": "2026-12-09",
   "repo": "ZL-Audio/ZLEqualizer",
   "stars": 1108
+ },
+ "zl-splitter": {
+  "date": "2026-12-09",
+  "repo": "ZL-Audio/ZLSplitter",
+  "stars": 172
  }
 }

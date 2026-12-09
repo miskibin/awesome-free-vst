@@ -42,7 +42,7 @@ plugins that turn out to need an account. This list is a machine-checked catalog
 ## Plugins
 
 <!-- catalog:start -->
-_33 plugins · 33 open source · 26 verified working in Synkopa_
+_34 plugins · 34 open source · 26 verified working in Synkopa_
 
 ### Instruments
 
@@ -83,6 +83,7 @@ _33 plugins · 33 open source · 26 verified working in Synkopa_
 | [**Wolf Shaper**](https://github.com/wolf-plugins/wolf-shaper)<br><sub>Wolf Plugins · distortion · v1.0.2 · ★ 266</sub> | Waveshaper where you draw the transfer curve yourself with spline points, from gentle saturation to hard folding. | [GPL-3.0](https://github.com/wolf-plugins/wolf-shaper) | ✅ | ✅ |
 | [**ZL Compressor**](https://zl-audio.github.io/plugins/zlcompressor/)<br><sub>ZL Audio · dynamics · v0.6.1 · ★ 243</sub> | Compressor with clean, classic, optical and vocal styles, a sidechain EQ, lookahead, oversampling and mid/side modes. | [AGPL-3.0](https://github.com/ZL-Audio/ZLCompressor) | 📦 | ✅ |
 | [**ZL Equalizer 2**](https://zl-audio.github.io/plugins/zlequalizer2/)<br><sub>ZL Audio · eq · v1.4.2 · ★ 1.1k</sub> | Parametric and dynamic EQ with up to 24 bands, mid/side and left/right modes, sidechain, a spectrum analyzer and match EQ. | [AGPL-3.0](https://github.com/ZL-Audio/ZLEqualizer) | 📦 | ⚠️ |
+| [**ZL Splitter**](https://github.com/ZL-Audio/ZLSplitter)<br><sub>ZL Audio · utility · v0.4.0 · ★ 172</sub> | Splits a signal into left/right, mid/side, low/high, transient/steady or peak/steady parts for separate processing. | [AGPL-3.0](https://github.com/ZL-Audio/ZLSplitter) | 📦 | ⚠️ |
 
 ### Bundles
 

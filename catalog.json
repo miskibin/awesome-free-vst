@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-09T13:42:35Z",
+ "generated": "2026-12-09T13:57:06Z",
  "plugins": [
   {
    "id": "aida-x",
@@ -5453,6 +5453,113 @@
     }
    },
    "stars": 1108
+  },
+  {
+   "id": "zl-splitter",
+   "name": "ZL Splitter",
+   "developer": "ZL Audio",
+   "description": "Splits a signal into left/right, mid/side, low/high, transient/steady or peak/steady parts for separate processing.",
+   "kind": "effect",
+   "category": "utility",
+   "tags": [
+    "crossover",
+    "transient"
+   ],
+   "license": "AGPL-3.0",
+   "source": "https://github.com/ZL-Audio/ZLSplitter",
+   "homepage": "https://github.com/ZL-Audio/ZLSplitter",
+   "version": "0.4.0",
+   "released": "2026-11-07",
+   "downloads": {
+    "windows-x64": {
+     "type": "installer",
+     "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.4.0/ZL.Splitter-0.4.0-Windows-x86-64.msi"
+    },
+    "linux-x64": {
+     "type": "zip",
+     "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.4.0/ZL.Splitter-0.4.0-Linux-x86-64.zip",
+     "sha256": "8fdc1d90f73a44301ab0709a3a2c59bd890975d798038d3dda25cb0b557fcf4d",
+     "size": 5582709,
+     "bundles": [
+      "VST3/ZL Splitter.vst3"
+     ]
+    }
+   },
+   "open_source": true,
+   "verified": {
+    "linux-x64": {
+     "status": "issues",
+     "synkopa": "0.9.50",
+     "date": "2026-12-09",
+     "checks": [
+      {
+       "check": "scan",
+       "detail": "1 class(es) in 21 ms",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "instantiate",
+       "detail": "1 of 1 class(es) loaded; slowest 8 ms",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "audio",
+       "detail": "finite output, peak 0.35, 0.1% of one core at 48 kHz/512",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "rates",
+       "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "state",
+       "detail": "1258 bytes; 8 changed parameters (of 16) restore",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "editor",
+       "detail": "opened in 79 ms and stays open",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "screenshot",
+       "detail": "the editor drew nothing (one flat colour)",
+       "ok": true,
+       "warn": true
+      },
+      {
+       "check": "teardown",
+       "detail": "closed and unloaded cleanly",
+       "ok": true,
+       "warn": false
+      }
+     ],
+     "metrics": {
+      "block_us_max": 16.0,
+      "block_us_mean": 7.5,
+      "classes": 1,
+      "cpu_pct": 0.1,
+      "editor_open_ms": 79.1,
+      "instantiate_ms": 7.8,
+      "output_peak": 0.35,
+      "params": 16,
+      "scan_ms": 20.9,
+      "state_bytes": 1258,
+      "window_size": [
+       608,
+       405
+      ]
+     }
+    }
+   },
+   "stars": 172
   }
  ]
 }
