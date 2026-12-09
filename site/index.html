@@ -72,6 +72,12 @@ dialog::backdrop { background: rgb(0 0 0 / .6); backdrop-filter: blur(4px); }
 .d-body h2 { margin: 0; font-size: 26px; font-weight: 600; letter-spacing: -0.025em; }
 .d-body .sub { font-size: 14px; }
 .d-body p { color: var(--muted); margin: 14px 0 0; }
+.links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.links a { display: inline-flex; align-items: center; gap: 8px; height: 34px; padding: 0 14px; border-radius: 8px; border: 1px solid var(--line); font-size: 13.5px; font-weight: 500; }
+.links a:hover { border-color: var(--muted); }
+.links a.primary { background: var(--text); color: var(--bg); border-color: var(--text); }
+.links a.primary:hover { opacity: .88; }
+.links a small { color: inherit; opacity: .6; font-weight: 400; font-size: 12.5px; }
 .note { margin-top: 14px; font-size: 13.5px; color: var(--muted); padding-left: 12px; border-left: 2px solid var(--warn); }
 .checks { margin-top: 24px; }
 .checks h3, .side h3 { font-size: 12px; font-weight: 500; color: var(--faint); text-transform: uppercase; letter-spacing: .06em; margin: 0 0 10px; }
@@ -196,6 +202,10 @@ function platBlock(p, plat) {
   return `<div class="plat"><div class="plat-head"><i class="dot ${s.cls}"></i>${OS[plat]}<span class="st">${s.label}</span></div>${items ? `<ul>${items}</ul>` : ""}${meta ? `<div class="meta">${meta}</div>` : ""}</div>`;
 }
 
+function host(url) {
+  try { const u = new URL(url); return u.hostname === "github.com" ? "GitHub" : u.hostname.replace(/^www\./, ""); } catch { return ""; }
+}
+
 function open(p) {
   const d = $("detail");
   const dls = Object.entries(p.downloads).map(([k, x]) =>
@@ -206,6 +216,11 @@ function open(p) {
       <div>
         <h2 id="d-name">${esc(p.name)}</h2>
         <div class="sub">${esc(p.developer)}</div>
+        <div class="links">
+          <a class="primary" href="${esc(p.homepage)}" target="_blank" rel="noopener">Website <small>${esc(host(p.homepage))} ↗</small></a>
+          ${p.source ? `<a href="${esc(p.source)}" target="_blank" rel="noopener">Source code <small>${esc(host(p.source))} ↗</small></a>` : ""}
+          ${p.donate ? `<a href="${esc(p.donate)}" target="_blank" rel="noopener">Support the developer <small>↗</small></a>` : ""}
+        </div>
         <p>${esc(p.description)}</p>
         ${p.notes ? `<div class="note">${esc(p.notes)}</div>` : ""}
         <div class="checks"><h3>Checks</h3>${platBlock(p, "windows-x64")}${platBlock(p, "linux-x64")}</div>
@@ -220,7 +235,7 @@ function open(p) {
           <dt>Tags</dt><dd>${p.tags.map(esc).join(", ")}</dd>
         </dl>
         <h3>Download</h3>
-        <div class="dl">${dls}<a href="${esc(p.homepage)}">Website<span>↗</span></a></div>
+        <div class="dl">${dls}</div>
       </div>
     </div>`;
   d.querySelector(".close").onclick = () => d.close();
