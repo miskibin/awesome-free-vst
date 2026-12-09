@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "airwindows-consolidated",
+  "name": "Airwindows Consolidated",
+  "developer": "Chris Johnson, packaged by Paul Walker",
+  "description": "Every Airwindows processor (hundreds of saturators, consoles, reverbs, EQs and oddities) behind one browsable plugin.",
+  "kind": "bundle",
+  "category": "suite",
+  "tags": [
+    "saturation",
+    "console",
+    "mixing",
+    "mastering"
+  ],
+  "license": "MIT",
+  "source": "https://github.com/baconpaul/airwin2rack",
+  "homepage": "https://www.airwindows.com/",
+  "version": "2026-12-06",
+  "released": "2026-12-06",
+  "notes": "Built continuously; the listed build is replaced upstream, so the weekly check moves it forward.",
+  "downloads": {
+    "windows-x64": {
+      "type": "zip",
+      "url": "https://github.com/baconpaul/airwin2rack/releases/download/DAWPlugin/AirwindowsConsolidated-2026-12-06-d5f0b93-Windows.zip",
+      "sha256": "8c1ede5953a4612ecd042d5485716431356f30291fed7cfe85d75ac78d85ddaf",
+      "size": 13982854,
+      "bundles": [
+        "Airwindows Consolidated.vst3"
+      ]
+    },
+    "linux-x64": {
+      "type": "zip",
+      "url": "https://github.com/baconpaul/airwin2rack/releases/download/DAWPlugin/AirwindowsConsolidated-2026-12-06-d5f0b93-Linux.zip",
+      "sha256": "0c139844cdae89a614e27dca6fd573a33f8c91bbc3829ad775e968530177f203",
+      "size": 33958987,
+      "bundles": [
+        "awcons-products/Airwindows Consolidated.vst3"
+      ]
+    }
+  }
+}

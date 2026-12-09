@@ -1,0 +1,741 @@
+{
+ "schema": 1,
+ "generated": "2026-12-09T09:12:24Z",
+ "plugins": [
+  {
+   "id": "aida-x",
+   "name": "AIDA-X",
+   "developer": "Aida DSP",
+   "description": "Neural amp and pedal model player with cabinet impulse responses; load community AIDA-X/NAM-style captures of real gear.",
+   "kind": "effect",
+   "category": "amp-sim",
+   "tags": [
+    "guitar",
+    "neural",
+    "cabinet",
+    "ir"
+   ],
+   "license": "GPL-3.0",
+   "source": "https://github.com/AidaDSP/AIDA-X",
+   "homepage": "https://github.com/AidaDSP/AIDA-X",
+   "version": "1.1.0",
+   "released": "2024-02-01",
+   "downloads": {
+    "windows-x64": {
+     "type": "zip",
+     "url": "https://github.com/AidaDSP/AIDA-X/releases/download/1.1.0/AIDA-X-1.1.0-win64.zip",
+     "sha256": "648612e80a598b17778374e42c54fdddd4199a844f7b290ad38f6b3256551425",
+     "size": 7620387,
+     "bundles": [
+      "AIDA-X-1.1.0/AIDA-X.vst3"
+     ]
+    },
+    "linux-x64": {
+     "type": "tar.xz",
+     "url": "https://github.com/AidaDSP/AIDA-X/releases/download/1.1.0/AIDA-X-1.1.0-linux-x86_64.tar.xz",
+     "sha256": "292b94f635e8adec95f23280fc94f1b6dd954b8a9440f3e51b7e9faa8bdbe543",
+     "size": 1966228,
+     "bundles": [
+      "AIDA-X-1.1.0/AIDA-X.vst3"
+     ]
+    }
+   },
+   "open_source": true,
+   "verified": {}
+  },
+  {
+   "id": "airwindows-consolidated",
+   "name": "Airwindows Consolidated",
+   "developer": "Chris Johnson, packaged by Paul Walker",
+   "description": "Every Airwindows processor (hundreds of saturators, consoles, reverbs, EQs and oddities) behind one browsable plugin.",
+   "kind": "bundle",
+   "category": "suite",
+   "tags": [
+    "saturation",
+    "console",
+    "mixing",
+    "mastering"
+   ],
+   "license": "MIT",
+   "source": "https://github.com/baconpaul/airwin2rack",
+   "homepage": "https://www.airwindows.com/",
+   "version": "2026-12-06",
+   "released": "2026-12-06",
+   "notes": "Built continuously; the listed build is replaced upstream, so the weekly check moves it forward.",
+   "downloads": {
+    "windows-x64": {
+     "type": "zip",
+     "url": "https://github.com/baconpaul/airwin2rack/releases/download/DAWPlugin/AirwindowsConsolidated-2026-12-06-d5f0b93-Windows.zip",
+     "sha256": "8c1ede5953a4612ecd042d5485716431356f30291fed7cfe85d75ac78d85ddaf",
+     "size": 13982854,
+     "bundles": [
+      "Airwindows Consolidated.vst3"
+     ]
+    },
+    "linux-x64": {
+     "type": "zip",
+     "url": "https://github.com/baconpaul/airwin2rack/releases/download/DAWPlugin/AirwindowsConsolidated-2026-12-06-d5f0b93-Linux.zip",
+     "sha256": "0c139844cdae89a614e27dca6fd573a33f8c91bbc3829ad775e968530177f203",
+     "size": 33958987,
+     "bundles": [
+      "awcons-products/Airwindows Consolidated.vst3"
+     ]
+    }
+   },
+   "open_source": true,
+   "verified": {}
+  },
+  {
+   "id": "byod",
+   "name": "BYOD",
+   "developer": "Chowdhury DSP",
+   "description": "Build-your-own guitar distortion: wire drives, amps, tone stacks, cabinets and utilities into a pedalboard graph.",
+   "kind": "effect",
+   "category": "amp-sim",
+   "tags": [
+    "guitar",
+    "pedalboard",
+    "overdrive",
+    "modular"
+   ],
+   "license": "GPL-3.0",
+   "source": "https://github.com/Chowdhury-DSP/BYOD",
+   "homepage": "https://chowdsp.com/products.html",
+   "version": "1.3.0",
+   "released": "2024-03-16",
+   "downloads": {
+    "windows-x64": {
+     "type": "installer",
+     "url": "https://github.com/Chowdhury-DSP/BYOD/releases/download/v1.3.0/BYOD-Win-64bit-1.3.0.exe"
+    },
+    "linux-x64": {
+     "type": "installer",
+     "url": "https://github.com/Chowdhury-DSP/BYOD/releases/download/v1.3.0/BYOD-Linux-x64-1.3.0.deb"
+    }
+   },
+   "open_source": true,
+   "verified": {}
+  },
+  {
+   "id": "cardinal",
+   "name": "Cardinal",
+   "developer": "DISTRHO",
+   "description": "Self-contained modular rack based on VCV Rack with over a thousand open-source modules, as an instrument or an effect.",
+   "kind": "bundle",
+   "category": "modular",
+   "tags": [
+    "modular",
+    "eurorack",
+    "vcv-rack",
+    "generative"
+   ],
+   "license": "GPL-3.0",
+   "source": "https://github.com/DISTRHO/Cardinal",
+   "homepage": "https://cardinal.kx.studio/",
+   "version": "26.02",
+   "released": "2026-02-28",
+   "notes": "Over 1 GB download; install it yourself from the release page.",
+   "downloads": {
+    "windows-x64": {
+     "type": "page",
+     "url": "https://github.com/DISTRHO/Cardinal/releases/tag/26.02"
+    },
+    "linux-x64": {
+     "type": "page",
+     "url": "https://github.com/DISTRHO/Cardinal/releases/tag/26.02"
+    }
+   },
+   "open_source": true,
+   "verified": {}
+  },
+  {
+   "id": "chow-tape-model",
+   "name": "CHOW Tape Model",
+   "developer": "Chowdhury DSP",
+   "description": "Physical model of a reel-to-reel tape machine: hysteresis saturation, wow and flutter, loss and degradation.",
+   "kind": "effect",
+   "category": "distortion",
+   "tags": [
+    "tape",
+    "saturation",
+    "wow-flutter",
+    "analog"
+   ],
+   "license": "GPL-3.0",
+   "source": "https://github.com/jatinchowdhury18/AnalogTapeModel",
+   "homepage": "https://chowdsp.com/products.html",
+   "version": "2.11.4",
+   "released": "2023-11-05",
+   "downloads": {
+    "windows-x64": {
+     "type": "installer",
+     "url": "https://github.com/jatinchowdhury18/AnalogTapeModel/releases/download/v2.11.4/ChowTapeModel-Win-64bit-2.11.4.exe"
+    },
+    "linux-x64": {
+     "type": "installer",
+     "url": "https://github.com/jatinchowdhury18/AnalogTapeModel/releases/download/v2.11.4/ChowTapeModel-Linux-x64-2.11.4.deb"
+    }
+   },
+   "open_source": true,
+   "verified": {}
+  },
+  {
+   "id": "dexed",
+   "name": "Dexed",
+   "developer": "Pascal Gauthier (asb2m10)",
+   "description": "Six-operator FM synth modelled on the DX7 that loads original DX7 sysex patch banks, with an editor that shows every operator.",
+   "kind": "instrument",
+   "category": "synth",
+   "tags": [
+    "fm",
+    "dx7",
+    "retro",
+    "presets"
+   ],
+   "license": "GPL-3.0",
+   "source": "https://github.com/asb2m10/dexed",
+   "homepage": "https://asb2m10.github.io/dexed/",
+   "version": "1.1.1",
+   "released": "2026-11-27",
+   "downloads": {
+    "windows-x64": {
+     "type": "zip",
+     "url": "https://github.com/asb2m10/dexed/releases/download/v1.1.1/Dexed-1.1.1-win.zip",
+     "sha256": "567eabcfd15674aaae51ca8cbe30b003c6562aeb18ee5bef1f86249cbb3e319c",
+     "size": 12355520,
+     "bundles": [
+      "Dexed.vst3"
+     ]
+    },
+    "linux-x64": {
+     "type": "zip",
+     "url": "https://github.com/asb2m10/dexed/releases/download/v1.1.1/Dexed-1.1.1-lnx.zip",
+     "sha256": "54127bb66a88e5dff23001d2c4141b47da233f71290b02be070e3f7326cb7ba6",
+     "size": 10448230,
+     "bundles": [
+      "Dexed.vst3"
+     ]
+    }
+   },
+   "open_source": true,
+   "verified": {}
+  },
+  {
+   "id": "dragonfly-reverb",
+   "name": "Dragonfly Reverb",
+   "developer": "Michael Willis",
+   "description": "Four algorithmic reverbs (hall, room, plate, early reflections) with musical defaults and a low CPU cost.",
+   "kind": "effect",
+   "category": "reverb",
+   "tags": [
+    "hall",
+    "room",
+    "plate",
+    "early-reflections"
+   ],
+   "license": "GPL-3.0",
+   "source": "https://github.com/michaelwillis/dragonfly-reverb",
+   "homepage": "https://michaelwillis.github.io/dragonfly-reverb/",
+   "version": "3.2.10",
+   "released": "2023-04-23",
+   "notes": "The editors are OpenGL; check the screenshot status before relying on the editor.",
+   "downloads": {
+    "windows-x64": {
+     "type": "zip",
+     "url": "https://github.com/michaelwillis/dragonfly-reverb/releases/download/3.2.10/dragonfly-reverb-3.2.10-win64.zip",
+     "sha256": "ca5f35f9dcd9a33f06490d3c92f04061a1a798cb81257d5ca5851bdda0824c66",
+     "size": 22447365,
+     "bundles": [
+      "dragonfly-reverb-3.2.10/DragonflyEarlyReflections.vst3",
+      "dragonfly-reverb-3.2.10/DragonflyHallReverb.vst3",
+      "dragonfly-reverb-3.2.10/DragonflyPlateReverb.vst3",
+      "dragonfly-reverb-3.2.10/DragonflyRoomReverb.vst3"
+     ]
+    },
+    "linux-x64": {
+     "type": "tar.xz",
+     "url": "https://github.com/michaelwillis/dragonfly-reverb/releases/download/3.2.10/dragonfly-reverb-3.2.10-linux-x86_64.tar.xz",
+     "sha256": "59f1593120de82e31dd194e2ab1536af14fec2b3ec6ec45abf6d9c8ac02ef430",
+     "size": 2267368,
+     "bundles": [
+      "dragonfly-reverb-3.2.10/DragonflyEarlyReflections.vst3",
+      "dragonfly-reverb-3.2.10/DragonflyHallReverb.vst3",
+      "dragonfly-reverb-3.2.10/DragonflyPlateReverb.vst3",
+      "dragonfly-reverb-3.2.10/DragonflyRoomReverb.vst3"
+     ]
+    }
+   },
+   "open_source": true,
+   "verified": {}
+  },
+  {
+   "id": "filtr",
+   "name": "FILT-R",
+   "developer": "tiagolr",
+   "description": "Filter whose cutoff follows a drawn envelope, tempo-synced or triggered by audio or MIDI, for rhythmic sweeps and wobbles.",
+   "kind": "effect",
+   "category": "filter",
+   "tags": [
+    "filter",
+    "envelope",
+    "rhythmic"
+   ],
+   "license": "AGPL-3.0",
+   "source": "https://github.com/tiagolr/filtr",
+   "homepage": "https://github.com/tiagolr/filtr",
+   "version": "1.3.0",
+   "released": "2026-07-06",
+   "downloads": {
+    "windows-x64": {
+     "type": "zip",
+     "url": "https://github.com/tiagolr/filtr/releases/download/v1.3.0/filtr-win-v1.3.0.zip",
+     "sha256": "7d77c3369ebc6ca8cc85baef08b1d9d8164cf79da2a2f3f4ca48fb54a9d87b98",
+     "size": 6599776,
+     "bundles": [
+      "filtr-win/VST3/FILT-R.vst3"
+     ]
+    },
+    "linux-x64": {
+     "type": "zip",
+     "url": "https://github.com/tiagolr/filtr/releases/download/v1.3.0/filtr-linux-v1.3.0.zip",
+     "sha256": "30840e30ed7cf323e7f8142aaba260b538fcdd531be74d2fdf796fb6f0dacfa0",
+     "size": 5487278,
+     "bundles": [
+      "filtr-linux/VST3/FILT-R.vst3"
+     ]
+    }
+   },
+   "open_source": true,
+   "verified": {}
+  },
+  {
+   "id": "gate12",
+   "name": "Gate-12",
+   "developer": "tiagolr",
+   "description": "Trance gate and volume shaper with drawable envelopes, twelve switchable patterns and MIDI or audio triggering.",
+   "kind": "effect",
+   "category": "modulation",
+   "tags": [
+    "gate",
+    "volume-shaper",
+    "sidechain",
+    "envelope"
+   ],
+   "license": "GPL-3.0",
+   "source": "https://github.com/tiagolr/gate12",
+   "homepage": "https://github.com/tiagolr/gate12",
+   "version": "1.3.3",
+   "released": "2026-01-21",
+   "downloads": {
+    "windows-x64": {
+     "type": "zip",
+     "url": "https://github.com/tiagolr/gate12/releases/download/v1.3.3/gate12-win-v1.3.3.zip",
+     "sha256": "93b1056a40a341452804260a165ce9ce0feaad65eedbcf192319910671f54cf5",
+     "size": 6383770,
+     "bundles": [
+      "gate12-win/VST3/GATE-12.vst3"
+     ]
+    },
+    "linux-x64": {
+     "type": "zip",
+     "url": "https://github.com/tiagolr/gate12/releases/download/v1.3.3/gate12-linux-v1.3.3.zip",
+     "sha256": "fa19ebf1cacd064c5c2fc687894ffc7400a92e9887f6db3cc3f2f59042d07cad",
+     "size": 5135883,
+     "bundles": [
+      "gate12-linux/VST3/GATE-12.vst3"
+     ]
+    }
+   },
+   "open_source": true,
+   "verified": {}
+  },
+  {
+   "id": "geonkick",
+   "name": "Geonkick",
+   "developer": "Iurie Nistor",
+   "description": "Percussion synthesizer that builds kicks, snares, hi-hats and claps from oscillators and envelopes instead of samples.",
+   "kind": "instrument",
+   "category": "drums",
+   "tags": [
+    "kick",
+    "percussion",
+    "drum-synth"
+   ],
+   "license": "GPL-3.0",
+   "source": "https://github.com/Geonkick-Synthesizer/geonkick",
+   "homepage": "https://geonkick.org/",
+   "version": "3.9.1",
+   "released": "2026-11-15",
+   "downloads": {
+    "windows-x64": {
+     "type": "installer",
+     "url": "https://github.com/Geonkick-Synthesizer/geonkick/releases/download/v3.9.1/GeonkickWindowsInstaller-v3.9.1-x86_64_basic.exe"
+    },
+    "linux-x64": {
+     "type": "zip",
+     "url": "https://github.com/Geonkick-Synthesizer/geonkick/releases/download/v3.9.1/GNULinux_binaries_v3.9.1_basic.zip",
+     "sha256": "35107da8c32f46c69ca546b1ef7c98e40f0c3570b017b70dd618161c576abdd8",
+     "size": 3557134,
+     "bundles": [
+      "GNULinux_binaries_v3.9.1_basic/lib/vst3/Geonkick.vst3"
+     ]
+    }
+   },
+   "open_source": true,
+   "verified": {}
+  },
+  {
+   "id": "reevr",
+   "name": "REEV-R",
+   "developer": "tiagolr",
+   "description": "Convolution reverb with drawable pre- and post-envelopes, for gated, swelling or ducked spaces locked to the beat.",
+   "kind": "effect",
+   "category": "reverb",
+   "tags": [
+    "convolution",
+    "ir",
+    "gated-reverb"
+   ],
+   "license": "GPL-3.0",
+   "source": "https://github.com/tiagolr/reevr",
+   "homepage": "https://github.com/tiagolr/reevr",
+   "version": "1.4.0",
+   "released": "2026-01-22",
+   "downloads": {
+    "windows-x64": {
+     "type": "zip",
+     "url": "https://github.com/tiagolr/reevr/releases/download/v1.4.0/reevr-win-v1.4.0.zip",
+     "sha256": "d22f2c2421f4d3b52040bad8878ec37c96f1c69413f231f689769833dfffb864",
+     "size": 7730204,
+     "bundles": [
+      "reevr-win/VST3/REEV-R.vst3"
+     ]
+    },
+    "linux-x64": {
+     "type": "zip",
+     "url": "https://github.com/tiagolr/reevr/releases/download/v1.4.0/reevr-linux-v1.4.0.zip",
+     "sha256": "243da8bd8b90e60372f75ddea9a6ae54c5a1dd7f2071b0050e47ed613c511f8f",
+     "size": 7549063,
+     "bundles": [
+      "reevr-linux/VST3/REEV-R.vst3"
+     ]
+    }
+   },
+   "open_source": true,
+   "verified": {}
+  },
+  {
+   "id": "ripplerx",
+   "name": "RipplerX",
+   "developer": "tiagolr",
+   "description": "Physically modelled percussion synth: two coupled resonators struck by a mallet or noise, for bells, marimbas, plucks and metal hits.",
+   "kind": "instrument",
+   "category": "synth",
+   "tags": [
+    "physical-modelling",
+    "percussion",
+    "mallet",
+    "bells"
+   ],
+   "license": "GPL-3.0",
+   "source": "https://github.com/tiagolr/ripplerx",
+   "homepage": "https://github.com/tiagolr/ripplerx",
+   "version": "1.5.20",
+   "released": "2026-12-01",
+   "downloads": {
+    "windows-x64": {
+     "type": "zip",
+     "url": "https://github.com/tiagolr/ripplerx/releases/download/v1.5.20/ripplerx-win-v1.5.20.zip",
+     "sha256": "92c77095c8f0881a1763307cea3aae7a1ffad23a1aae800e6f51aa056998bda3",
+     "size": 6953124,
+     "bundles": [
+      "ripplerx-win/VST3/RipplerX.vst3"
+     ]
+    },
+    "linux-x64": {
+     "type": "zip",
+     "url": "https://github.com/tiagolr/ripplerx/releases/download/v1.5.20/ripplerx-linux-v1.5.20.zip",
+     "sha256": "e39e0296d120c3eb4a844dfa3a72b8ed8f6091c3bacdde03d1172d985e69570f",
+     "size": 6361099,
+     "bundles": [
+      "ripplerx-linux/VST3/RipplerX.vst3"
+     ]
+    }
+   },
+   "open_source": true,
+   "verified": {}
+  },
+  {
+   "id": "sfizz",
+   "name": "sfizz",
+   "developer": "SFZ Tools",
+   "description": "Sample player for SFZ instruments, the open format behind many free pianos, drum kits and orchestral libraries.",
+   "kind": "instrument",
+   "category": "sampler",
+   "tags": [
+    "sfz",
+    "sample-player",
+    "libraries"
+   ],
+   "license": "BSD-2-Clause",
+   "source": "https://github.com/sfztools/sfizz-ui",
+   "homepage": "https://sfz.tools/sfizz/",
+   "version": "1.2.3",
+   "released": "2024-01-14",
+   "notes": "Needs SFZ instruments, which you download separately.",
+   "downloads": {
+    "windows-x64": {
+     "type": "installer",
+     "url": "https://github.com/sfztools/sfizz-ui/releases/download/1.2.3/sfizz-1.2.3-win64.exe"
+    }
+   },
+   "open_source": true,
+   "verified": {}
+  },
+  {
+   "id": "stochas",
+   "name": "Stochas",
+   "developer": "Surge Synth Team",
+   "description": "Probability-driven step sequencer that sends MIDI to other instruments, for evolving patterns that never quite repeat.",
+   "kind": "instrument",
+   "category": "creative",
+   "tags": [
+    "sequencer",
+    "generative",
+    "midi",
+    "probability"
+   ],
+   "license": "GPL-3.0",
+   "source": "https://github.com/surge-synthesizer/stochas",
+   "homepage": "https://stochas.org/",
+   "version": "1.4.0",
+   "released": "2026-11-19",
+   "notes": "Produces MIDI, not sound: route its output to an instrument.",
+   "downloads": {
+    "windows-x64": {
+     "type": "zip",
+     "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.4.0/stochas-1.4.0.bd4e22c-win.zip",
+     "sha256": "639f8aaf2cde25eb98c83b0f0614d5d041f46422eeb7839f99a7d3e43b3134ec",
+     "size": 6216951,
+     "bundles": [
+      "zip/x64/Stochas.vst3"
+     ]
+    },
+    "linux-x64": {
+     "type": "tar.gz",
+     "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.4.0/stochas-1.4.0.bd4e22c.linux-x86_64.tgz",
+     "sha256": "02d32f7cf6b4a18e6cc42f61f1b4a6da6bb025b535ba7f65a86dbc6fb4e81a5a",
+     "size": 13189426,
+     "bundles": [
+      "Stochas/Stochas.vst3"
+     ]
+    }
+   },
+   "open_source": true,
+   "verified": {}
+  },
+  {
+   "id": "surge-xt",
+   "name": "Surge XT",
+   "developer": "Surge Synth Team",
+   "description": "Deep hybrid synth with wavetable, FM, sample and virtual-analog oscillators, two filter units per voice and a large effects rack.",
+   "kind": "instrument",
+   "category": "synth",
+   "tags": [
+    "wavetable",
+    "fm",
+    "subtractive",
+    "mpe",
+    "presets"
+   ],
+   "license": "GPL-3.0",
+   "source": "https://github.com/surge-synthesizer/surge",
+   "homepage": "https://surge-synthesizer.github.io/",
+   "version": "1.3.4",
+   "released": "2024-08-11",
+   "downloads": {
+    "windows-x64": {
+     "type": "zip",
+     "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-win64-1.3.4-pluginsonly.zip",
+     "sha256": "564e162c560af07ad4ed47fe1bfcd827cf97a575de30d06c48249aad2e7c35e6",
+     "size": 49093875,
+     "bundles": [
+      "Surge XT Effects.vst3",
+      "Surge XT.vst3"
+     ]
+    },
+    "linux-x64": {
+     "type": "tar.gz",
+     "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-linux-1.3.4-pluginsonly.tar.gz",
+     "sha256": "dd431b75f5fa197c4bffa6ca27ca46970f0a94c834119bb1db7decdeec4c28db",
+     "size": 97294804,
+     "bundles": [
+      "Surge XT Effects.vst3",
+      "Surge XT.vst3"
+     ]
+    }
+   },
+   "open_source": true,
+   "verified": {}
+  },
+  {
+   "id": "time12",
+   "name": "TIME-12",
+   "developer": "tiagolr",
+   "description": "Delay whose time is modulated by a drawn envelope, for tape-stop, stutter, pitch-bend and reverse-style effects in sync.",
+   "kind": "effect",
+   "category": "delay",
+   "tags": [
+    "delay",
+    "tape-stop",
+    "stutter",
+    "envelope"
+   ],
+   "license": "GPL-3.0",
+   "source": "https://github.com/tiagolr/time12",
+   "homepage": "https://github.com/tiagolr/time12",
+   "version": "1.2.3",
+   "released": "2026-01-11",
+   "downloads": {
+    "windows-x64": {
+     "type": "zip",
+     "url": "https://github.com/tiagolr/time12/releases/download/v1.2.3/time12-win-v1.2.3.zip",
+     "sha256": "b5699e49850826a8279e315d51cc8cf92636fc98d5d649bcfadd7ae026982989",
+     "size": 5539406,
+     "bundles": [
+      "time12-win/VST3/TIME-12.vst3"
+     ]
+    },
+    "linux-x64": {
+     "type": "zip",
+     "url": "https://github.com/tiagolr/time12/releases/download/v1.2.3/time12-linux-v1.2.3.zip",
+     "sha256": "d1e19e0c2e5332626af3077d4dd98dcaeb4b4c2b33ee74c267a732c29df10613",
+     "size": 5066023,
+     "bundles": [
+      "time12-linux/VST3/TIME-12.vst3"
+     ]
+    }
+   },
+   "open_source": true,
+   "verified": {}
+  },
+  {
+   "id": "wolf-shaper",
+   "name": "Wolf Shaper",
+   "developer": "Wolf Plugins",
+   "description": "Waveshaper where you draw the transfer curve yourself with spline points, from gentle saturation to hard folding.",
+   "kind": "effect",
+   "category": "distortion",
+   "tags": [
+    "waveshaper",
+    "saturation",
+    "drawable"
+   ],
+   "license": "GPL-3.0",
+   "source": "https://github.com/wolf-plugins/wolf-shaper",
+   "homepage": "https://github.com/wolf-plugins/wolf-shaper",
+   "version": "1.0.2",
+   "released": "2023-05-14",
+   "downloads": {
+    "windows-x64": {
+     "type": "zip",
+     "url": "https://github.com/wolf-plugins/wolf-shaper/releases/download/v1.0.2/wolf-shaper-v1.0.2%2B20230515144200-windows-x64.zip",
+     "sha256": "42a703a5f71b19855d9213d57f2261d2182c73c73d39730775188df3e4c47da9",
+     "size": 5481008,
+     "bundles": [
+      "bin/wolf-shaper.vst3"
+     ]
+    },
+    "linux-x64": {
+     "type": "zip",
+     "url": "https://github.com/wolf-plugins/wolf-shaper/releases/download/v1.0.2/wolf-shaper-v1.0.2-linux-x64.zip",
+     "sha256": "8b844e9b535d2b8a8a07fc6cec207beae8161f7d6da36e4a856a766aa441b848",
+     "size": 5089663,
+     "bundles": [
+      "wolf-shaper.vst3"
+     ]
+    }
+   },
+   "open_source": true,
+   "verified": {}
+  },
+  {
+   "id": "zam-plugins",
+   "name": "ZamAudio Plugins",
+   "developer": "Damien Zammit",
+   "description": "Mixing and mastering collection: compressors, multiband dynamics, a tube saturator, graphic and parametric EQs, a delay and more.",
+   "kind": "bundle",
+   "category": "suite",
+   "tags": [
+    "compressor",
+    "multiband",
+    "eq",
+    "saturation",
+    "mastering"
+   ],
+   "license": "GPL-2.0",
+   "source": "https://github.com/zamaudio/zam-plugins",
+   "homepage": "https://www.zamaudio.com/",
+   "version": "4.5",
+   "released": "2026-04-04",
+   "downloads": {
+    "windows-x64": {
+     "type": "zip",
+     "url": "https://github.com/zamaudio/zam-plugins/releases/download/4.5/zam-plugins-4.5-win64.zip",
+     "sha256": "745990b0acdda1cc319cd55aafdf61b6f258015810f310abd31d8bbe849e4da8",
+     "size": 128302481,
+     "bundles": [
+      "zam-plugins-4.5/ZaMaximX2.vst3",
+      "zam-plugins-4.5/ZaMultiComp.vst3",
+      "zam-plugins-4.5/ZaMultiCompX2.vst3",
+      "zam-plugins-4.5/ZamAutoSat.vst3",
+      "zam-plugins-4.5/ZamComp.vst3",
+      "zam-plugins-4.5/ZamCompX2.vst3",
+      "zam-plugins-4.5/ZamDelay.vst3",
+      "zam-plugins-4.5/ZamDynamicEQ.vst3",
+      "zam-plugins-4.5/ZamEQ2.vst3",
+      "zam-plugins-4.5/ZamEcho.vst3",
+      "zam-plugins-4.5/ZamGEQ31.vst3",
+      "zam-plugins-4.5/ZamGate.vst3",
+      "zam-plugins-4.5/ZamGateX2.vst3",
+      "zam-plugins-4.5/ZamGrains.vst3",
+      "zam-plugins-4.5/ZamHeadX2.vst3",
+      "zam-plugins-4.5/ZamNoise.vst3",
+      "zam-plugins-4.5/ZamPhono.vst3",
+      "zam-plugins-4.5/ZamTube.vst3",
+      "zam-plugins-4.5/ZamVerb.vst3"
+     ]
+    },
+    "linux-x64": {
+     "type": "tar.xz",
+     "url": "https://github.com/zamaudio/zam-plugins/releases/download/4.5/zam-plugins-4.5-linux-x86_64.tar.xz",
+     "sha256": "16b022cce2998d11d3dbcf15aa6fe176cd14576cad42250ae8cfc56d1b7add7a",
+     "size": 39868912,
+     "bundles": [
+      "zam-plugins-4.5/ZaMaximX2.vst3",
+      "zam-plugins-4.5/ZaMultiComp.vst3",
+      "zam-plugins-4.5/ZaMultiCompX2.vst3",
+      "zam-plugins-4.5/ZamAutoSat.vst3",
+      "zam-plugins-4.5/ZamComp.vst3",
+      "zam-plugins-4.5/ZamCompX2.vst3",
+      "zam-plugins-4.5/ZamDelay.vst3",
+      "zam-plugins-4.5/ZamDynamicEQ.vst3",
+      "zam-plugins-4.5/ZamEQ2.vst3",
+      "zam-plugins-4.5/ZamEcho.vst3",
+      "zam-plugins-4.5/ZamGEQ31.vst3",
+      "zam-plugins-4.5/ZamGate.vst3",
+      "zam-plugins-4.5/ZamGateX2.vst3",
+      "zam-plugins-4.5/ZamGrains.vst3",
+      "zam-plugins-4.5/ZamHeadX2.vst3",
+      "zam-plugins-4.5/ZamNoise.vst3",
+      "zam-plugins-4.5/ZamPhono.vst3",
+      "zam-plugins-4.5/ZamTube.vst3",
+      "zam-plugins-4.5/ZamVerb.vst3"
+     ]
+    }
+   },
+   "open_source": true,
+   "verified": {}
+  }
+ ]
+}

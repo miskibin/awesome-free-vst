@@ -1,0 +1,30 @@
+name: Suggest a plugin
+description: A free VST3 plugin that should be on the list
+labels: ["plugin request"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Plugin
+      description: Name and link to its page or repository
+    validations:
+      required: true
+  - type: dropdown
+    id: license
+    attributes:
+      label: License
+      options: ["Open source", "Freeware (no account, no trial)", "Not sure"]
+    validations:
+      required: true
+  - type: checkboxes
+    id: platforms
+    attributes:
+      label: VST3 builds
+      options:
+        - label: Windows x64
+        - label: Linux x64
+        - label: macOS
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it is worth listing

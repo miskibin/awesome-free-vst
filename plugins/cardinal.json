@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "cardinal",
+  "name": "Cardinal",
+  "developer": "DISTRHO",
+  "description": "Self-contained modular rack based on VCV Rack with over a thousand open-source modules, as an instrument or an effect.",
+  "kind": "bundle",
+  "category": "modular",
+  "tags": [
+    "modular",
+    "eurorack",
+    "vcv-rack",
+    "generative"
+  ],
+  "license": "GPL-3.0",
+  "source": "https://github.com/DISTRHO/Cardinal",
+  "homepage": "https://cardinal.kx.studio/",
+  "version": "26.02",
+  "released": "2026-02-28",
+  "notes": "Over 1 GB download; install it yourself from the release page.",
+  "downloads": {
+    "windows-x64": {
+      "type": "page",
+      "url": "https://github.com/DISTRHO/Cardinal/releases/tag/26.02"
+    },
+    "linux-x64": {
+      "type": "page",
+      "url": "https://github.com/DISTRHO/Cardinal/releases/tag/26.02"
+    }
+  }
+}

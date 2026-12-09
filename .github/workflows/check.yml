@@ -1,0 +1,141 @@
+# Runs every plugin through Synkopa's own VST3 host (synkopa-plugin-check) on Windows and
+# Linux, then (on main) commits the reports, the editor screenshots, catalog.json and the
+# README table.
+#
+# - pull requests: the plugins the PR adds or changes; results land in the job summary and
+#   as artifacts (forks cannot push back)
+# - main, weekly and on demand: every plugin, committed by the bot
+name: check
+
+on:
+  pull_request:
+    paths: ["plugins/**", "scripts/**", ".github/workflows/check.yml"]
+  push:
+    branches: [main]
+    paths: ["plugins/**"]
+  schedule:
+    - cron: "17 3 * * 1" # weekly: catch re-uploaded assets and Synkopa regressions
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Plugin ids (space separated); empty = all"
+        required: false
+      synkopa_ref:
+        description: "Synkopa git ref to build the checker from"
+        required: false
+        default: main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  SYNKOPA_REF: ${{ github.event.inputs.synkopa_ref || 'main' }}
+
+jobs:
+  select:
+    runs-on: ubuntu-latest
+    outputs:
+      ids: ${{ steps.ids.outputs.ids }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: python3 scripts/catalog.py validate
+      - id: ids
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            ids=$(python3 scripts/catalog.py changed origin/${{ github.base_ref }})
+          elif [ "${{ github.event_name }}" = "push" ]; then
+            ids=$(python3 scripts/catalog.py changed ${{ github.event.before }})
+          else
+            ids="${{ github.event.inputs.ids }}"
+            [ -z "$ids" ] && ids=$(ls plugins | sed 's/\.json$//' | tr '\n' ' ')
+          fi
+          echo "ids=$ids" >> "$GITHUB_OUTPUT"
+          echo "checking: ${ids:-nothing}"
+
+  check:
+    needs: select
+    if: needs.select.outputs.ids != ''
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            platform: windows-x64
+            exe: synkopa-plugin-check.exe
+          - os: ubuntu-latest
+            platform: linux-x64
+            exe: synkopa-plugin-check
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: miskibin/synkopa
+          ref: ${{ env.SYNKOPA_REF }}
+          path: synkopa
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: synkopa
+          key: plugin-check
+      - if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y xvfb libasound2-dev
+      - name: Build synkopa-plugin-check
+        run: cargo build --release -p wave-plugin-check --manifest-path synkopa/Cargo.toml
+      - name: Check plugins
+        shell: bash
+        run: |
+          checker="$PWD/synkopa/target/release/${{ matrix.exe }}"
+          if [ "$RUNNER_OS" = "Linux" ]; then
+            xvfb-run -a -s "-screen 0 2560x1600x24" python scripts/catalog.py check ${{ needs.select.outputs.ids }} --checker "$checker" --platform ${{ matrix.platform }}
+          else
+            python scripts/catalog.py check ${{ needs.select.outputs.ids }} --checker "$checker" --platform ${{ matrix.platform }}
+          fi
+      - name: Summary
+        shell: bash
+        run: python scripts/catalog.py summary ${{ matrix.platform }} >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: results-${{ matrix.platform }}
+          path: |
+            results/*/${{ matrix.platform }}.json
+            screenshots/*.png
+          if-no-files-found: ignore
+
+  publish:
+    needs: [select, check]
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && !cancelled()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: results-linux-x64
+          path: .
+        continue-on-error: true
+      # Windows last: its screenshot is the reference one
+      - uses: actions/download-artifact@v4
+        with:
+          name: results-windows-x64
+          path: .
+        continue-on-error: true
+      - run: python3 scripts/catalog.py build
+      - name: Commit
+        run: |
+          git config user.name "awesome-free-vst bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results screenshots catalog.json README.md
+          git diff --cached --quiet && exit 0
+          git commit -m "Update plugin check results"
+          git push

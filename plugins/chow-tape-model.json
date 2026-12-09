@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "chow-tape-model",
+  "name": "CHOW Tape Model",
+  "developer": "Chowdhury DSP",
+  "description": "Physical model of a reel-to-reel tape machine: hysteresis saturation, wow and flutter, loss and degradation.",
+  "kind": "effect",
+  "category": "distortion",
+  "tags": [
+    "tape",
+    "saturation",
+    "wow-flutter",
+    "analog"
+  ],
+  "license": "GPL-3.0",
+  "source": "https://github.com/jatinchowdhury18/AnalogTapeModel",
+  "homepage": "https://chowdsp.com/products.html",
+  "version": "2.11.4",
+  "released": "2023-11-05",
+  "downloads": {
+    "windows-x64": {
+      "type": "installer",
+      "url": "https://github.com/jatinchowdhury18/AnalogTapeModel/releases/download/v2.11.4/ChowTapeModel-Win-64bit-2.11.4.exe"
+    },
+    "linux-x64": {
+      "type": "installer",
+      "url": "https://github.com/jatinchowdhury18/AnalogTapeModel/releases/download/v2.11.4/ChowTapeModel-Linux-x64-2.11.4.deb"
+    }
+  }
+}

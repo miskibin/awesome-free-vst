@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "time12",
+  "name": "TIME-12",
+  "developer": "tiagolr",
+  "description": "Delay whose time is modulated by a drawn envelope, for tape-stop, stutter, pitch-bend and reverse-style effects in sync.",
+  "kind": "effect",
+  "category": "delay",
+  "tags": [
+    "delay",
+    "tape-stop",
+    "stutter",
+    "envelope"
+  ],
+  "license": "GPL-3.0",
+  "source": "https://github.com/tiagolr/time12",
+  "homepage": "https://github.com/tiagolr/time12",
+  "version": "1.2.3",
+  "released": "2026-01-11",
+  "downloads": {
+    "windows-x64": {
+      "type": "zip",
+      "url": "https://github.com/tiagolr/time12/releases/download/v1.2.3/time12-win-v1.2.3.zip",
+      "sha256": "b5699e49850826a8279e315d51cc8cf92636fc98d5d649bcfadd7ae026982989",
+      "size": 5539406,
+      "bundles": [
+        "time12-win/VST3/TIME-12.vst3"
+      ]
+    },
+    "linux-x64": {
+      "type": "zip",
+      "url": "https://github.com/tiagolr/time12/releases/download/v1.2.3/time12-linux-v1.2.3.zip",
+      "sha256": "d1e19e0c2e5332626af3077d4dd98dcaeb4b4c2b33ee74c267a732c29df10613",
+      "size": 5066023,
+      "bundles": [
+        "time12-linux/VST3/TIME-12.vst3"
+      ]
+    }
+  }
+}

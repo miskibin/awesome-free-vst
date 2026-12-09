@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "ripplerx",
+  "name": "RipplerX",
+  "developer": "tiagolr",
+  "description": "Physically modelled percussion synth: two coupled resonators struck by a mallet or noise, for bells, marimbas, plucks and metal hits.",
+  "kind": "instrument",
+  "category": "synth",
+  "tags": [
+    "physical-modelling",
+    "percussion",
+    "mallet",
+    "bells"
+  ],
+  "license": "GPL-3.0",
+  "source": "https://github.com/tiagolr/ripplerx",
+  "homepage": "https://github.com/tiagolr/ripplerx",
+  "version": "1.5.20",
+  "released": "2026-12-01",
+  "downloads": {
+    "windows-x64": {
+      "type": "zip",
+      "url": "https://github.com/tiagolr/ripplerx/releases/download/v1.5.20/ripplerx-win-v1.5.20.zip",
+      "sha256": "92c77095c8f0881a1763307cea3aae7a1ffad23a1aae800e6f51aa056998bda3",
+      "size": 6953124,
+      "bundles": [
+        "ripplerx-win/VST3/RipplerX.vst3"
+      ]
+    },
+    "linux-x64": {
+      "type": "zip",
+      "url": "https://github.com/tiagolr/ripplerx/releases/download/v1.5.20/ripplerx-linux-v1.5.20.zip",
+      "sha256": "e39e0296d120c3eb4a844dfa3a72b8ed8f6091c3bacdde03d1172d985e69570f",
+      "size": 6361099,
+      "bundles": [
+        "ripplerx-linux/VST3/RipplerX.vst3"
+      ]
+    }
+  }
+}

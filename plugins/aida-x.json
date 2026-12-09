@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "aida-x",
+  "name": "AIDA-X",
+  "developer": "Aida DSP",
+  "description": "Neural amp and pedal model player with cabinet impulse responses; load community AIDA-X/NAM-style captures of real gear.",
+  "kind": "effect",
+  "category": "amp-sim",
+  "tags": [
+    "guitar",
+    "neural",
+    "cabinet",
+    "ir"
+  ],
+  "license": "GPL-3.0",
+  "source": "https://github.com/AidaDSP/AIDA-X",
+  "homepage": "https://github.com/AidaDSP/AIDA-X",
+  "version": "1.1.0",
+  "released": "2024-02-01",
+  "downloads": {
+    "windows-x64": {
+      "type": "zip",
+      "url": "https://github.com/AidaDSP/AIDA-X/releases/download/1.1.0/AIDA-X-1.1.0-win64.zip",
+      "sha256": "648612e80a598b17778374e42c54fdddd4199a844f7b290ad38f6b3256551425",
+      "size": 7620387,
+      "bundles": [
+        "AIDA-X-1.1.0/AIDA-X.vst3"
+      ]
+    },
+    "linux-x64": {
+      "type": "tar.xz",
+      "url": "https://github.com/AidaDSP/AIDA-X/releases/download/1.1.0/AIDA-X-1.1.0-linux-x86_64.tar.xz",
+      "sha256": "292b94f635e8adec95f23280fc94f1b6dd954b8a9440f3e51b7e9faa8bdbe543",
+      "size": 1966228,
+      "bundles": [
+        "AIDA-X-1.1.0/AIDA-X.vst3"
+      ]
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "wolf-shaper",
+  "name": "Wolf Shaper",
+  "developer": "Wolf Plugins",
+  "description": "Waveshaper where you draw the transfer curve yourself with spline points, from gentle saturation to hard folding.",
+  "kind": "effect",
+  "category": "distortion",
+  "tags": [
+    "waveshaper",
+    "saturation",
+    "drawable"
+  ],
+  "license": "GPL-3.0",
+  "source": "https://github.com/wolf-plugins/wolf-shaper",
+  "homepage": "https://github.com/wolf-plugins/wolf-shaper",
+  "version": "1.0.2",
+  "released": "2023-05-14",
+  "downloads": {
+    "windows-x64": {
+      "type": "zip",
+      "url": "https://github.com/wolf-plugins/wolf-shaper/releases/download/v1.0.2/wolf-shaper-v1.0.2%2B20230515144200-windows-x64.zip",
+      "sha256": "42a703a5f71b19855d9213d57f2261d2182c73c73d39730775188df3e4c47da9",
+      "size": 5481008,
+      "bundles": [
+        "bin/wolf-shaper.vst3"
+      ]
+    },
+    "linux-x64": {
+      "type": "zip",
+      "url": "https://github.com/wolf-plugins/wolf-shaper/releases/download/v1.0.2/wolf-shaper-v1.0.2-linux-x64.zip",
+      "sha256": "8b844e9b535d2b8a8a07fc6cec207beae8161f7d6da36e4a856a766aa441b848",
+      "size": 5089663,
+      "bundles": [
+        "wolf-shaper.vst3"
+      ]
+    }
+  }
+}

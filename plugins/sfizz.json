@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "sfizz",
+  "name": "sfizz",
+  "developer": "SFZ Tools",
+  "description": "Sample player for SFZ instruments, the open format behind many free pianos, drum kits and orchestral libraries.",
+  "kind": "instrument",
+  "category": "sampler",
+  "tags": [
+    "sfz",
+    "sample-player",
+    "libraries"
+  ],
+  "license": "BSD-2-Clause",
+  "source": "https://github.com/sfztools/sfizz-ui",
+  "homepage": "https://sfz.tools/sfizz/",
+  "version": "1.2.3",
+  "released": "2024-01-14",
+  "notes": "Needs SFZ instruments, which you download separately.",
+  "downloads": {
+    "windows-x64": {
+      "type": "installer",
+      "url": "https://github.com/sfztools/sfizz-ui/releases/download/1.2.3/sfizz-1.2.3-win64.exe"
+    }
+  }
+}

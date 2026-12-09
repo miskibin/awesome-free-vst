@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "byod",
+  "name": "BYOD",
+  "developer": "Chowdhury DSP",
+  "description": "Build-your-own guitar distortion: wire drives, amps, tone stacks, cabinets and utilities into a pedalboard graph.",
+  "kind": "effect",
+  "category": "amp-sim",
+  "tags": [
+    "guitar",
+    "pedalboard",
+    "overdrive",
+    "modular"
+  ],
+  "license": "GPL-3.0",
+  "source": "https://github.com/Chowdhury-DSP/BYOD",
+  "homepage": "https://chowdsp.com/products.html",
+  "version": "1.3.0",
+  "released": "2024-03-16",
+  "downloads": {
+    "windows-x64": {
+      "type": "installer",
+      "url": "https://github.com/Chowdhury-DSP/BYOD/releases/download/v1.3.0/BYOD-Win-64bit-1.3.0.exe"
+    },
+    "linux-x64": {
+      "type": "installer",
+      "url": "https://github.com/Chowdhury-DSP/BYOD/releases/download/v1.3.0/BYOD-Linux-x64-1.3.0.deb"
+    }
+  }
+}

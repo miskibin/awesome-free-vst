@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "stochas",
+  "name": "Stochas",
+  "developer": "Surge Synth Team",
+  "description": "Probability-driven step sequencer that sends MIDI to other instruments, for evolving patterns that never quite repeat.",
+  "kind": "instrument",
+  "category": "creative",
+  "tags": [
+    "sequencer",
+    "generative",
+    "midi",
+    "probability"
+  ],
+  "license": "GPL-3.0",
+  "source": "https://github.com/surge-synthesizer/stochas",
+  "homepage": "https://stochas.org/",
+  "version": "1.4.0",
+  "released": "2026-11-19",
+  "notes": "Produces MIDI, not sound: route its output to an instrument.",
+  "downloads": {
+    "windows-x64": {
+      "type": "zip",
+      "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.4.0/stochas-1.4.0.bd4e22c-win.zip",
+      "sha256": "639f8aaf2cde25eb98c83b0f0614d5d041f46422eeb7839f99a7d3e43b3134ec",
+      "size": 6216951,
+      "bundles": [
+        "zip/x64/Stochas.vst3"
+      ]
+    },
+    "linux-x64": {
+      "type": "tar.gz",
+      "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.4.0/stochas-1.4.0.bd4e22c.linux-x86_64.tgz",
+      "sha256": "02d32f7cf6b4a18e6cc42f61f1b4a6da6bb025b535ba7f65a86dbc6fb4e81a5a",
+      "size": 13189426,
+      "bundles": [
+        "Stochas/Stochas.vst3"
+      ]
+    }
+  }
+}

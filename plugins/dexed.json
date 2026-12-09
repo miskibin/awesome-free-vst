@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "dexed",
+  "name": "Dexed",
+  "developer": "Pascal Gauthier (asb2m10)",
+  "description": "Six-operator FM synth modelled on the DX7 that loads original DX7 sysex patch banks, with an editor that shows every operator.",
+  "kind": "instrument",
+  "category": "synth",
+  "tags": [
+    "fm",
+    "dx7",
+    "retro",
+    "presets"
+  ],
+  "license": "GPL-3.0",
+  "source": "https://github.com/asb2m10/dexed",
+  "homepage": "https://asb2m10.github.io/dexed/",
+  "version": "1.1.1",
+  "released": "2026-11-27",
+  "downloads": {
+    "windows-x64": {
+      "type": "zip",
+      "url": "https://github.com/asb2m10/dexed/releases/download/v1.1.1/Dexed-1.1.1-win.zip",
+      "sha256": "567eabcfd15674aaae51ca8cbe30b003c6562aeb18ee5bef1f86249cbb3e319c",
+      "size": 12355520,
+      "bundles": [
+        "Dexed.vst3"
+      ]
+    },
+    "linux-x64": {
+      "type": "zip",
+      "url": "https://github.com/asb2m10/dexed/releases/download/v1.1.1/Dexed-1.1.1-lnx.zip",
+      "sha256": "54127bb66a88e5dff23001d2c4141b47da233f71290b02be070e3f7326cb7ba6",
+      "size": 10448230,
+      "bundles": [
+        "Dexed.vst3"
+      ]
+    }
+  }
+}

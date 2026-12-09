@@ -1,0 +1,25 @@
+name: Plugin broken
+description: A listed plugin does not download, install or work
+labels: ["broken"]
+body:
+  - type: input
+    id: id
+    attributes:
+      label: Plugin id
+      description: The file name in plugins/, e.g. surge-xt
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options: ["Windows x64", "Linux x64", "macOS"]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+      description: Dead link, wrong checksum, crash, no sound, editor blank… Include your DAW and its version.
+    validations:
+      required: true

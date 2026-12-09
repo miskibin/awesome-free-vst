@@ -1,0 +1,48 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "dragonfly-reverb",
+  "name": "Dragonfly Reverb",
+  "developer": "Michael Willis",
+  "description": "Four algorithmic reverbs (hall, room, plate, early reflections) with musical defaults and a low CPU cost.",
+  "kind": "effect",
+  "category": "reverb",
+  "tags": [
+    "hall",
+    "room",
+    "plate",
+    "early-reflections"
+  ],
+  "license": "GPL-3.0",
+  "source": "https://github.com/michaelwillis/dragonfly-reverb",
+  "homepage": "https://michaelwillis.github.io/dragonfly-reverb/",
+  "version": "3.2.10",
+  "released": "2023-04-23",
+  "class": "Hall",
+  "notes": "The editors are OpenGL; check the screenshot status before relying on the editor.",
+  "downloads": {
+    "windows-x64": {
+      "type": "zip",
+      "url": "https://github.com/michaelwillis/dragonfly-reverb/releases/download/3.2.10/dragonfly-reverb-3.2.10-win64.zip",
+      "sha256": "ca5f35f9dcd9a33f06490d3c92f04061a1a798cb81257d5ca5851bdda0824c66",
+      "size": 22447365,
+      "bundles": [
+        "dragonfly-reverb-3.2.10/DragonflyEarlyReflections.vst3",
+        "dragonfly-reverb-3.2.10/DragonflyHallReverb.vst3",
+        "dragonfly-reverb-3.2.10/DragonflyPlateReverb.vst3",
+        "dragonfly-reverb-3.2.10/DragonflyRoomReverb.vst3"
+      ]
+    },
+    "linux-x64": {
+      "type": "tar.xz",
+      "url": "https://github.com/michaelwillis/dragonfly-reverb/releases/download/3.2.10/dragonfly-reverb-3.2.10-linux-x86_64.tar.xz",
+      "sha256": "59f1593120de82e31dd194e2ab1536af14fec2b3ec6ec45abf6d9c8ac02ef430",
+      "size": 2267368,
+      "bundles": [
+        "dragonfly-reverb-3.2.10/DragonflyEarlyReflections.vst3",
+        "dragonfly-reverb-3.2.10/DragonflyHallReverb.vst3",
+        "dragonfly-reverb-3.2.10/DragonflyPlateReverb.vst3",
+        "dragonfly-reverb-3.2.10/DragonflyRoomReverb.vst3"
+      ]
+    }
+  }
+}

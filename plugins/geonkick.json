@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "geonkick",
+  "name": "Geonkick",
+  "developer": "Iurie Nistor",
+  "description": "Percussion synthesizer that builds kicks, snares, hi-hats and claps from oscillators and envelopes instead of samples.",
+  "kind": "instrument",
+  "category": "drums",
+  "tags": [
+    "kick",
+    "percussion",
+    "drum-synth"
+  ],
+  "license": "GPL-3.0",
+  "source": "https://github.com/Geonkick-Synthesizer/geonkick",
+  "homepage": "https://geonkick.org/",
+  "version": "3.9.1",
+  "released": "2026-11-15",
+  "downloads": {
+    "windows-x64": {
+      "type": "installer",
+      "url": "https://github.com/Geonkick-Synthesizer/geonkick/releases/download/v3.9.1/GeonkickWindowsInstaller-v3.9.1-x86_64_basic.exe"
+    },
+    "linux-x64": {
+      "type": "zip",
+      "url": "https://github.com/Geonkick-Synthesizer/geonkick/releases/download/v3.9.1/GNULinux_binaries_v3.9.1_basic.zip",
+      "sha256": "35107da8c32f46c69ca546b1ef7c98e40f0c3570b017b70dd618161c576abdd8",
+      "size": 3557134,
+      "bundles": [
+        "GNULinux_binaries_v3.9.1_basic/lib/vst3/Geonkick.vst3"
+      ]
+    }
+  }
+}
