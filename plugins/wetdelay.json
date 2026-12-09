@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "wetdelay",
+  "name": "WetDelay",
+  "developer": "yonie",
+  "description": "1980s studio-rack stereo delay with six fixed times, tap tempo, channel crosstalk and a 12-bit, 24 kHz signal path.",
+  "kind": "effect",
+  "category": "delay",
+  "tags": [
+    "vintage",
+    "lo-fi",
+    "80s",
+    "tap-tempo",
+    "slapback"
+  ],
+  "license": "MIT",
+  "source": "https://github.com/yonie/WetDelay",
+  "homepage": "https://wetvst.com/wetdelay/",
+  "version": "1.4.1",
+  "released": "2026-11-20",
+  "notes": "Output is 100% wet with no dry signal: use it on a send or a parallel bus. One archive for every platform.",
+  "downloads": {
+    "windows-x64": {
+      "type": "zip",
+      "url": "https://github.com/yonie/WetDelay/releases/download/v1.4.1/WetDelay-v1.4.1.zip",
+      "bundles": [
+        "WetDelay.vst3"
+      ],
+      "sha256": "bff63f1319c66a25e973754a44b0a88d80e54abbdd77d01aff120b1a67815c96",
+      "size": 6513700
+    },
+    "linux-x64": {
+      "type": "zip",
+      "url": "https://github.com/yonie/WetDelay/releases/download/v1.4.1/WetDelay-v1.4.1.zip",
+      "bundles": [
+        "WetDelay.vst3"
+      ],
+      "sha256": "bff63f1319c66a25e973754a44b0a88d80e54abbdd77d01aff120b1a67815c96",
+      "size": 6513700
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "zl-equalizer",
+  "name": "ZL Equalizer 2",
+  "developer": "ZL Audio",
+  "description": "Parametric and dynamic EQ with up to 24 bands, mid/side and left/right modes, sidechain, a spectrum analyzer and match EQ.",
+  "kind": "effect",
+  "category": "eq",
+  "tags": [
+    "parametric",
+    "dynamic-eq",
+    "mid-side",
+    "spectrum",
+    "mixing"
+  ],
+  "license": "AGPL-3.0",
+  "source": "https://github.com/ZL-Audio/ZLEqualizer",
+  "homepage": "https://zl-audio.github.io/plugins/zlequalizer2/",
+  "version": "1.4.2",
+  "released": "2026-11-09",
+  "notes": "Windows ships only as an .msi installer. The Linux build needs a distro as new as Ubuntu 24.04. AVX2-optimised builds are on the release page.",
+  "downloads": {
+    "windows-x64": {
+      "type": "installer",
+      "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.2/ZL.Equalizer.2-1.4.2-Windows-x86-64.msi"
+    },
+    "linux-x64": {
+      "type": "zip",
+      "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.2/ZL.Equalizer.2-1.4.2-Linux-x86-64.zip",
+      "bundles": [
+        "VST3/ZL Equalizer 2.vst3"
+      ],
+      "sha256": "2484e7c6037c1e2d2409e5c6cc37c7ae4bbeadc8ec5ab6d1fbbb4084002a5963",
+      "size": 10842843
+    }
+  }
+}

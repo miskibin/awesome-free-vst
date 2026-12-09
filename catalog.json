@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-09T10:10:19Z",
+ "generated": "2026-12-09T10:45:34Z",
  "plugins": [
   {
    "id": "aida-x",
@@ -356,6 +356,49 @@
     "linux-x64": {
      "type": "installer",
      "url": "https://github.com/Chowdhury-DSP/BYOD/releases/download/v1.3.0/BYOD-Linux-x64-1.3.0.deb"
+    }
+   },
+   "open_source": true,
+   "verified": {}
+  },
+  {
+   "id": "ca-72",
+   "name": "CA-72",
+   "developer": "Idle Foundry",
+   "description": "Minimoog Model D emulation whose voice is derived from circuit simulations of the original boards, mono or polyphonic.",
+   "kind": "instrument",
+   "category": "synth",
+   "tags": [
+    "minimoog",
+    "analog-modelling",
+    "monophonic",
+    "bass",
+    "lead"
+   ],
+   "license": "GPL-3.0-or-later",
+   "source": "https://github.com/idlefoundry/ca-72",
+   "homepage": "https://github.com/idlefoundry/ca-72",
+   "version": "0.3.2",
+   "released": "2026-11-05",
+   "notes": "Young project (0.x) under active development. The HI and ULTRA quality modes cost noticeably more CPU than the default LO.",
+   "downloads": {
+    "windows-x64": {
+     "type": "zip",
+     "url": "https://github.com/idlefoundry/ca-72/releases/download/v0.3.2/CA-72-0.3.2-Windows-x86_64.zip",
+     "sha256": "3ff9fc3c99e176bb10fc4504e77ea4e895d3e88409b003cde202b1fd9c39cc9d",
+     "size": 52380205,
+     "bundles": [
+      "CA-72.vst3"
+     ]
+    },
+    "linux-x64": {
+     "type": "tar.gz",
+     "url": "https://github.com/idlefoundry/ca-72/releases/download/v0.3.2/CA-72-0.3.2-Linux-x86_64.tar.gz",
+     "sha256": "14dc48a1f09657b0fa4aa9dd92da69c67f30d6826998c2b0afa6ea90efe1c0fe",
+     "size": 112247923,
+     "bundles": [
+      "CA-72-0.3.2-Linux-x86_64/CA-72.vst3"
+     ]
     }
    },
    "open_source": true,
@@ -959,6 +1002,48 @@
    }
   },
   {
+   "id": "fire",
+   "name": "Fire",
+   "developer": "Blue Wings Music (jerryuhoo)",
+   "description": "Multiband distortion and saturation with tube, tape and digital modes, per-band effect chains, macros and several skins.",
+   "kind": "effect",
+   "category": "distortion",
+   "tags": [
+    "saturation",
+    "multiband",
+    "tube",
+    "tape",
+    "bitcrusher"
+   ],
+   "license": "AGPL-3.0",
+   "source": "https://github.com/jerryuhoo/Fire",
+   "homepage": "https://www.bluewingsmusic.com/fire.html",
+   "version": "2.1.0",
+   "released": "2026-11-15",
+   "downloads": {
+    "windows-x64": {
+     "type": "zip",
+     "url": "https://github.com/jerryuhoo/Fire/releases/download/v2.1.0/Fire-2.1.0-Windows.zip",
+     "sha256": "5edba759e47b3fb808c77ccf79c542f4470d99eff0ed06ba801a0f9b1ad2e3d7",
+     "size": 25746890,
+     "bundles": [
+      "VST3/Fire.vst3"
+     ]
+    },
+    "linux-x64": {
+     "type": "zip",
+     "url": "https://github.com/jerryuhoo/Fire/releases/download/v2.1.0/Fire-2.1.0-Linux.zip",
+     "sha256": "4acab8722a767522f5b146e68dca5dd3accc38a71171f1e708a3d317efaa33fb",
+     "size": 26623460,
+     "bundles": [
+      "VST3/Fire.vst3"
+     ]
+    }
+   },
+   "open_source": true,
+   "verified": {}
+  },
+  {
    "id": "gate12",
    "name": "Gate-12",
    "developer": "tiagolr",
@@ -1140,6 +1225,7 @@
      ]
     }
    },
+   "notes": "On Linux it needs libsndfile (the libsndfile1 package), which most desktop distributions already have.",
    "open_source": true,
    "verified": {
     "linux-x64": {
@@ -1163,6 +1249,175 @@
      "metrics": {}
     }
    }
+  },
+  {
+   "id": "jc303",
+   "name": "JC303",
+   "developer": "midilab",
+   "description": "TB-303 bass line synth based on Open303, with a built-in acid step sequencer, extra oscillator models and an overdrive.",
+   "kind": "instrument",
+   "category": "synth",
+   "tags": [
+    "acid",
+    "bass",
+    "tb-303",
+    "sequencer",
+    "monophonic"
+   ],
+   "license": "GPL-3.0",
+   "source": "https://github.com/midilab/jc303",
+   "homepage": "https://midilab.co/jc303",
+   "version": "0.14.1",
+   "released": "2026-11-24",
+   "notes": "Monophonic, like the original. A few DSP files are AGPL-3.0-or-later; the project as a whole is GPL-3.0.",
+   "downloads": {
+    "windows-x64": {
+     "type": "zip",
+     "url": "https://github.com/midilab/jc303/releases/download/v0.14.1/jc303-0.14.1-windows_x64-plugins.zip",
+     "sha256": "0ce97c9b099b8d5cb9e16a7f04e8d8014c55e0b7793b66b9b6b9396eb1bacfb7",
+     "size": 27466262,
+     "bundles": [
+      "JC-303_Windows_X64-0.14.1/VST3/JC303.vst3"
+     ]
+    },
+    "linux-x64": {
+     "type": "zip",
+     "url": "https://github.com/midilab/jc303/releases/download/v0.14.1/jc303-0.14.1-linux_x64-plugins.zip",
+     "sha256": "9c85a7df9389f9ad5ea3f52cda980fa93aa4fefcf1b61f2ee6f0f5660f1deff8",
+     "size": 28701453,
+     "bundles": [
+      "JC-303_Linux_X64-0.14.1/VST3/JC303.vst3"
+     ]
+    }
+   },
+   "open_source": true,
+   "verified": {}
+  },
+  {
+   "id": "ob-xf",
+   "name": "OB-Xf",
+   "developer": "Surge Synth Team",
+   "description": "Virtual-analog polysynth modelled on the Oberheim OB-X, continuing OB-Xd; imports OB-Xd patches and banks.",
+   "kind": "instrument",
+   "category": "synth",
+   "tags": [
+    "virtual-analog",
+    "polysynth",
+    "oberheim",
+    "presets"
+   ],
+   "license": "GPL-3.0",
+   "source": "https://github.com/surge-synthesizer/OB-Xf",
+   "homepage": "https://github.com/surge-synthesizer/OB-Xf",
+   "version": "1.0.3",
+   "released": "2026-03-27",
+   "downloads": {
+    "windows-x64": {
+     "type": "zip",
+     "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Windows-v1.0.3.zip",
+     "sha256": "149fda0649daf8a3aa0851801f92515f0dbf6203acf33c0edc7d3c445e80b1e7",
+     "size": 9222959,
+     "bundles": [
+      "obxf_products/OB-Xf.vst3"
+     ]
+    },
+    "linux-x64": {
+     "type": "zip",
+     "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Linux-v1.0.3.zip",
+     "sha256": "72b60c83cf6426337031df744c34a047104a9d95f1feaf6cd048ecfa39f74c96",
+     "size": 21867343,
+     "bundles": [
+      "obxf_products/OB-Xf.vst3"
+     ]
+    }
+   },
+   "open_source": true,
+   "verified": {}
+  },
+  {
+   "id": "overtonium",
+   "name": "Overtonium",
+   "developer": "Dehli Musikk",
+   "description": "Additive synth laid out like a 32-channel mixer: each channel is one harmonic with its own level, tuning, envelope and LFO.",
+   "kind": "instrument",
+   "category": "synth",
+   "tags": [
+    "additive",
+    "harmonics",
+    "organ",
+    "pads",
+    "just-intonation"
+   ],
+   "license": "AGPL-3.0",
+   "source": "https://github.com/benjamindehli/overtonium",
+   "homepage": "https://benjamindehli.github.io/overtonium/",
+   "version": "1.19.0",
+   "released": "2026-12-02",
+   "downloads": {
+    "windows-x64": {
+     "type": "zip",
+     "url": "https://github.com/benjamindehli/overtonium/releases/download/v1.19.0/Overtonium-v1.19.0-Windows.zip",
+     "sha256": "534e9dda1ef2016ed474bb10f753de18d767bce0085df7d54079af3995b61d4e",
+     "size": 12024655,
+     "bundles": [
+      "Overtonium-v1.19.0-Windows/VST3/Overtonium.vst3"
+     ]
+    },
+    "linux-x64": {
+     "type": "zip",
+     "url": "https://github.com/benjamindehli/overtonium/releases/download/v1.19.0/Overtonium-v1.19.0-Linux.zip",
+     "sha256": "c662ecd8d2d97dcccb59ff5c747a1477119a8cc900ac001c2cb475958980c914",
+     "size": 14547560,
+     "bundles": [
+      "Overtonium-v1.19.0-Linux/VST3/Overtonium.vst3"
+     ]
+    }
+   },
+   "open_source": true,
+   "verified": {}
+  },
+  {
+   "id": "perceptomap",
+   "name": "PerceptoMap",
+   "developer": "hqrrr",
+   "description": "Real-time analyzer that shows perceptual views of audio: Mel spectrogram, MFCCs, chromagram, tempogram and more.",
+   "kind": "effect",
+   "category": "analyzer",
+   "tags": [
+    "spectrogram",
+    "psychoacoustics",
+    "mel",
+    "chromagram",
+    "visualizer"
+   ],
+   "license": "AGPL-3.0",
+   "source": "https://github.com/hqrrr/PerceptoMap",
+   "homepage": "https://github.com/hqrrr/PerceptoMap",
+   "version": "0.18.2",
+   "released": "2026-06-13",
+   "notes": "Visual only: audio passes through unchanged.",
+   "downloads": {
+    "windows-x64": {
+     "type": "zip",
+     "url": "https://github.com/hqrrr/PerceptoMap/releases/download/v0.18.2/PerceptoMap_vst3_v0.18.2_windows_x64.zip",
+     "sha256": "3b8ad6f0def5da7dc54fe66777e80c86e9ddd70c1c509351afed7d3acd223d81",
+     "size": 2717837,
+     "bundles": [
+      "PerceptoMap.vst3"
+     ]
+    },
+    "linux-x64": {
+     "type": "zip",
+     "url": "https://github.com/hqrrr/PerceptoMap/releases/download/v0.18.2/PerceptoMap_vst3_v0.18.2_linux_x64.zip",
+     "sha256": "7fb9cf86e8f1a812d0f860295cde6a2ce7750f40b3e63477a18ac5478f420db9",
+     "size": 2104447,
+     "bundles": [
+      "PerceptoMap.vst3"
+     ]
+    }
+   },
+   "open_source": true,
+   "verified": {}
   },
   {
    "id": "reevr",
@@ -1524,6 +1779,90 @@
     "windows-x64": {
      "type": "installer",
      "url": "https://github.com/sfztools/sfizz-ui/releases/download/1.2.3/sfizz-1.2.3-win64.exe"
+    }
+   },
+   "open_source": true,
+   "verified": {}
+  },
+  {
+   "id": "six-sines",
+   "name": "Six Sines",
+   "developer": "Paul Walker (baconpaul)",
+   "description": "Six-operator phase-modulation synth with a free routing matrix, per-operator envelopes and LFOs, and a large preset library.",
+   "kind": "instrument",
+   "category": "synth",
+   "tags": [
+    "fm",
+    "phase-modulation",
+    "presets",
+    "mpe"
+   ],
+   "license": "MIT",
+   "source": "https://github.com/baconpaul/six-sines",
+   "homepage": "https://github.com/baconpaul/six-sines",
+   "version": "1.2.1",
+   "released": "2026-07-20",
+   "notes": "Also installs \"Six Sines, Seven Outs\", a multi-output variant. A CLAP build is in the same archive.",
+   "downloads": {
+    "windows-x64": {
+     "type": "zip",
+     "url": "https://github.com/baconpaul/six-sines/releases/download/v1.2.1/six-sines-Windows-2026-07-20-18ecb36.zip",
+     "sha256": "9f7c7fa5cb1c5e11b53c0a9306ee443149cc7bc0a109380dbbe1578f3a7b6e5d",
+     "size": 22398434,
+     "bundles": [
+      "installer_copy/Six Sines.vst3"
+     ]
+    },
+    "linux-x64": {
+     "type": "zip",
+     "url": "https://github.com/baconpaul/six-sines/releases/download/v1.2.1/six-sines-Linux-2026-07-20-18ecb36.zip",
+     "sha256": "9b5353eebfec3e462c80ed8c0f53c965e6262bb38537518159cce71de7eace41",
+     "size": 28862299,
+     "bundles": [
+      "six-sines_assets/Six Sines.vst3"
+     ]
+    }
+   },
+   "open_source": true,
+   "verified": {}
+  },
+  {
+   "id": "smexoscope",
+   "name": "s(M)exoscope",
+   "developer": "Matthijs Hollemans",
+   "description": "Modern rebuild of the classic s(M)exoscope oscilloscope, with triggering and freeze for inspecting waveforms in detail.",
+   "kind": "effect",
+   "category": "analyzer",
+   "tags": [
+    "oscilloscope",
+    "waveform",
+    "metering",
+    "classic"
+   ],
+   "license": "GPL-3.0",
+   "source": "https://github.com/hollance/sMexoscope",
+   "homepage": "https://audiodev.blog/smexoscope/",
+   "version": "1.0.2",
+   "released": "2026-07-04",
+   "notes": "Visual only: audio passes through unchanged. One archive for every platform.",
+   "downloads": {
+    "windows-x64": {
+     "type": "zip",
+     "url": "https://github.com/hollance/sMexoscope/releases/download/v1.0.2/sMexoscope-v1.0.2.zip",
+     "bundles": [
+      "sMexoscope-v1.0.2/Windows/sMexoscope.vst3"
+     ],
+     "sha256": "d02c57a920424b555a5812eb4076e5c6dca3c10872607c19298265d1758268c3",
+     "size": 13675169
+    },
+    "linux-x64": {
+     "type": "zip",
+     "url": "https://github.com/hollance/sMexoscope/releases/download/v1.0.2/sMexoscope-v1.0.2.zip",
+     "bundles": [
+      "sMexoscope-v1.0.2/Linux/sMexoscope.vst3"
+     ],
+     "sha256": "d02c57a920424b555a5812eb4076e5c6dca3c10872607c19298265d1758268c3",
+     "size": 13675169
     }
    },
    "open_source": true,
@@ -2062,6 +2401,294 @@
    }
   },
   {
+   "id": "uhhyou-plugins",
+   "name": "Uhhyou Plugins",
+   "developer": "Takamitsu Endo (ryukau)",
+   "description": "38 experimental synths, drum synths and effects: FDN and lattice reverbs, phasers, ring mods, cymbals, snares and a limiter.",
+   "kind": "bundle",
+   "category": "suite",
+   "tags": [
+    "drum-synth",
+    "reverb",
+    "phaser",
+    "limiter",
+    "experimental",
+    "sound-design"
+   ],
+   "license": "GPL-3.0",
+   "source": "https://github.com/ryukau/VSTPlugins",
+   "homepage": "https://ryukau.github.io/VSTPlugins/",
+   "version": "0.71.0",
+   "released": "2026-09-18",
+   "notes": "One archive for Windows and Linux. Factory presets are in the archive's presets folder, which is not installed with the plugins.",
+   "downloads": {
+    "windows-x64": {
+     "type": "zip",
+     "url": "https://github.com/ryukau/VSTPlugins/releases/download/UhhyouPlugins0.71.0/UhhyouPlugins_0.71.0.zip",
+     "sha256": "e7dc87353a1716d5638c1f45211aefc40f855716aadfe30b6459aa7866a8a0d8",
+     "size": 115532067,
+     "bundles": [
+      "plugins/AccumulativeRingMod.vst3",
+      "plugins/BasicLimiter.vst3",
+      "plugins/BasicLimiterAutoMake.vst3",
+      "plugins/ClangCymbal.vst3",
+      "plugins/ClangSynth.vst3",
+      "plugins/CollidingCombSynth.vst3",
+      "plugins/CombDistortion.vst3",
+      "plugins/CubicPadSynth.vst3",
+      "plugins/DoubleLoopCymbal.vst3",
+      "plugins/EnvelopedSine.vst3",
+      "plugins/EsPhaser.vst3",
+      "plugins/FDN64Reverb.vst3",
+      "plugins/FDNCymbal.vst3",
+      "plugins/FeedbackPhaser.vst3",
+      "plugins/GenericDrum.vst3",
+      "plugins/GlitchSprinkler.vst3",
+      "plugins/IterativeSinCluster.vst3",
+      "plugins/L3Reverb.vst3",
+      "plugins/L4Reverb.vst3",
+      "plugins/LatticeReverb.vst3",
+      "plugins/LightPadSynth.vst3",
+      "plugins/LongPhaser.vst3",
+      "plugins/MaybeSnare.vst3",
+      "plugins/MembraneSynth.vst3",
+      "plugins/MiniCliffEQ.vst3",
+      "plugins/NarrowingDelay.vst3",
+      "plugins/OrdinaryPhaser.vst3",
+      "plugins/ParallelComb.vst3",
+      "plugins/ParallelDetune.vst3",
+      "plugins/PitchShiftDelay.vst3",
+      "plugins/RingModSpacer.vst3",
+      "plugins/SevenDelay.vst3",
+      "plugins/SpectralPhaser.vst3",
+      "plugins/SyncSawSynth.vst3",
+      "plugins/TrapezoidSynth.vst3",
+      "plugins/UltraSynth.vst3",
+      "plugins/UltrasonicRingMod.vst3",
+      "plugins/WaveCymbal.vst3"
+     ]
+    },
+    "linux-x64": {
+     "type": "zip",
+     "url": "https://github.com/ryukau/VSTPlugins/releases/download/UhhyouPlugins0.71.0/UhhyouPlugins_0.71.0.zip",
+     "sha256": "e7dc87353a1716d5638c1f45211aefc40f855716aadfe30b6459aa7866a8a0d8",
+     "size": 115532067,
+     "bundles": [
+      "plugins/AccumulativeRingMod.vst3",
+      "plugins/BasicLimiter.vst3",
+      "plugins/BasicLimiterAutoMake.vst3",
+      "plugins/ClangCymbal.vst3",
+      "plugins/ClangSynth.vst3",
+      "plugins/CollidingCombSynth.vst3",
+      "plugins/CombDistortion.vst3",
+      "plugins/CubicPadSynth.vst3",
+      "plugins/DoubleLoopCymbal.vst3",
+      "plugins/EnvelopedSine.vst3",
+      "plugins/EsPhaser.vst3",
+      "plugins/FDN64Reverb.vst3",
+      "plugins/FDNCymbal.vst3",
+      "plugins/FeedbackPhaser.vst3",
+      "plugins/GenericDrum.vst3",
+      "plugins/GlitchSprinkler.vst3",
+      "plugins/IterativeSinCluster.vst3",
+      "plugins/L3Reverb.vst3",
+      "plugins/L4Reverb.vst3",
+      "plugins/LatticeReverb.vst3",
+      "plugins/LightPadSynth.vst3",
+      "plugins/LongPhaser.vst3",
+      "plugins/MaybeSnare.vst3",
+      "plugins/MembraneSynth.vst3",
+      "plugins/MiniCliffEQ.vst3",
+      "plugins/NarrowingDelay.vst3",
+      "plugins/OrdinaryPhaser.vst3",
+      "plugins/ParallelComb.vst3",
+      "plugins/ParallelDetune.vst3",
+      "plugins/PitchShiftDelay.vst3",
+      "plugins/RingModSpacer.vst3",
+      "plugins/SevenDelay.vst3",
+      "plugins/SpectralPhaser.vst3",
+      "plugins/SyncSawSynth.vst3",
+      "plugins/TrapezoidSynth.vst3",
+      "plugins/UltraSynth.vst3",
+      "plugins/UltrasonicRingMod.vst3",
+      "plugins/WaveCymbal.vst3"
+     ]
+    }
+   },
+   "open_source": true,
+   "verified": {}
+  },
+  {
+   "id": "unravel",
+   "name": "Unravel",
+   "developer": "themightyzq",
+   "description": "Splits audio live into tonal, transient and noise streams that you rebalance, like a real-time spectral deconstruct tool.",
+   "kind": "effect",
+   "category": "creative",
+   "tags": [
+    "spectral",
+    "transient",
+    "denoise",
+    "deconstruct",
+    "restoration"
+   ],
+   "license": "GPL-3.0",
+   "source": "https://github.com/themightyzq/unravel-vst",
+   "homepage": "https://github.com/themightyzq/unravel-vst",
+   "version": "1.7.0",
+   "released": "2026-12-04",
+   "notes": "Spectral processing adds latency, so it suits mixing and sound design more than live monitoring.",
+   "downloads": {
+    "windows-x64": {
+     "type": "zip",
+     "url": "https://github.com/themightyzq/unravel-vst/releases/download/v1.7.0/Unravel-Windows.zip",
+     "sha256": "3ae90a45c0e2b3e29ce152115630da89da6c85b2f4a7dcd87794a4687ec8ae43",
+     "size": 5251664,
+     "bundles": [
+      "Unravel-Windows/Unravel.vst3"
+     ]
+    },
+    "linux-x64": {
+     "type": "zip",
+     "url": "https://github.com/themightyzq/unravel-vst/releases/download/v1.7.0/Unravel-Linux.zip",
+     "sha256": "954daa66435797ba0e6fceea265a123ad06151a8f6b46e9bacc9be4b577843c7",
+     "size": 5203717,
+     "bundles": [
+      "Unravel-Linux/Unravel.vst3"
+     ]
+    }
+   },
+   "open_source": true,
+   "verified": {}
+  },
+  {
+   "id": "warpcore",
+   "name": "WarpCore",
+   "developer": "ManasWolrd",
+   "description": "Multiband spectral inversion effect in the style of PiWarp and Wormhole, for robotic voices and inverted harmonies.",
+   "kind": "effect",
+   "category": "creative",
+   "tags": [
+    "spectral",
+    "frequency-inversion",
+    "multiband",
+    "sound-design"
+   ],
+   "license": "GPL-3.0",
+   "source": "https://github.com/ManasWolrd/WarpCore",
+   "homepage": "https://manaswolrd.github.io/index.html#warpcore",
+   "version": "0.0.12",
+   "released": "2026-05-10",
+   "notes": "Early version number; development continues in the author's dev-plugins repository.",
+   "downloads": {
+    "windows-x64": {
+     "type": "zip",
+     "url": "https://github.com/ManasWolrd/WarpCore/releases/download/v0.0.12/WarpCore-win-v0.0.12.zip",
+     "sha256": "bcc4b5d4c8c068f6795e49050336cc269d4c135a8cb62e34f9f11d1cc91d4867",
+     "size": 3011636,
+     "bundles": [
+      "VST3/WarpCore.vst3"
+     ]
+    },
+    "linux-x64": {
+     "type": "zip",
+     "url": "https://github.com/ManasWolrd/WarpCore/releases/download/v0.0.12/WarpCore-linux-v0.0.12.zip",
+     "sha256": "01be5dcdea7212932eecaf0669820f649c798b7948ecaec922bd62c4f6e32592",
+     "size": 6958178,
+     "bundles": [
+      "VST3/WarpCore.vst3"
+     ]
+    }
+   },
+   "open_source": true,
+   "verified": {}
+  },
+  {
+   "id": "wetdelay",
+   "name": "WetDelay",
+   "developer": "yonie",
+   "description": "1980s studio-rack stereo delay with six fixed times, tap tempo, channel crosstalk and a 12-bit, 24 kHz signal path.",
+   "kind": "effect",
+   "category": "delay",
+   "tags": [
+    "vintage",
+    "lo-fi",
+    "80s",
+    "tap-tempo",
+    "slapback"
+   ],
+   "license": "MIT",
+   "source": "https://github.com/yonie/WetDelay",
+   "homepage": "https://wetvst.com/wetdelay/",
+   "version": "1.4.1",
+   "released": "2026-11-20",
+   "notes": "Output is 100% wet with no dry signal: use it on a send or a parallel bus. One archive for every platform.",
+   "downloads": {
+    "windows-x64": {
+     "type": "zip",
+     "url": "https://github.com/yonie/WetDelay/releases/download/v1.4.1/WetDelay-v1.4.1.zip",
+     "bundles": [
+      "WetDelay.vst3"
+     ],
+     "sha256": "bff63f1319c66a25e973754a44b0a88d80e54abbdd77d01aff120b1a67815c96",
+     "size": 6513700
+    },
+    "linux-x64": {
+     "type": "zip",
+     "url": "https://github.com/yonie/WetDelay/releases/download/v1.4.1/WetDelay-v1.4.1.zip",
+     "bundles": [
+      "WetDelay.vst3"
+     ],
+     "sha256": "bff63f1319c66a25e973754a44b0a88d80e54abbdd77d01aff120b1a67815c96",
+     "size": 6513700
+    }
+   },
+   "open_source": true,
+   "verified": {}
+  },
+  {
+   "id": "wetreverb",
+   "name": "WetReverb",
+   "developer": "yonie",
+   "description": "1980s rack-style digital reverb with five programs, a 24 kHz internal rate and 12-bit quantisation for a grainy vintage tail.",
+   "kind": "effect",
+   "category": "reverb",
+   "tags": [
+    "vintage",
+    "lo-fi",
+    "80s",
+    "rack"
+   ],
+   "license": "MIT",
+   "source": "https://github.com/yonie/WetReverb",
+   "homepage": "https://wetvst.com/wetreverb/",
+   "version": "1.3.1",
+   "released": "2026-11-20",
+   "notes": "One archive for every platform.",
+   "downloads": {
+    "windows-x64": {
+     "type": "zip",
+     "url": "https://github.com/yonie/WetReverb/releases/download/v1.3.1/WetReverb-v1.3.1.zip",
+     "bundles": [
+      "WetReverb.vst3"
+     ],
+     "sha256": "c2cc2c13e8d228f1d360e8abcc226234fc94fb7939d4cdbcfa272ed5c0b7a2fa",
+     "size": 7262162
+    },
+    "linux-x64": {
+     "type": "zip",
+     "url": "https://github.com/yonie/WetReverb/releases/download/v1.3.1/WetReverb-v1.3.1.zip",
+     "bundles": [
+      "WetReverb.vst3"
+     ],
+     "sha256": "c2cc2c13e8d228f1d360e8abcc226234fc94fb7939d4cdbcfa272ed5c0b7a2fa",
+     "size": 7262162
+    }
+   },
+   "open_source": true,
+   "verified": {}
+  },
+  {
    "id": "wolf-shaper",
    "name": "Wolf Shaper",
    "developer": "Wolf Plugins",
@@ -2250,226 +2877,80 @@
    }
   },
   {
-   "id": "zam-plugins",
-   "name": "ZamAudio Plugins",
-   "developer": "Damien Zammit",
-   "description": "Mixing and mastering collection: compressors, multiband dynamics, a tube saturator, graphic and parametric EQs, a delay and more.",
-   "kind": "bundle",
-   "category": "suite",
+   "id": "zl-compressor",
+   "name": "ZL Compressor",
+   "developer": "ZL Audio",
+   "description": "Compressor with clean, classic, optical and vocal styles, a sidechain EQ, lookahead, oversampling and mid/side modes.",
+   "kind": "effect",
+   "category": "dynamics",
    "tags": [
     "compressor",
-    "multiband",
-    "eq",
-    "saturation",
+    "sidechain",
+    "lookahead",
+    "mixing",
     "mastering"
    ],
-   "license": "GPL-2.0",
-   "source": "https://github.com/zamaudio/zam-plugins",
-   "homepage": "https://www.zamaudio.com/",
-   "version": "4.5",
-   "released": "2026-04-04",
+   "license": "AGPL-3.0",
+   "source": "https://github.com/ZL-Audio/ZLCompressor",
+   "homepage": "https://zl-audio.github.io/plugins/zlcompressor/",
+   "version": "0.6.1",
+   "released": "2026-09-28",
+   "notes": "Windows ships only as an .msi installer. AVX2-optimised builds are on the release page for newer CPUs.",
    "downloads": {
     "windows-x64": {
-     "type": "zip",
-     "url": "https://github.com/zamaudio/zam-plugins/releases/download/4.5/zam-plugins-4.5-win64.zip",
-     "sha256": "745990b0acdda1cc319cd55aafdf61b6f258015810f310abd31d8bbe849e4da8",
-     "size": 128302481,
-     "bundles": [
-      "zam-plugins-4.5/ZaMaximX2.vst3",
-      "zam-plugins-4.5/ZaMultiComp.vst3",
-      "zam-plugins-4.5/ZaMultiCompX2.vst3",
-      "zam-plugins-4.5/ZamAutoSat.vst3",
-      "zam-plugins-4.5/ZamComp.vst3",
-      "zam-plugins-4.5/ZamCompX2.vst3",
-      "zam-plugins-4.5/ZamDelay.vst3",
-      "zam-plugins-4.5/ZamDynamicEQ.vst3",
-      "zam-plugins-4.5/ZamEQ2.vst3",
-      "zam-plugins-4.5/ZamEcho.vst3",
-      "zam-plugins-4.5/ZamGEQ31.vst3",
-      "zam-plugins-4.5/ZamGate.vst3",
-      "zam-plugins-4.5/ZamGateX2.vst3",
-      "zam-plugins-4.5/ZamGrains.vst3",
-      "zam-plugins-4.5/ZamHeadX2.vst3",
-      "zam-plugins-4.5/ZamNoise.vst3",
-      "zam-plugins-4.5/ZamPhono.vst3",
-      "zam-plugins-4.5/ZamTube.vst3",
-      "zam-plugins-4.5/ZamVerb.vst3"
-     ]
+     "type": "installer",
+     "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-Windows-x86-64.msi"
     },
     "linux-x64": {
-     "type": "tar.xz",
-     "url": "https://github.com/zamaudio/zam-plugins/releases/download/4.5/zam-plugins-4.5-linux-x86_64.tar.xz",
-     "sha256": "16b022cce2998d11d3dbcf15aa6fe176cd14576cad42250ae8cfc56d1b7add7a",
-     "size": 39868912,
+     "type": "zip",
+     "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-Linux-x86-64.zip",
      "bundles": [
-      "zam-plugins-4.5/ZaMaximX2.vst3",
-      "zam-plugins-4.5/ZaMultiComp.vst3",
-      "zam-plugins-4.5/ZaMultiCompX2.vst3",
-      "zam-plugins-4.5/ZamAutoSat.vst3",
-      "zam-plugins-4.5/ZamComp.vst3",
-      "zam-plugins-4.5/ZamCompX2.vst3",
-      "zam-plugins-4.5/ZamDelay.vst3",
-      "zam-plugins-4.5/ZamDynamicEQ.vst3",
-      "zam-plugins-4.5/ZamEQ2.vst3",
-      "zam-plugins-4.5/ZamEcho.vst3",
-      "zam-plugins-4.5/ZamGEQ31.vst3",
-      "zam-plugins-4.5/ZamGate.vst3",
-      "zam-plugins-4.5/ZamGateX2.vst3",
-      "zam-plugins-4.5/ZamGrains.vst3",
-      "zam-plugins-4.5/ZamHeadX2.vst3",
-      "zam-plugins-4.5/ZamNoise.vst3",
-      "zam-plugins-4.5/ZamPhono.vst3",
-      "zam-plugins-4.5/ZamTube.vst3",
-      "zam-plugins-4.5/ZamVerb.vst3"
-     ]
+      "VST3/ZL Compressor.vst3"
+     ],
+     "sha256": "00d7201fc9643f7b7c49d9791d1e5fc73528835a5dba40a3866fd4a274767ae6",
+     "size": 8943456
     }
    },
    "open_source": true,
-   "verified": {
+   "verified": {}
+  },
+  {
+   "id": "zl-equalizer",
+   "name": "ZL Equalizer 2",
+   "developer": "ZL Audio",
+   "description": "Parametric and dynamic EQ with up to 24 bands, mid/side and left/right modes, sidechain, a spectrum analyzer and match EQ.",
+   "kind": "effect",
+   "category": "eq",
+   "tags": [
+    "parametric",
+    "dynamic-eq",
+    "mid-side",
+    "spectrum",
+    "mixing"
+   ],
+   "license": "AGPL-3.0",
+   "source": "https://github.com/ZL-Audio/ZLEqualizer",
+   "homepage": "https://zl-audio.github.io/plugins/zlequalizer2/",
+   "version": "1.4.2",
+   "released": "2026-11-09",
+   "notes": "Windows ships only as an .msi installer. The Linux build needs a distro as new as Ubuntu 24.04. AVX2-optimised builds are on the release page.",
+   "downloads": {
     "windows-x64": {
-     "status": "fails",
-     "synkopa": "0.9.50",
-     "date": "2026-12-09",
-     "checks": [
-      {
-       "check": "scan",
-       "detail": "19 class(es) in 3653 ms",
-       "ok": true,
-       "warn": false
-      },
-      {
-       "check": "instantiate",
-       "detail": "4 of 19 class(es) loaded; slowest 6 ms",
-       "ok": true,
-       "warn": false
-      },
-      {
-       "check": "audio",
-       "detail": "finite output, peak 0.49, 0.1% of one core at 48 kHz/512",
-       "ok": true,
-       "warn": false
-      },
-      {
-       "check": "rates",
-       "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
-       "ok": true,
-       "warn": false
-      },
-      {
-       "check": "state",
-       "detail": "its saved state does not load back: VST3 plugin 'ZamAutoSat' refused to restore its state (result 0x80004005)",
-       "ok": false,
-       "warn": false
-      },
-      {
-       "check": "editor",
-       "detail": "opened in 29 ms and stays open",
-       "ok": true,
-       "warn": false
-      },
-      {
-       "check": "screenshot",
-       "detail": "the editor drew nothing (one flat colour)",
-       "ok": true,
-       "warn": true
-      },
-      {
-       "check": "teardown",
-       "detail": "closed and unloaded cleanly",
-       "ok": true,
-       "warn": false
-      }
-     ],
-     "metrics": {
-      "block_us_max": 35.4,
-      "block_us_mean": 11.0,
-      "classes": 19,
-      "cpu_pct": 0.1,
-      "editor_open_ms": 29.3,
-      "instantiate_ms": 5.7,
-      "output_peak": 0.49,
-      "scan_ms": 3653.1,
-      "window_size": [
-       212,
-       123
-      ]
-     }
+     "type": "installer",
+     "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.2/ZL.Equalizer.2-1.4.2-Windows-x86-64.msi"
     },
     "linux-x64": {
-     "status": "fails",
-     "synkopa": "0.9.50",
-     "date": "2026-12-09",
-     "checks": [
-      {
-       "check": "scan",
-       "detail": "19 class(es) in 795 ms",
-       "ok": true,
-       "warn": false
-      },
-      {
-       "check": "instantiate",
-       "detail": "4 of 19 class(es) loaded; slowest 1 ms",
-       "ok": true,
-       "warn": false
-      },
-      {
-       "check": "audio",
-       "detail": "finite output, peak 0.49, 0.1% of one core at 48 kHz/512",
-       "ok": true,
-       "warn": false
-      },
-      {
-       "check": "rates",
-       "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
-       "ok": true,
-       "warn": false
-      },
-      {
-       "check": "state",
-       "detail": "its saved state does not load back: VST3 plugin 'ZamAutoSat' refused to restore its state (result 0x4)",
-       "ok": false,
-       "warn": false
-      },
-      {
-       "check": "editor",
-       "detail": "opened in 37 ms and stays open",
-       "ok": true,
-       "warn": false
-      },
-      {
-       "check": "screenshot",
-       "detail": "212x123",
-       "ok": true,
-       "warn": false
-      },
-      {
-       "check": "teardown",
-       "detail": "closed and unloaded cleanly",
-       "ok": true,
-       "warn": false
-      }
+     "type": "zip",
+     "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.2/ZL.Equalizer.2-1.4.2-Linux-x86-64.zip",
+     "bundles": [
+      "VST3/ZL Equalizer 2.vst3"
      ],
-     "metrics": {
-      "block_us_max": 24.2,
-      "block_us_mean": 9.4,
-      "classes": 19,
-      "cpu_pct": 0.1,
-      "editor_open_ms": 36.8,
-      "instantiate_ms": 1.2,
-      "output_peak": 0.49,
-      "scan_ms": 794.6,
-      "window_size": [
-       212,
-       123
-      ]
-     }
+     "sha256": "2484e7c6037c1e2d2409e5c6cc37c7ae4bbeadc8ec5ab6d1fbbb4084002a5963",
+     "size": 10842843
     }
    },
-   "screenshot": {
-    "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/zam-plugins-linux-x64.png",
-    "width": 212,
-    "height": 123
-   }
+   "open_source": true,
+   "verified": {}
   }
  ]
 }

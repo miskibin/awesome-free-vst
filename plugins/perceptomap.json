@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "perceptomap",
+  "name": "PerceptoMap",
+  "developer": "hqrrr",
+  "description": "Real-time analyzer that shows perceptual views of audio: Mel spectrogram, MFCCs, chromagram, tempogram and more.",
+  "kind": "effect",
+  "category": "analyzer",
+  "tags": [
+    "spectrogram",
+    "psychoacoustics",
+    "mel",
+    "chromagram",
+    "visualizer"
+  ],
+  "license": "AGPL-3.0",
+  "source": "https://github.com/hqrrr/PerceptoMap",
+  "homepage": "https://github.com/hqrrr/PerceptoMap",
+  "version": "0.18.2",
+  "released": "2026-06-13",
+  "notes": "Visual only: audio passes through unchanged.",
+  "downloads": {
+    "windows-x64": {
+      "type": "zip",
+      "url": "https://github.com/hqrrr/PerceptoMap/releases/download/v0.18.2/PerceptoMap_vst3_v0.18.2_windows_x64.zip",
+      "sha256": "3b8ad6f0def5da7dc54fe66777e80c86e9ddd70c1c509351afed7d3acd223d81",
+      "size": 2717837,
+      "bundles": [
+        "PerceptoMap.vst3"
+      ]
+    },
+    "linux-x64": {
+      "type": "zip",
+      "url": "https://github.com/hqrrr/PerceptoMap/releases/download/v0.18.2/PerceptoMap_vst3_v0.18.2_linux_x64.zip",
+      "sha256": "7fb9cf86e8f1a812d0f860295cde6a2ce7750f40b3e63477a18ac5478f420db9",
+      "size": 2104447,
+      "bundles": [
+        "PerceptoMap.vst3"
+      ]
+    }
+  }
+}

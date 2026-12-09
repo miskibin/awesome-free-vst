@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "wetreverb",
+  "name": "WetReverb",
+  "developer": "yonie",
+  "description": "1980s rack-style digital reverb with five programs, a 24 kHz internal rate and 12-bit quantisation for a grainy vintage tail.",
+  "kind": "effect",
+  "category": "reverb",
+  "tags": [
+    "vintage",
+    "lo-fi",
+    "80s",
+    "rack"
+  ],
+  "license": "MIT",
+  "source": "https://github.com/yonie/WetReverb",
+  "homepage": "https://wetvst.com/wetreverb/",
+  "version": "1.3.1",
+  "released": "2026-11-20",
+  "notes": "One archive for every platform.",
+  "downloads": {
+    "windows-x64": {
+      "type": "zip",
+      "url": "https://github.com/yonie/WetReverb/releases/download/v1.3.1/WetReverb-v1.3.1.zip",
+      "bundles": [
+        "WetReverb.vst3"
+      ],
+      "sha256": "c2cc2c13e8d228f1d360e8abcc226234fc94fb7939d4cdbcfa272ed5c0b7a2fa",
+      "size": 7262162
+    },
+    "linux-x64": {
+      "type": "zip",
+      "url": "https://github.com/yonie/WetReverb/releases/download/v1.3.1/WetReverb-v1.3.1.zip",
+      "bundles": [
+        "WetReverb.vst3"
+      ],
+      "sha256": "c2cc2c13e8d228f1d360e8abcc226234fc94fb7939d4cdbcfa272ed5c0b7a2fa",
+      "size": 7262162
+    }
+  }
+}

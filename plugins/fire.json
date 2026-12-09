@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "fire",
+  "name": "Fire",
+  "developer": "Blue Wings Music (jerryuhoo)",
+  "description": "Multiband distortion and saturation with tube, tape and digital modes, per-band effect chains, macros and several skins.",
+  "kind": "effect",
+  "category": "distortion",
+  "tags": [
+    "saturation",
+    "multiband",
+    "tube",
+    "tape",
+    "bitcrusher"
+  ],
+  "license": "AGPL-3.0",
+  "source": "https://github.com/jerryuhoo/Fire",
+  "homepage": "https://www.bluewingsmusic.com/fire.html",
+  "version": "2.1.0",
+  "released": "2026-11-15",
+  "downloads": {
+    "windows-x64": {
+      "type": "zip",
+      "url": "https://github.com/jerryuhoo/Fire/releases/download/v2.1.0/Fire-2.1.0-Windows.zip",
+      "sha256": "5edba759e47b3fb808c77ccf79c542f4470d99eff0ed06ba801a0f9b1ad2e3d7",
+      "size": 25746890,
+      "bundles": [
+        "VST3/Fire.vst3"
+      ]
+    },
+    "linux-x64": {
+      "type": "zip",
+      "url": "https://github.com/jerryuhoo/Fire/releases/download/v2.1.0/Fire-2.1.0-Linux.zip",
+      "sha256": "4acab8722a767522f5b146e68dca5dd3accc38a71171f1e708a3d317efaa33fb",
+      "size": 26623460,
+      "bundles": [
+        "VST3/Fire.vst3"
+      ]
+    }
+  }
+}

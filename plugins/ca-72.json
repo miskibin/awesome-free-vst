@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "ca-72",
+  "name": "CA-72",
+  "developer": "Idle Foundry",
+  "description": "Minimoog Model D emulation whose voice is derived from circuit simulations of the original boards, mono or polyphonic.",
+  "kind": "instrument",
+  "category": "synth",
+  "tags": [
+    "minimoog",
+    "analog-modelling",
+    "monophonic",
+    "bass",
+    "lead"
+  ],
+  "license": "GPL-3.0-or-later",
+  "source": "https://github.com/idlefoundry/ca-72",
+  "homepage": "https://github.com/idlefoundry/ca-72",
+  "version": "0.3.2",
+  "released": "2026-11-05",
+  "notes": "Young project (0.x) under active development. The HI and ULTRA quality modes cost noticeably more CPU than the default LO.",
+  "downloads": {
+    "windows-x64": {
+      "type": "zip",
+      "url": "https://github.com/idlefoundry/ca-72/releases/download/v0.3.2/CA-72-0.3.2-Windows-x86_64.zip",
+      "sha256": "3ff9fc3c99e176bb10fc4504e77ea4e895d3e88409b003cde202b1fd9c39cc9d",
+      "size": 52380205,
+      "bundles": [
+        "CA-72.vst3"
+      ]
+    },
+    "linux-x64": {
+      "type": "tar.gz",
+      "url": "https://github.com/idlefoundry/ca-72/releases/download/v0.3.2/CA-72-0.3.2-Linux-x86_64.tar.gz",
+      "sha256": "14dc48a1f09657b0fa4aa9dd92da69c67f30d6826998c2b0afa6ea90efe1c0fe",
+      "size": 112247923,
+      "bundles": [
+        "CA-72-0.3.2-Linux-x86_64/CA-72.vst3"
+      ]
+    }
+  }
+}

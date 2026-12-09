@@ -89,7 +89,12 @@ jobs:
           workspaces: synkopa
           key: plugin-check
       - if: runner.os == 'Linux'
-        run: sudo apt-get update && sudo apt-get install -y xvfb openbox pkg-config libasound2-dev libdbus-1-dev
+        # the libraries a Linux desktop has and plugin GUIs link against (VSTGUI: xcb-util,
+        # xkbcommon-x11, cairo, pango; DPF: OpenGL); without them those modules do not load
+        run: >-
+          sudo apt-get update && sudo apt-get install -y xvfb openbox pkg-config libasound2-dev libdbus-1-dev
+          libxcb-util1 libxcb-cursor0 libxkbcommon-x11-0 libcairo2 libpango-1.0-0 libpangocairo-1.0-0
+          libfontconfig1 libfreetype6 libgl1 libglu1-mesa libegl1 libgtk-3-0t64 libsndfile1
       - name: Build synkopa-plugin-check
         run: cargo build --release -p wave-plugin-check --manifest-path synkopa/Cargo.toml
       - name: Check plugins

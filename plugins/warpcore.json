@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "warpcore",
+  "name": "WarpCore",
+  "developer": "ManasWolrd",
+  "description": "Multiband spectral inversion effect in the style of PiWarp and Wormhole, for robotic voices and inverted harmonies.",
+  "kind": "effect",
+  "category": "creative",
+  "tags": [
+    "spectral",
+    "frequency-inversion",
+    "multiband",
+    "sound-design"
+  ],
+  "license": "GPL-3.0",
+  "source": "https://github.com/ManasWolrd/WarpCore",
+  "homepage": "https://manaswolrd.github.io/index.html#warpcore",
+  "version": "0.0.12",
+  "released": "2026-05-10",
+  "notes": "Early version number; development continues in the author's dev-plugins repository.",
+  "downloads": {
+    "windows-x64": {
+      "type": "zip",
+      "url": "https://github.com/ManasWolrd/WarpCore/releases/download/v0.0.12/WarpCore-win-v0.0.12.zip",
+      "sha256": "bcc4b5d4c8c068f6795e49050336cc269d4c135a8cb62e34f9f11d1cc91d4867",
+      "size": 3011636,
+      "bundles": [
+        "VST3/WarpCore.vst3"
+      ]
+    },
+    "linux-x64": {
+      "type": "zip",
+      "url": "https://github.com/ManasWolrd/WarpCore/releases/download/v0.0.12/WarpCore-linux-v0.0.12.zip",
+      "sha256": "01be5dcdea7212932eecaf0669820f649c798b7948ecaec922bd62c4f6e32592",
+      "size": 6958178,
+      "bundles": [
+        "VST3/WarpCore.vst3"
+      ]
+    }
+  }
+}

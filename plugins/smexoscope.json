@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "smexoscope",
+  "name": "s(M)exoscope",
+  "developer": "Matthijs Hollemans",
+  "description": "Modern rebuild of the classic s(M)exoscope oscilloscope, with triggering and freeze for inspecting waveforms in detail.",
+  "kind": "effect",
+  "category": "analyzer",
+  "tags": [
+    "oscilloscope",
+    "waveform",
+    "metering",
+    "classic"
+  ],
+  "license": "GPL-3.0",
+  "source": "https://github.com/hollance/sMexoscope",
+  "homepage": "https://audiodev.blog/smexoscope/",
+  "version": "1.0.2",
+  "released": "2026-07-04",
+  "notes": "Visual only: audio passes through unchanged. One archive for every platform.",
+  "downloads": {
+    "windows-x64": {
+      "type": "zip",
+      "url": "https://github.com/hollance/sMexoscope/releases/download/v1.0.2/sMexoscope-v1.0.2.zip",
+      "bundles": [
+        "sMexoscope-v1.0.2/Windows/sMexoscope.vst3"
+      ],
+      "sha256": "d02c57a920424b555a5812eb4076e5c6dca3c10872607c19298265d1758268c3",
+      "size": 13675169
+    },
+    "linux-x64": {
+      "type": "zip",
+      "url": "https://github.com/hollance/sMexoscope/releases/download/v1.0.2/sMexoscope-v1.0.2.zip",
+      "bundles": [
+        "sMexoscope-v1.0.2/Linux/sMexoscope.vst3"
+      ],
+      "sha256": "d02c57a920424b555a5812eb4076e5c6dca3c10872607c19298265d1758268c3",
+      "size": 13675169
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "overtonium",
+  "name": "Overtonium",
+  "developer": "Dehli Musikk",
+  "description": "Additive synth laid out like a 32-channel mixer: each channel is one harmonic with its own level, tuning, envelope and LFO.",
+  "kind": "instrument",
+  "category": "synth",
+  "tags": [
+    "additive",
+    "harmonics",
+    "organ",
+    "pads",
+    "just-intonation"
+  ],
+  "license": "AGPL-3.0",
+  "source": "https://github.com/benjamindehli/overtonium",
+  "homepage": "https://benjamindehli.github.io/overtonium/",
+  "version": "1.19.0",
+  "released": "2026-12-02",
+  "downloads": {
+    "windows-x64": {
+      "type": "zip",
+      "url": "https://github.com/benjamindehli/overtonium/releases/download/v1.19.0/Overtonium-v1.19.0-Windows.zip",
+      "sha256": "534e9dda1ef2016ed474bb10f753de18d767bce0085df7d54079af3995b61d4e",
+      "size": 12024655,
+      "bundles": [
+        "Overtonium-v1.19.0-Windows/VST3/Overtonium.vst3"
+      ]
+    },
+    "linux-x64": {
+      "type": "zip",
+      "url": "https://github.com/benjamindehli/overtonium/releases/download/v1.19.0/Overtonium-v1.19.0-Linux.zip",
+      "sha256": "c662ecd8d2d97dcccb59ff5c747a1477119a8cc900ac001c2cb475958980c914",
+      "size": 14547560,
+      "bundles": [
+        "Overtonium-v1.19.0-Linux/VST3/Overtonium.vst3"
+      ]
+    }
+  }
+}

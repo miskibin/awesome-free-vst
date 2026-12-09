@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "ob-xf",
+  "name": "OB-Xf",
+  "developer": "Surge Synth Team",
+  "description": "Virtual-analog polysynth modelled on the Oberheim OB-X, continuing OB-Xd; imports OB-Xd patches and banks.",
+  "kind": "instrument",
+  "category": "synth",
+  "tags": [
+    "virtual-analog",
+    "polysynth",
+    "oberheim",
+    "presets"
+  ],
+  "license": "GPL-3.0",
+  "source": "https://github.com/surge-synthesizer/OB-Xf",
+  "homepage": "https://github.com/surge-synthesizer/OB-Xf",
+  "version": "1.0.3",
+  "released": "2026-03-27",
+  "downloads": {
+    "windows-x64": {
+      "type": "zip",
+      "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Windows-v1.0.3.zip",
+      "sha256": "149fda0649daf8a3aa0851801f92515f0dbf6203acf33c0edc7d3c445e80b1e7",
+      "size": 9222959,
+      "bundles": [
+        "obxf_products/OB-Xf.vst3"
+      ]
+    },
+    "linux-x64": {
+      "type": "zip",
+      "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Linux-v1.0.3.zip",
+      "sha256": "72b60c83cf6426337031df744c34a047104a9d95f1feaf6cd048ecfa39f74c96",
+      "size": 21867343,
+      "bundles": [
+        "obxf_products/OB-Xf.vst3"
+      ]
+    }
+  }
+}

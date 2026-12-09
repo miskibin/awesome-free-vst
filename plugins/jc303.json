@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "jc303",
+  "name": "JC303",
+  "developer": "midilab",
+  "description": "TB-303 bass line synth based on Open303, with a built-in acid step sequencer, extra oscillator models and an overdrive.",
+  "kind": "instrument",
+  "category": "synth",
+  "tags": [
+    "acid",
+    "bass",
+    "tb-303",
+    "sequencer",
+    "monophonic"
+  ],
+  "license": "GPL-3.0",
+  "source": "https://github.com/midilab/jc303",
+  "homepage": "https://midilab.co/jc303",
+  "version": "0.14.1",
+  "released": "2026-11-24",
+  "notes": "Monophonic, like the original. A few DSP files are AGPL-3.0-or-later; the project as a whole is GPL-3.0.",
+  "downloads": {
+    "windows-x64": {
+      "type": "zip",
+      "url": "https://github.com/midilab/jc303/releases/download/v0.14.1/jc303-0.14.1-windows_x64-plugins.zip",
+      "sha256": "0ce97c9b099b8d5cb9e16a7f04e8d8014c55e0b7793b66b9b6b9396eb1bacfb7",
+      "size": 27466262,
+      "bundles": [
+        "JC-303_Windows_X64-0.14.1/VST3/JC303.vst3"
+      ]
+    },
+    "linux-x64": {
+      "type": "zip",
+      "url": "https://github.com/midilab/jc303/releases/download/v0.14.1/jc303-0.14.1-linux_x64-plugins.zip",
+      "sha256": "9c85a7df9389f9ad5ea3f52cda980fa93aa4fefcf1b61f2ee6f0f5660f1deff8",
+      "size": 28701453,
+      "bundles": [
+        "JC-303_Linux_X64-0.14.1/VST3/JC303.vst3"
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "unravel",
+  "name": "Unravel",
+  "developer": "themightyzq",
+  "description": "Splits audio live into tonal, transient and noise streams that you rebalance, like a real-time spectral deconstruct tool.",
+  "kind": "effect",
+  "category": "creative",
+  "tags": [
+    "spectral",
+    "transient",
+    "denoise",
+    "deconstruct",
+    "restoration"
+  ],
+  "license": "GPL-3.0",
+  "source": "https://github.com/themightyzq/unravel-vst",
+  "homepage": "https://github.com/themightyzq/unravel-vst",
+  "version": "1.7.0",
+  "released": "2026-12-04",
+  "notes": "Spectral processing adds latency, so it suits mixing and sound design more than live monitoring.",
+  "downloads": {
+    "windows-x64": {
+      "type": "zip",
+      "url": "https://github.com/themightyzq/unravel-vst/releases/download/v1.7.0/Unravel-Windows.zip",
+      "sha256": "3ae90a45c0e2b3e29ce152115630da89da6c85b2f4a7dcd87794a4687ec8ae43",
+      "size": 5251664,
+      "bundles": [
+        "Unravel-Windows/Unravel.vst3"
+      ]
+    },
+    "linux-x64": {
+      "type": "zip",
+      "url": "https://github.com/themightyzq/unravel-vst/releases/download/v1.7.0/Unravel-Linux.zip",
+      "sha256": "954daa66435797ba0e6fceea265a123ad06151a8f6b46e9bacc9be4b577843c7",
+      "size": 5203717,
+      "bundles": [
+        "Unravel-Linux/Unravel.vst3"
+      ]
+    }
+  }
+}
