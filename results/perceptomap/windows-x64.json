@@ -3,13 +3,13 @@
   "checks": [
     {
       "check": "scan",
-      "detail": "1 class(es) in 67 ms",
+      "detail": "1 class(es) in 91 ms",
       "ok": true,
       "warn": false
     },
     {
       "check": "instantiate",
-      "detail": "1 of 1 class(es) loaded; slowest 12 ms",
+      "detail": "1 of 1 class(es) loaded; slowest 14 ms",
       "ok": true,
       "warn": false
     },
@@ -33,7 +33,7 @@
     },
     {
       "check": "editor",
-      "detail": "opened in 81 ms and stays open",
+      "detail": "opened in 86 ms and stays open",
       "ok": true,
       "warn": false
     },
@@ -61,15 +61,15 @@
     }
   ],
   "metrics": {
-    "block_us_max": 22.8,
-    "block_us_mean": 8.5,
+    "block_us_max": 34.0,
+    "block_us_mean": 8.7,
     "classes": 1,
     "cpu_pct": 0.1,
-    "editor_open_ms": 80.8,
-    "instantiate_ms": 12.1,
+    "editor_open_ms": 86.2,
+    "instantiate_ms": 13.6,
     "output_peak": 0.35,
     "params": 1,
-    "scan_ms": 66.6,
+    "scan_ms": 90.6,
     "state_bytes": 458,
     "window_size": [
       816,

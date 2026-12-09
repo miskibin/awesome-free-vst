@@ -33,7 +33,7 @@
     },
     {
       "check": "editor",
-      "detail": "opened in 20 ms and stays open",
+      "detail": "opened in 22 ms and stays open",
       "ok": true,
       "warn": false
     },
@@ -61,15 +61,15 @@
     }
   ],
   "metrics": {
-    "block_us_max": 30.1,
-    "block_us_mean": 10.9,
+    "block_us_max": 41.6,
+    "block_us_mean": 13.3,
     "classes": 1,
     "cpu_pct": 0.1,
-    "editor_open_ms": 19.8,
-    "instantiate_ms": 6.8,
+    "editor_open_ms": 22.2,
+    "instantiate_ms": 6.9,
     "output_peak": 0.35,
     "params": 1,
-    "scan_ms": 20.9,
+    "scan_ms": 20.8,
     "state_bytes": 300,
     "window_size": [
       825,

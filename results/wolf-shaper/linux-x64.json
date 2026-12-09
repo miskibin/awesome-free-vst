@@ -15,7 +15,7 @@
     },
     {
       "check": "audio",
-      "detail": "finite output, peak 0.35, 0.4% of one core at 48 kHz/512",
+      "detail": "finite output, peak 0.35, 0.5% of one core at 48 kHz/512",
       "ok": true,
       "warn": false
     },
@@ -33,7 +33,7 @@
     },
     {
       "check": "editor",
-      "detail": "opened in 63 ms and stays open",
+      "detail": "opened in 71 ms and stays open",
       "ok": true,
       "warn": false
     },
@@ -61,15 +61,15 @@
     }
   ],
   "metrics": {
-    "block_us_max": 55.4,
-    "block_us_mean": 38.1,
+    "block_us_max": 84.2,
+    "block_us_mean": 51.9,
     "classes": 1,
-    "cpu_pct": 0.4,
-    "editor_open_ms": 63.3,
+    "cpu_pct": 0.5,
+    "editor_open_ms": 70.9,
     "instantiate_ms": 1.5,
     "output_peak": 0.35,
     "params": 10,
-    "scan_ms": 21.0,
+    "scan_ms": 20.8,
     "state_bytes": 292,
     "window_size": [
       619,
