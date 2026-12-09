@@ -124,7 +124,9 @@ you trust.
 
 ## Contributing
 
-New plugins, fixes and version bumps are very welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md). In short:
+New plugins, fixes and version bumps are very welcome. The quickest way to add a plugin is the
+**[Submit a plugin](https://github.com/miskibin/awesome-free-vst/issues/new?template=submit-plugin.yml)**
+form: a bot turns it into a pull request and runs the check. By hand ([CONTRIBUTING.md](CONTRIBUTING.md)):
 
 1. Add `plugins/<id>.json` (copy a similar entry).
 2. Run `python scripts/catalog.py pin <id>` to fill in the checksum, size and bundle list.

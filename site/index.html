@@ -37,6 +37,9 @@ nav .right a:hover { color: var(--text); }
 .hero p { margin: 20px 0 0; color: var(--muted); font-size: 17px; max-width: 54ch; }
 .hero .nums { margin-top: 28px; color: var(--muted); font-size: 14px; display: flex; gap: 28px; flex-wrap: wrap; }
 .hero .nums b { color: var(--text); font-weight: 500; }
+.hero p.cta { margin-top: 24px; font-size: 14px; }
+.hero .cta a { color: var(--text); font-weight: 500; border-bottom: 1px solid var(--faint); }
+.hero .cta a:hover { border-color: var(--text); }
 
 .bar { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--bg) 85%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
 .bar .wrap { display: flex; gap: 8px 20px; align-items: center; flex-wrap: wrap; padding-top: 14px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
@@ -118,7 +121,7 @@ footer a:hover { color: var(--text); }
 <nav class="wrap">
   <a class="mark" href="./">awesome-free-vst</a>
   <div class="right">
-    <a href="https://github.com/miskibin/awesome-free-vst/blob/main/CONTRIBUTING.md">Add a plugin</a>
+    <a href="https://github.com/miskibin/awesome-free-vst/issues/new?template=submit-plugin.yml">Submit a plugin</a>
     <a href="catalog.json">JSON</a>
     <a href="https://github.com/miskibin/awesome-free-vst">GitHub</a>
   </div>
@@ -128,6 +131,7 @@ footer a:hover { color: var(--text); }
   <h1>Free plugins that actually work.</h1>
   <p>Open-source and free VST3 instruments and effects. Every one is installed and played automatically on Windows and Linux, and the screenshots show its real editor.</p>
   <div class="nums" id="nums"></div>
+  <p class="cta">Know a free plugin that belongs here? <a href="https://github.com/miskibin/awesome-free-vst/issues/new?template=submit-plugin.yml">Submit it</a>. A bot tests it on Windows and Linux and adds it.</p>
 </section>
 
 <div class="bar">
