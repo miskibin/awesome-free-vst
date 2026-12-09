@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "zl-splitter",
+  "name": "ZL Splitter",
+  "developer": "ZL Audio",
+  "description": "Splits a signal into left/right, mid/side, low/high, transient/steady or peak/steady parts for separate processing.",
+  "kind": "effect",
+  "category": "utility",
+  "tags": [
+    "crossover",
+    "transient"
+  ],
+  "license": "AGPL-3.0",
+  "source": "https://github.com/ZL-Audio/ZLSplitter",
+  "homepage": "https://github.com/ZL-Audio/ZLSplitter",
+  "version": "0.4.0",
+  "released": "2026-11-07",
+  "downloads": {
+    "windows-x64": {
+      "type": "installer",
+      "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.4.0/ZL.Splitter-0.4.0-Windows-x86-64.msi"
+    },
+    "linux-x64": {
+      "type": "zip",
+      "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.4.0/ZL.Splitter-0.4.0-Linux-x86-64.zip",
+      "sha256": "8fdc1d90f73a44301ab0709a3a2c59bd890975d798038d3dda25cb0b557fcf4d",
+      "size": 5582709,
+      "bundles": [
+        "VST3/ZL Splitter.vst3"
+      ]
+    }
+  }
+}
