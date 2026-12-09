@@ -25,7 +25,8 @@ plugins that turn out to need an account. This list is a machine-checked catalog
 - **Pinned downloads.** Every installable archive is pinned to a version, size and SHA-256. If upstream silently replaces a file, the check fails.
 - **Tested for real.** CI downloads each plugin and runs it in the [Synkopa](https://github.com/miskibin/synkopa) VST3 host. It checks loading, audio, sample rates, state recall, the editor and unloading. These are the same checks a DAW user would hit.
 - **Weekly re-check.** Broken links and regressions show up within a week, not after someone complains.
-- **One JSON per plugin.** The catalog is plain data ([`catalog.json`](catalog.json)). Any tool can use it. Synkopa's built-in Plugin Store reads it for one-click installs.
+- **One JSON per plugin.** The catalog is plain data ([`catalog.json`](catalog.json)). Any tool can use it.
+- **One-click install.** In [Synkopa](#install-them-in-one-click-with-synkopa), a free DAW, **File ▸ Get free plugins…** installs any listed archive in one click and tells you first whether it works on your system.
 
 ## Legend
 
@@ -99,6 +100,10 @@ host these checks run in. Its **File ▸ Get free plugins…** window reads this
 plugin's screenshot and its check result for your system, downloads the pinned archive, verifies the
 checksum and installs it into your VST3 folder. The plugin then appears in the effect picker and
 under **+ Channel**. Every plugin here also works in any other VST3 host.
+
+<p align="center"><img src="site/synkopa-store.webp" width="100%" alt="Synkopa's Free plugins window: the plugins from this list with their editor screenshots and GitHub stars, OB-Xf selected with a Works in Synkopa result and an Install button"></p>
+
+<p align="center"><a href="https://github.com/miskibin/synkopa/releases/latest"><b>Download Synkopa</b></a> (free, open source) · <a href="https://miskibin.github.io/synkopa/">synkopa website</a></p>
 
 ## What "tested" means
 
