@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "qdelay",
+  "name": "QDelay",
+  "developer": "tiagolr",
+  "description": "Dual delay with independent left and right lines, ping-pong, filtering, saturation and modulation on the repeats.",
+  "kind": "effect",
+  "category": "delay",
+  "tags": [
+    "ping-pong",
+    "stereo",
+    "tape",
+    "modulation"
+  ],
+  "license": "GPL-3.0",
+  "source": "https://github.com/tiagolr/qdelay",
+  "homepage": "https://github.com/tiagolr/qdelay",
+  "version": "1.2.3",
+  "released": "2026-09-16",
+  "downloads": {
+    "windows-x64": {
+      "type": "zip",
+      "url": "https://github.com/tiagolr/qdelay/releases/download/v1.2.3/qdelay-win-v1.2.3.zip",
+      "sha256": "e2589d38dc99c5e91654afd5e95feca1609532f6752c4526387f62cf36134121",
+      "size": 3346241,
+      "bundles": [
+        "qdelay-win/QDelay.vst3"
+      ]
+    },
+    "linux-x64": {
+      "type": "zip",
+      "url": "https://github.com/tiagolr/qdelay/releases/download/v1.2.3/qdelay-linux-v1.2.3.zip",
+      "sha256": "c79035db01c072ac338bc5be54cc456588b47307722f3c0667995815c266794b",
+      "size": 5462344,
+      "bundles": [
+        "qdelay-linux/VST3/QDelay.vst3"
+      ]
+    }
+  }
+}
