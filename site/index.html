@@ -105,6 +105,14 @@ dialog::backdrop { background: rgb(0 0 0 / .6); backdrop-filter: blur(4px); }
 .close { position: absolute; top: 12px; right: 12px; width: 32px; height: 32px; border-radius: 50%; background: color-mix(in srgb, var(--bg) 70%, transparent); color: var(--muted); font-size: 18px; line-height: 32px; }
 .close:hover { color: var(--text); }
 
+.synkopa { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.55fr); gap: 48px; align-items: center; padding-top: 72px; padding-bottom: 96px; border-top: 1px solid var(--line); }
+.synkopa h2 { margin: 6px 0 0; font-size: clamp(26px, 3.4vw, 36px); line-height: 1.1; font-weight: 600; letter-spacing: -0.03em; text-wrap: balance; }
+.synkopa p { color: var(--muted); margin: 16px 0 0; max-width: 52ch; }
+.synkopa p a { color: var(--text); border-bottom: 1px solid var(--faint); }
+.synkopa p b { color: var(--text); font-weight: 500; }
+.sk-eyebrow { font-size: 12px; font-weight: 500; color: var(--faint); text-transform: uppercase; letter-spacing: .06em; }
+.synkopa .links { margin-top: 24px; }
+.sk-shot { width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid var(--line); box-shadow: 0 24px 60px rgb(0 0 0 / .35); }
 footer { color: var(--faint); font-size: 13px; padding: 40px 0 56px; border-top: 1px solid var(--line); }
 footer a { color: var(--muted); }
 footer a:hover { color: var(--text); }
@@ -114,6 +122,7 @@ footer a:hover { color: var(--text); }
   nav .right { gap: 16px; }
   .d-body { grid-template-columns: 1fr; padding: 20px; gap: 8px; }
   .grid { gap: 36px; }
+  .synkopa { grid-template-columns: 1fr; gap: 28px; padding-top: 48px; padding-bottom: 64px; }
 }
 </style>
 </head>
@@ -131,7 +140,7 @@ footer a:hover { color: var(--text); }
   <h1>Free plugins that actually work.</h1>
   <p>Open-source and free VST3 instruments and effects. Every one is installed and played automatically on Windows and Linux, and the screenshots show its real editor.</p>
   <div class="nums" id="nums"></div>
-  <p class="cta">Know a free plugin that belongs here? <a href="https://github.com/miskibin/awesome-free-vst/issues/new?template=submit-plugin.yml">Submit it</a>. A bot tests it on Windows and Linux and adds it.</p>
+  <p class="cta">Know a free plugin that belongs here? <a href="https://github.com/miskibin/awesome-free-vst/issues/new?template=submit-plugin.yml">Submit it</a>. A bot tests it on Windows and Linux and adds it.<br>Using <a href="#synkopa">Synkopa</a>? Most plugins here install from inside it in one click.</p>
 </section>
 
 <div class="bar">
@@ -155,6 +164,19 @@ footer a:hover { color: var(--text); }
   <div class="grid" id="grid"></div>
   <div class="empty" id="empty">Loading…</div>
 </main>
+
+<section class="synkopa wrap" id="synkopa" aria-labelledby="sk-title">
+  <div class="sk-text">
+    <div class="sk-eyebrow">In Synkopa</div>
+    <h2 id="sk-title">Install any of them in one click.</h2>
+    <p><a href="https://github.com/miskibin/synkopa">Synkopa</a>, a free and open-source DAW for Windows, Linux and macOS, reads this catalog in <b>File ▸ Get free plugins…</b> It shows each plugin's editor, its check result on your system and its GitHub stars. <b>Install</b> downloads the archive, checks its SHA-256 against the catalog and puts the plugin in your VST3 folder, so it is in the plugin picker a few seconds later.</p>
+    <div class="links">
+      <a class="primary" href="https://github.com/miskibin/synkopa/releases/latest">Download Synkopa <small>free ↗</small></a>
+      <a href="https://miskibin.github.io/synkopa/">About Synkopa <small>↗</small></a>
+    </div>
+  </div>
+  <img class="sk-shot" src="synkopa-store.webp" width="1600" height="1109" loading="lazy" alt="Synkopa's Free plugins window: the plugins from this list with their editor screenshots and GitHub stars, OB-Xf selected with a Works in Synkopa result and an Install button">
+</section>
 
 <dialog id="detail" aria-labelledby="d-name"></dialog>
 
