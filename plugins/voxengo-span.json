@@ -1,0 +1,24 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "voxengo-span",
+  "name": "Voxengo SPAN",
+  "developer": "Voxengo",
+  "description": "Real-time spectrum analyzer with adjustable FFT size, slope, peak hold and multi-channel views, a mixing-bus staple.",
+  "kind": "effect",
+  "category": "analyzer",
+  "tags": [
+    "spectrum",
+    "fft",
+    "metering"
+  ],
+  "license": "freeware",
+  "homepage": "https://www.voxengo.com/product/span/",
+  "version": "3.24",
+  "released": "2026-04-04",
+  "downloads": {
+    "windows-x64": {
+      "type": "installer",
+      "url": "https://www.voxengo.com/files/VoxengoSPAN_324_Win32_64_VST_VST3_AAX_setup.exe"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "noise-repellent",
+  "name": "Noise Repellent",
+  "developer": "Luciano Dato",
+  "description": "Broadband noise reduction that learns a noise profile and spectrally subtracts it from voice, guitar or field recordings.",
+  "kind": "effect",
+  "category": "utility",
+  "tags": [
+    "denoise",
+    "spectral",
+    "restoration",
+    "voice"
+  ],
+  "license": "LGPL-3.0",
+  "source": "https://github.com/lucianodato/noise-repellent",
+  "homepage": "https://github.com/lucianodato/noise-repellent",
+  "version": "0.4.1",
+  "released": "2026-09-15",
+  "downloads": {
+    "windows-x64": {
+      "type": "zip",
+      "url": "https://github.com/lucianodato/noise-repellent/releases/download/v0.4.1/noise-repellent-windows-x64-0.4.1.zip",
+      "sha256": "91801facacd39d6f28625bb41b1391a2d89e181f6e0d9789b2e8c3c7f5158418",
+      "size": 3950960,
+      "bundles": [
+        "Noise Repellent.vst3"
+      ]
+    },
+    "linux-x64": {
+      "type": "tar.gz",
+      "url": "https://github.com/lucianodato/noise-repellent/releases/download/v0.4.1/noise-repellent-linux-x86_64-0.4.1.tar.gz",
+      "sha256": "41c87089f0b5cedd3e3184f45f2b78a0fe093b86a7551a3b588d0aa56d66a876",
+      "size": 10084360,
+      "bundles": [
+        "Noise Repellent.vst3"
+      ]
+    }
+  }
+}

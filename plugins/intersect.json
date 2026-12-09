@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "intersect",
+  "name": "INTERSECT",
+  "developer": "tucktuckg00se",
+  "description": "Sample slicer that time-stretches nondestructively and gives every slice its own pitch, envelope and filter settings.",
+  "kind": "instrument",
+  "category": "sampler",
+  "tags": [
+    "slicer",
+    "time-stretch",
+    "chopping"
+  ],
+  "license": "GPL-3.0",
+  "source": "https://github.com/tucktuckg00se/INTERSECT",
+  "homepage": "https://tucktuckg00se.github.io/INTERSECT/",
+  "version": "0.20.2",
+  "released": "2026-11-30",
+  "downloads": {
+    "windows-x64": {
+      "type": "zip",
+      "url": "https://github.com/tucktuckg00se/INTERSECT/releases/download/v0.20.2/INTERSECT-v0.20.2-Windows-x64.zip",
+      "sha256": "c7a3799ee3be1f1eb1f7b67e5d47e12fa27a3bdcc4a2a314e663a49189303503",
+      "size": 8032219,
+      "bundles": [
+        "INTERSECT.vst3"
+      ]
+    },
+    "linux-x64": {
+      "type": "zip",
+      "url": "https://github.com/tucktuckg00se/INTERSECT/releases/download/v0.20.2/INTERSECT-v0.20.2-Linux-x64.zip",
+      "sha256": "944663dc582c4ca3b85448a228f682772163fb442996e92b95941af572950f54",
+      "size": 9611578,
+      "bundles": [
+        "INTERSECT.vst3"
+      ]
+    }
+  },
+  "notes": "Pre-1.0 release; load a sample inside the plugin to hear sound."
+}
