@@ -1,4 +1,9 @@
 {
+ "aeolus": {
+  "date": "2026-12-09",
+  "repo": "Archie3d/aeolus_plugin",
+  "stars": 173
+ },
  "aida-x": {
   "date": "2026-12-09",
   "repo": "AidaDSP/AIDA-X",
@@ -7,7 +12,7 @@
  "airwindows-consolidated": {
   "date": "2026-12-09",
   "repo": "baconpaul/airwin2rack",
-  "stars": 764
+  "stars": 765
  },
  "byod": {
   "date": "2026-12-09",
@@ -22,7 +27,7 @@
  "cardinal": {
   "date": "2026-12-09",
   "repo": "DISTRHO/Cardinal",
-  "stars": 3299
+  "stars": 3300
  },
  "chow-tape-model": {
   "date": "2026-12-09",
@@ -32,7 +37,7 @@
  "dexed": {
   "date": "2026-12-09",
   "repo": "asb2m10/dexed",
-  "stars": 3711
+  "stars": 3712
  },
  "dragonfly-reverb": {
   "date": "2026-12-09",
@@ -59,10 +64,30 @@
   "repo": "Geonkick-Synthesizer/geonkick",
   "stars": 203
  },
+ "intersect": {
+  "date": "2026-12-09",
+  "repo": "tucktuckg00se/INTERSECT",
+  "stars": 358
+ },
  "jc303": {
   "date": "2026-12-09",
   "repo": "midilab/jc303",
   "stars": 325
+ },
+ "maim": {
+  "date": "2026-12-09",
+  "repo": "ArdenButterfield/Maim",
+  "stars": 393
+ },
+ "master-me": {
+  "date": "2026-12-09",
+  "repo": "trummerschlunk/master_me",
+  "stars": 771
+ },
+ "noise-repellent": {
+  "date": "2026-12-09",
+  "repo": "lucianodato/noise-repellent",
+  "stars": 583
  },
  "ob-xf": {
   "date": "2026-12-09",
@@ -73,6 +98,11 @@
   "date": "2026-12-09",
   "repo": "benjamindehli/overtonium",
   "stars": 88
+ },
+ "peakeater": {
+  "date": "2026-12-09",
+  "repo": "vvvar/PeakEater",
+  "stars": 475
  },
  "perceptomap": {
   "date": "2026-12-09",
@@ -163,5 +193,10 @@
   "date": "2026-12-09",
   "repo": "ZL-Audio/ZLEqualizer",
   "stars": 1108
+ },
+ "zl-splitter": {
+  "date": "2026-12-09",
+  "repo": "ZL-Audio/ZLSplitter",
+  "stars": 172
  }
 }
