@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "memo-upscale",
+  "name": "Memo Upscale",
+  "developer": "Box Of Rules",
+  "description": "Corrects a phone recording of an instrument towards a studio mic or DI signal and takes the noise out.",
+  "kind": "effect",
+  "category": "utility",
+  "tags": [
+    "utility"
+  ],
+  "license": "freeware",
+  "source": "https://github.com/boxofrules/memo-upscale",
+  "homepage": "https://plugins.boxofrules.com/plugins/memo-upscale",
+  "version": "1.1.1",
+  "released": "2026-12-06",
+  "downloads": {
+    "windows-x64": {
+      "type": "installer",
+      "url": "https://github.com/boxofrules/memo-upscale/releases/download/v1.1.1/Memo-Upscale-1.1.1-Windows.exe"
+    }
+  }
+}
