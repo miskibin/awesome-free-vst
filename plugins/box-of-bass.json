@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "box-of-bass",
+  "name": "Box Of Bass",
+  "developer": "Box Of Rules",
+  "description": "Studio bass tone from a single DI signal, in one plugin.",
+  "kind": "effect",
+  "category": "amp-sim",
+  "tags": [
+    "ableton",
+    "audioengineering",
+    "bassguitar",
+    "logic-pro",
+    "muscicproduction",
+    "pro-tools"
+  ],
+  "license": "freeware",
+  "source": "https://github.com/boxofrules/box-of-bass",
+  "homepage": "https://plugins.boxofrules.com/plugins/box-of-bass",
+  "version": "1.4.2",
+  "released": "2026-12-07",
+  "downloads": {
+    "windows-x64": {
+      "type": "installer",
+      "url": "https://github.com/boxofrules/box-of-bass/releases/download/v1.4.2/Box-Of-Bass-Windows.exe"
+    },
+    "linux-x64": {
+      "type": "zip",
+      "url": "https://github.com/boxofrules/box-of-bass/releases/download/v1.4.2/Box-Of-Bass-Linux-VST3.zip",
+      "sha256": "bb81f1ada4482276f74cdbc9f7ff226e70fef36207e310fa2d17760c4b1dff3a",
+      "size": 6222907,
+      "bundles": [
+        "Box Of Bass.vst3"
+      ]
+    }
+  }
+}
