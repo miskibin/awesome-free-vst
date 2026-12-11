@@ -1,0 +1,48 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "betong",
+  "name": "BETONG",
+  "developer": "Phunkshunz",
+  "description": "A polyrhythmic drum machine for off-grid techno, with built-in sounds and pattern variations.",
+  "kind": "instrument",
+  "category": "drums",
+  "tags": [
+    "techno",
+    "polyrhythm",
+    "sequencer"
+  ],
+  "license": "freeware",
+  "homepage": "https://phunkshunz.github.io/maskinhallen/#betong",
+  "version": "1.11.0",
+  "released": "2026-12-06",
+  "notes": "The archives also contain additional plugin formats; only the VST3 bundle is installed by the catalog.",
+  "downloads": {
+    "windows-x64": {
+      "type": "zip",
+      "url": "https://github.com/phunkshunz/Betong-VSTi/releases/download/bygge-49/BETONG-Windows.zip",
+      "sha256": "98ca3f5da57a589e80acd4052b20f4d4771b93d74ecdf2a5a27203d675a6f61d",
+      "size": 52742399,
+      "bundles": [
+        "BETONG/BETONG.vst3"
+      ]
+    },
+    "linux-x64": {
+      "type": "zip",
+      "url": "https://github.com/phunkshunz/Betong-VSTi/releases/download/bygge-49/BETONG-Linux.zip",
+      "sha256": "bd70a5cb6b74b702c2a452979b96ec746c82930602e487f6d51fc532bb39a30e",
+      "size": 52045033,
+      "bundles": [
+        "BETONG/BETONG.vst3"
+      ]
+    },
+    "macos-universal": {
+      "type": "zip",
+      "url": "https://github.com/phunkshunz/Betong-VSTi/releases/download/bygge-49/BETONG-macOS.zip",
+      "sha256": "8ecefbfc34bb1ac78265509fa9afa94ccef05df18e2aeae83ad9f78739bed274",
+      "size": 153069707,
+      "bundles": [
+        "BETONG/BETONG.vst3"
+      ]
+    }
+  }
+}
