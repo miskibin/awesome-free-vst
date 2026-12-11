@@ -3,11 +3,12 @@
   "id": "memo-upscale",
   "name": "Memo Upscale",
   "developer": "Box Of Rules",
-  "description": "Corrects a phone recording of an instrument towards a studio mic or DI signal and takes the noise out.",
+  "description": "Reduces noise in phone recordings of instruments and shapes their tone towards a studio microphone or DI signal.",
   "kind": "effect",
   "category": "utility",
   "tags": [
-    "utility"
+    "noise-reduction",
+    "recording"
   ],
   "license": "freeware",
   "source": "https://github.com/boxofrules/memo-upscale",
@@ -17,7 +18,16 @@
   "downloads": {
     "windows-x64": {
       "type": "installer",
-      "url": "https://github.com/boxofrules/memo-upscale/releases/download/v1.1.1/Memo-Upscale-1.1.1-Windows.exe"
+      "url": "https://github.com/boxofrules/memo-upscale/releases/download/v1.1.1/Memo-Upscale-1.1.1-Windows.exe",
+      "sha256": "27c56fd69af4865e2059139253e166632e7ac49a3d9400f25fa7b96db62b7b2b",
+      "size": 5367416
+    },
+    "macos-universal": {
+      "type": "installer",
+      "url": "https://github.com/boxofrules/memo-upscale/releases/download/v1.1.1/Memo-Upscale-1.1.1-macOS.dmg",
+      "sha256": "d1bf75550f82e0e6b9403e08463866e22bdfd397674aab3497bd1b9162b353e8",
+      "size": 24246396
     }
-  }
+  },
+  "notes": "Manual installation only; not verified in Synkopa. The developer documents anonymous usage statistics and opt-out controls in the SYS settings."
 }
