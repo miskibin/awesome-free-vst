@@ -18,7 +18,7 @@
   "version": "2.0.4",
   "released": "2026-12-03",
   "class": "Plenio",
-  "notes": "Generation requires a separate local ComfyUI and Plenio installation and model setup. ARA features require an ARA-capable DAW. Upstream marks macOS experimental; no Linux VST3 release.",
+  "notes": "Requires local ComfyUI, Plenio and model setup. Windows: loads, but silent by default; CI editor capture is blank. Generation not verified. ARA requires a compatible DAW. macOS experimental and untested; no Linux build.",
   "downloads": {
     "windows-x64": {
       "type": "zip",
