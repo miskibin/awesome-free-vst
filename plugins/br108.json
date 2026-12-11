@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "br108",
+  "name": "BR108",
+  "developer": "Box Of Rules",
+  "description": "One channel of a 1980s British 24-channel console, measured channel by channel.",
+  "kind": "effect",
+  "category": "eq",
+  "tags": [
+    "eq"
+  ],
+  "license": "freeware",
+  "source": "https://github.com/boxofrules/br108",
+  "homepage": "https://plugins.boxofrules.com/plugins/br108",
+  "version": "1.1.2",
+  "released": "2026-12-07",
+  "downloads": {
+    "windows-x64": {
+      "type": "zip",
+      "url": "https://github.com/boxofrules/br108/releases/download/v1.1.2/BR108-1.1.2-Windows-VST3.zip",
+      "sha256": "d0d87edffe471a3e77dc4c903aebf6418a17a7bdd237aa679cbab10a7a809c0d",
+      "size": 7201288,
+      "bundles": [
+        "BR108.vst3\\Contents\\x86_64-win\\BR108.vst3"
+      ]
+    },
+    "linux-x64": {
+      "type": "zip",
+      "url": "https://github.com/boxofrules/br108/releases/download/v1.1.2/BR108-1.1.2-Linux-VST3.zip",
+      "sha256": "e6e03f1e4a99bfa1b5b7c6b5fc51c83deeb53e062c7bf3b3f67e50553068f9d1",
+      "size": 9668038,
+      "bundles": [
+        "BR108.vst3"
+      ]
+    }
+  }
+}
