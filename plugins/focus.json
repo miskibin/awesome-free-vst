@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "focus",
+  "name": "Focus",
+  "developer": "Box Of Rules",
+  "description": "Removes the peripherals of a stereo signal and keeps what sits in the middle. Stereo only.",
+  "kind": "effect",
+  "category": "utility",
+  "tags": [
+    "utility"
+  ],
+  "license": "freeware",
+  "source": "https://github.com/boxofrules/focus",
+  "homepage": "https://plugins.boxofrules.com/plugins/focus",
+  "version": "1.2.1",
+  "released": "2026-12-07",
+  "downloads": {
+    "windows-x64": {
+      "type": "zip",
+      "url": "https://github.com/boxofrules/focus/releases/download/v1.2.1/Focus-1.2.1-Windows-VST3.zip",
+      "sha256": "91fed05793afe5dde7b6dda6fc4a7e5d63805d35812e0e3dfed340b3d0027c31",
+      "size": 1943849,
+      "bundles": [
+        "Focus.vst3\\Contents\\x86_64-win\\Focus.vst3"
+      ]
+    },
+    "linux-x64": {
+      "type": "zip",
+      "url": "https://github.com/boxofrules/focus/releases/download/v1.2.1/Focus-1.2.1-Linux-VST3.zip",
+      "sha256": "6d48e7827fd43cc937a7c455206dd275e2aaff10fb8c32fe2ff9ac86fe6f30d5",
+      "size": 2528793,
+      "bundles": [
+        "Focus.vst3"
+      ]
+    }
+  }
+}
