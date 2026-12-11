@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "plenio-vst3",
+  "name": "Plenio VST3",
+  "developer": "jplenio",
+  "description": "A VST3 instrument for generating songs with a local ComfyUI backend and bringing takes, stems, and MIDI into a DAW.",
+  "kind": "instrument",
+  "category": "creative",
+  "tags": [
+    "song-generation",
+    "comfyui",
+    "stems",
+    "midi"
+  ],
+  "license": "Apache-2.0",
+  "source": "https://github.com/jplenio/Plenio-Music-Production-System",
+  "homepage": "https://github.com/jplenio/Plenio-Music-Production-System/tree/v2.0.4/vst3",
+  "version": "2.0.4",
+  "released": "2026-12-03",
+  "class": "Plenio",
+  "notes": "Requires local ComfyUI, Plenio and model setup. Windows: loads, but silent by default; CI editor capture is blank. Generation not verified. ARA requires a compatible DAW. macOS experimental and untested; no Linux build.",
+  "downloads": {
+    "windows-x64": {
+      "type": "zip",
+      "url": "https://github.com/jplenio/Plenio-Music-Production-System/releases/download/v2.0.4/Plenio-VST3-2.0.4-windows-x64.zip",
+      "sha256": "f1c04156f151c94c3a07d2a951584869a7b9ea067b7fe13e19bfd1f4e4ccb2c8",
+      "size": 1918654,
+      "bundles": [
+        "Plenio-VST3-2.0.4-windows-x64/Plenio.vst3"
+      ]
+    },
+    "macos-universal": {
+      "type": "zip",
+      "url": "https://github.com/jplenio/Plenio-Music-Production-System/releases/download/v2.0.4/Plenio-VST3-2.0.4-macos-universal.zip",
+      "sha256": "61f374f8fbb5c776f54d44297c806f109ae71697fbf4b6e9d73ceaab1958fa71",
+      "size": 2125963,
+      "bundles": [
+        "Plenio.vst3"
+      ]
+    }
+  }
+}
