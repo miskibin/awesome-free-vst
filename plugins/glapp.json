@@ -1,0 +1,48 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "glapp",
+  "name": "GLAPP",
+  "developer": "Phunkshunz AUDIO",
+  "description": "A groove machine for loose techno percussion patterns, combining drum voices and a built-in sequencer.",
+  "kind": "instrument",
+  "category": "drums",
+  "tags": [
+    "techno",
+    "groove",
+    "sequencer"
+  ],
+  "license": "freeware",
+  "homepage": "https://phunkshunz.github.io/maskinhallen/#glapp",
+  "version": "3.5.0",
+  "released": "2026-11-21",
+  "notes": "The archives also contain additional plugin formats; only the VST3 bundle is installed by the catalog.",
+  "downloads": {
+    "windows-x64": {
+      "type": "zip",
+      "url": "https://github.com/phunkshunz/Glapp-VSTi/releases/download/glapp-bygge-18/GLAPP-Windows.zip",
+      "sha256": "5318403f3d6d4ef2ed3ec4a237568c88b0b0d64968a0ce987d1c9585c1ab91ae",
+      "size": 5562571,
+      "bundles": [
+        "GLAPP/GLAPP.vst3"
+      ]
+    },
+    "linux-x64": {
+      "type": "zip",
+      "url": "https://github.com/phunkshunz/Glapp-VSTi/releases/download/glapp-bygge-18/GLAPP-Linux.zip",
+      "sha256": "f8ca858e915ee595c2c51dbac6c335a49f29aea6adad6bc623df35924e26915a",
+      "size": 9659040,
+      "bundles": [
+        "GLAPP/GLAPP.vst3"
+      ]
+    },
+    "macos-universal": {
+      "type": "zip",
+      "url": "https://github.com/phunkshunz/Glapp-VSTi/releases/download/glapp-bygge-18/GLAPP-macOS.zip",
+      "sha256": "c0016d481bc960c572d235d5cb28817ccbc52c10a9f46d48170ac5756c3b877f",
+      "size": 26238157,
+      "bundles": [
+        "GLAPP/GLAPP.vst3"
+      ]
+    }
+  }
+}
