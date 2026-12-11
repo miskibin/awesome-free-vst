@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "picking-fingers",
+  "name": "Picking Fingers",
+  "developer": "Box Of Rules",
+  "description": "Gives a fingerstyle bass part the tone of a pick, or a picked part the tone of fingers.",
+  "kind": "effect",
+  "category": "creative",
+  "tags": [
+    "creative"
+  ],
+  "license": "freeware",
+  "source": "https://github.com/boxofrules/picking-fingers",
+  "homepage": "https://plugins.boxofrules.com/plugins/picking-fingers",
+  "version": "1.3.1",
+  "released": "2026-12-07",
+  "downloads": {
+    "windows-x64": {
+      "type": "zip",
+      "url": "https://github.com/boxofrules/picking-fingers/releases/download/v1.3.1/Picking-Fingers-1.3.1-Windows-VST3.zip",
+      "sha256": "305ffff48a3333b7f4c2c9e51bc0913743eb5a0c2949f45dcebeb5ae1c2e3575",
+      "size": 2000259,
+      "bundles": [
+        "Picking Fingers.vst3\\Contents\\x86_64-win\\Picking Fingers.vst3"
+      ]
+    },
+    "linux-x64": {
+      "type": "zip",
+      "url": "https://github.com/boxofrules/picking-fingers/releases/download/v1.3.1/Picking-Fingers-1.3.1-Linux-VST3.zip",
+      "sha256": "f0960951a09e5bcad0cbc64c3cb802c528ad4071ea3358db748122cf4d4c9133",
+      "size": 2604585,
+      "bundles": [
+        "Picking Fingers.vst3"
+      ]
+    }
+  }
+}
