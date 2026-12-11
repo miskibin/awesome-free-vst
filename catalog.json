@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:25:55Z",
+ "generated": "2026-12-11T12:41:09Z",
  "plugins": [
   {
    "id": "aeolus",
@@ -719,6 +719,45 @@
    }
   },
   {
+   "id": "box-of-bass",
+   "name": "Box Of Bass",
+   "developer": "Box Of Rules",
+   "description": "Studio bass tone from a single DI signal, in one plugin.",
+   "kind": "effect",
+   "category": "amp-sim",
+   "tags": [
+    "ableton",
+    "audioengineering",
+    "bassguitar",
+    "logic-pro",
+    "muscicproduction",
+    "pro-tools"
+   ],
+   "license": "freeware",
+   "source": "https://github.com/boxofrules/box-of-bass",
+   "homepage": "https://plugins.boxofrules.com/plugins/box-of-bass",
+   "version": "1.4.2",
+   "released": "2026-12-07",
+   "downloads": {
+    "windows-x64": {
+     "type": "installer",
+     "url": "https://github.com/boxofrules/box-of-bass/releases/download/v1.4.2/Box-Of-Bass-Windows.exe"
+    },
+    "linux-x64": {
+     "type": "zip",
+     "url": "https://github.com/boxofrules/box-of-bass/releases/download/v1.4.2/Box-Of-Bass-Linux-VST3.zip",
+     "sha256": "bb81f1ada4482276f74cdbc9f7ff226e70fef36207e310fa2d17760c4b1dff3a",
+     "size": 6222907,
+     "bundles": [
+      "Box Of Bass.vst3"
+     ]
+    }
+   },
+   "open_source": false,
+   "verified": {},
+   "stars": 1
+  },
+  {
    "id": "br108",
    "name": "BR108",
    "developer": "Box Of Rules",
@@ -974,7 +1013,7 @@
      }
     }
    },
-   "stars": 236,
+   "stars": 237,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/ca-72-linux-x64.png",
     "width": 2048,
@@ -1012,7 +1051,7 @@
    },
    "open_source": true,
    "verified": {},
-   "stars": 3303
+   "stars": 3305
   },
   {
    "id": "chow-tape-model",
@@ -1229,7 +1268,7 @@
      }
     }
    },
-   "stars": 3714,
+   "stars": 3713,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/dexed-linux-x64.png",
     "width": 866,
@@ -1615,7 +1654,7 @@
      }
     }
    },
-   "stars": 185,
+   "stars": 186,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/filtr-linux-x64.png",
     "width": 648,
@@ -2304,7 +2343,7 @@
      }
     }
    },
-   "stars": 358
+   "stars": 359
   },
   {
    "id": "jc303",
@@ -2800,6 +2839,41 @@
     "width": 1030,
     "height": 627
    }
+  },
+  {
+   "id": "memo-upscale",
+   "name": "Memo Upscale",
+   "developer": "Box Of Rules",
+   "description": "Reduces noise in phone recordings of instruments and shapes their tone towards a studio microphone or DI signal.",
+   "kind": "effect",
+   "category": "utility",
+   "tags": [
+    "noise-reduction",
+    "recording"
+   ],
+   "license": "freeware",
+   "source": "https://github.com/boxofrules/memo-upscale",
+   "homepage": "https://plugins.boxofrules.com/plugins/memo-upscale",
+   "version": "1.1.1",
+   "released": "2026-12-06",
+   "downloads": {
+    "windows-x64": {
+     "type": "installer",
+     "url": "https://github.com/boxofrules/memo-upscale/releases/download/v1.1.1/Memo-Upscale-1.1.1-Windows.exe",
+     "sha256": "27c56fd69af4865e2059139253e166632e7ac49a3d9400f25fa7b96db62b7b2b",
+     "size": 5367416
+    },
+    "macos-universal": {
+     "type": "installer",
+     "url": "https://github.com/boxofrules/memo-upscale/releases/download/v1.1.1/Memo-Upscale-1.1.1-macOS.dmg",
+     "sha256": "d1bf75550f82e0e6b9403e08463866e22bdfd397674aab3497bd1b9162b353e8",
+     "size": 24246396
+    }
+   },
+   "notes": "Manual installation only; not verified in Synkopa. The developer documents anonymous usage statistics and opt-out controls in the SYS settings.",
+   "open_source": false,
+   "verified": {},
+   "stars": 0
   },
   {
    "id": "noise-repellent",
@@ -3934,6 +4008,121 @@
     "width": 732,
     "height": 418
    }
+  },
+  {
+   "id": "plenio-vst3",
+   "name": "Plenio VST3",
+   "developer": "jplenio",
+   "description": "A VST3 instrument for generating songs with a local ComfyUI backend and bringing takes, stems, and MIDI into a DAW.",
+   "kind": "instrument",
+   "category": "creative",
+   "tags": [
+    "song-generation",
+    "comfyui",
+    "stems",
+    "midi"
+   ],
+   "license": "Apache-2.0",
+   "source": "https://github.com/jplenio/Plenio-Music-Production-System",
+   "homepage": "https://github.com/jplenio/Plenio-Music-Production-System/tree/v2.0.4/vst3",
+   "version": "2.0.4",
+   "released": "2026-12-03",
+   "notes": "Requires local ComfyUI, Plenio and model setup. Windows: loads, but silent by default; CI editor capture is blank. Generation not verified. ARA requires a compatible DAW. macOS experimental and untested; no Linux build.",
+   "downloads": {
+    "windows-x64": {
+     "type": "zip",
+     "url": "https://github.com/jplenio/Plenio-Music-Production-System/releases/download/v2.0.4/Plenio-VST3-2.0.4-windows-x64.zip",
+     "sha256": "f1c04156f151c94c3a07d2a951584869a7b9ea067b7fe13e19bfd1f4e4ccb2c8",
+     "size": 1918654,
+     "bundles": [
+      "Plenio-VST3-2.0.4-windows-x64/Plenio.vst3"
+     ]
+    },
+    "macos-universal": {
+     "type": "zip",
+     "url": "https://github.com/jplenio/Plenio-Music-Production-System/releases/download/v2.0.4/Plenio-VST3-2.0.4-macos-universal.zip",
+     "sha256": "61f374f8fbb5c776f54d44297c806f109ae71697fbf4b6e9d73ceaab1958fa71",
+     "size": 2125963,
+     "bundles": [
+      "Plenio.vst3"
+     ]
+    }
+   },
+   "open_source": true,
+   "verified": {
+    "windows-x64": {
+     "status": "issues",
+     "synkopa": "0.9.53",
+     "date": "2026-12-11",
+     "checks": [
+      {
+       "check": "scan",
+       "detail": "2 class(es) in 77 ms",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "instantiate",
+       "detail": "2 of 2 class(es) loaded; slowest 12 ms",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "audio",
+       "detail": "Plenio stays silent for a held chord with its default settings",
+       "ok": true,
+       "warn": true
+      },
+      {
+       "check": "rates",
+       "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "state",
+       "detail": "95 bytes; 0 parameters restore",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "editor",
+       "detail": "opened in 4141 ms and stays open",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "screenshot",
+       "detail": "the editor drew nothing (one flat colour)",
+       "ok": true,
+       "warn": true
+      },
+      {
+       "check": "teardown",
+       "detail": "closed and unloaded cleanly",
+       "ok": true,
+       "warn": false
+      }
+     ],
+     "metrics": {
+      "block_us_max": 17.1,
+      "block_us_mean": 1.8,
+      "classes": 2,
+      "cpu_pct": 0.0,
+      "editor_open_ms": 4140.6,
+      "instantiate_ms": 11.5,
+      "output_peak": 0.0,
+      "params": 0,
+      "scan_ms": 76.7,
+      "state_bytes": 95,
+      "window_size": [
+       1044,
+       788
+      ]
+     }
+    }
+   },
+   "stars": 152
   },
   {
    "id": "qdelay",

@@ -1,0 +1,96 @@
+{
+  "arch": "x86_64",
+  "checks": [
+    {
+      "check": "scan",
+      "detail": "2 class(es) in 77 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "instantiate",
+      "detail": "2 of 2 class(es) loaded; slowest 12 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "audio",
+      "detail": "Plenio stays silent for a held chord with its default settings",
+      "ok": true,
+      "warn": true
+    },
+    {
+      "check": "rates",
+      "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "state",
+      "detail": "95 bytes; 0 parameters restore",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "editor",
+      "detail": "opened in 4141 ms and stays open",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "screenshot",
+      "detail": "the editor drew nothing (one flat colour)",
+      "ok": true,
+      "warn": true
+    },
+    {
+      "check": "teardown",
+      "detail": "closed and unloaded cleanly",
+      "ok": true,
+      "warn": false
+    }
+  ],
+  "classes": [
+    {
+      "category": "Instrument|Generator",
+      "cid": "37A28D7BF134E0418F0766C41B885A5D",
+      "file": "Plenio.vst3",
+      "kind": "instrument",
+      "name": "Plenio",
+      "vendor": ""
+    },
+    {
+      "category": "Fx|OnlyARA",
+      "cid": "413EB8CE9C0D1541A36698FF1D6F7FC6",
+      "file": "Plenio.vst3",
+      "kind": "effect",
+      "name": "Plenio ARA",
+      "vendor": ""
+    }
+  ],
+  "metrics": {
+    "block_us_max": 17.1,
+    "block_us_mean": 1.8,
+    "classes": 2,
+    "cpu_pct": 0.0,
+    "editor_open_ms": 4140.6,
+    "instantiate_ms": 11.5,
+    "output_peak": 0.0,
+    "params": 0,
+    "scan_ms": 76.7,
+    "state_bytes": 95,
+    "window_size": [
+      1044,
+      788
+    ]
+  },
+  "os": "windows",
+  "screenshot": false,
+  "seconds": 9.0,
+  "status": "issues",
+  "synkopa": "0.9.53",
+  "tool": "synkopa-plugin-check",
+  "version": "2.0.4",
+  "date": "2026-12-11",
+  "platform": "windows-x64"
+}

@@ -14,6 +14,11 @@
   "repo": "baconpaul/airwin2rack",
   "stars": 767
  },
+ "box-of-bass": {
+  "date": "2026-12-11",
+  "repo": "boxofrules/box-of-bass",
+  "stars": 1
+ },
  "br108": {
   "date": "2026-12-11",
   "repo": "boxofrules/br108",
@@ -27,12 +32,12 @@
  "ca-72": {
   "date": "2026-12-11",
   "repo": "idlefoundry/ca-72",
-  "stars": 236
+  "stars": 237
  },
  "cardinal": {
   "date": "2026-12-11",
   "repo": "DISTRHO/Cardinal",
-  "stars": 3303
+  "stars": 3305
  },
  "chow-tape-model": {
   "date": "2026-12-11",
@@ -42,7 +47,7 @@
  "dexed": {
   "date": "2026-12-11",
   "repo": "asb2m10/dexed",
-  "stars": 3714
+  "stars": 3713
  },
  "dragonfly-reverb": {
   "date": "2026-12-11",
@@ -52,7 +57,7 @@
  "filtr": {
   "date": "2026-12-11",
   "repo": "tiagolr/filtr",
-  "stars": 185
+  "stars": 186
  },
  "fire": {
   "date": "2026-12-11",
@@ -77,7 +82,7 @@
  "intersect": {
   "date": "2026-12-11",
   "repo": "tucktuckg00se/INTERSECT",
-  "stars": 358
+  "stars": 359
  },
  "jc303": {
   "date": "2026-12-11",
@@ -93,6 +98,11 @@
   "date": "2026-12-11",
   "repo": "trummerschlunk/master_me",
   "stars": 773
+ },
+ "memo-upscale": {
+  "date": "2026-12-11",
+  "repo": "boxofrules/memo-upscale",
+  "stars": 0
  },
  "noise-repellent": {
   "date": "2026-12-11",
@@ -123,6 +133,11 @@
   "date": "2026-12-11",
   "repo": "boxofrules/picking-fingers",
   "stars": 0
+ },
+ "plenio-vst3": {
+  "date": "2026-12-11",
+  "repo": "jplenio/Plenio-Music-Production-System",
+  "stars": 152
  },
  "qdelay": {
   "date": "2026-12-11",
