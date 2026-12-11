@@ -42,16 +42,18 @@ plugins that turn out to need an account. This list is a machine-checked catalog
 ## Plugins
 
 <!-- catalog:start -->
-_44 plugins · 40 open source · 31 verified working in Synkopa_
+_46 plugins · 40 open source · 32 verified working in Synkopa_
 
 ### Instruments
 
 | Plugin | What it is | License | Windows | Linux |
 |---|---|---|:-:|:-:|
 | [**Aeolus**](https://archie3d.github.io/aeolus_plugin/)<br><sub>Oleg Kapitonov (Archie3d) · synth · v0.3.0 · ★ 173</sub> | Pipe organ synthesizer based on the classic Aeolus engine, with stops, tremulant and a convincing church-organ sound. | [GPL-3.0](https://github.com/Archie3d/aeolus_plugin) | ⚠️ | ⚠️ |
+| [**BETONG**](https://phunkshunz.github.io/maskinhallen/#betong)<br><sub>Phunkshunz · drums · v1.11.0</sub> | A polyrhythmic drum machine for off-grid techno, with built-in sounds and pattern variations. | freeware | ✅ | ✅ |
 | [**CA-72**](https://github.com/idlefoundry/ca-72)<br><sub>Idle Foundry · synth · v0.3.2 · ★ 236</sub> | Minimoog Model D emulation whose voice is derived from circuit simulations of the original boards, mono or polyphonic. | [GPL-3.0-or-later](https://github.com/idlefoundry/ca-72) | ✅ | ✅ |
 | [**Dexed**](https://asb2m10.github.io/dexed/)<br><sub>Pascal Gauthier (asb2m10) · synth · v1.1.1 · ★ 3.7k</sub> | Six-operator FM synth modelled on the DX7 that loads original DX7 sysex patch banks, with an editor that shows every operator. | [GPL-3.0](https://github.com/asb2m10/dexed) | ✅ | ✅ |
 | [**Geonkick**](https://geonkick.org/)<br><sub>Iurie Nistor · drums · v3.9.1 · ★ 203</sub> | Percussion synthesizer that builds kicks, snares, hi-hats and claps from oscillators and envelopes instead of samples. | [GPL-3.0](https://github.com/Geonkick-Synthesizer/geonkick) | 📦 | ✅ |
+| [**GLAPP**](https://phunkshunz.github.io/maskinhallen/#glapp)<br><sub>Phunkshunz AUDIO · drums · v3.5.0</sub> | A groove machine for loose techno percussion patterns, combining drum voices and a built-in sequencer. | freeware | ⏳ | ⏳ |
 | [**INTERSECT**](https://tucktuckg00se.github.io/INTERSECT/)<br><sub>tucktuckg00se · sampler · v0.20.2 · ★ 358</sub> | Sample slicer that time-stretches nondestructively and gives every slice its own pitch, envelope and filter settings. | [GPL-3.0](https://github.com/tucktuckg00se/INTERSECT) | ❌ | ❌ |
 | [**JC303**](https://midilab.co/jc303)<br><sub>midilab · synth · v0.14.1 · ★ 326</sub> | TB-303 bass line synth based on Open303, with a built-in acid step sequencer, extra oscillator models and an overdrive. | [GPL-3.0](https://github.com/midilab/jc303) | ✅ | ✅ |
 | [**OB-Xf**](https://github.com/surge-synthesizer/OB-Xf)<br><sub>Surge Synth Team · synth · v1.0.3 · ★ 549</sub> | Virtual-analog polysynth modelled on the Oberheim OB-X, continuing OB-Xd; imports OB-Xd patches and banks. | [GPL-3.0](https://github.com/surge-synthesizer/OB-Xf) | ✅ | ✅ |

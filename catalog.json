@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T08:03:28Z",
+ "generated": "2026-12-11T08:25:55Z",
  "plugins": [
   {
    "id": "aeolus",
@@ -519,6 +519,203 @@
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/airwindows-consolidated-linux-x64.png",
     "width": 600,
     "height": 630
+   }
+  },
+  {
+   "id": "betong",
+   "name": "BETONG",
+   "developer": "Phunkshunz",
+   "description": "A polyrhythmic drum machine for off-grid techno, with built-in sounds and pattern variations.",
+   "kind": "instrument",
+   "category": "drums",
+   "tags": [
+    "techno",
+    "polyrhythm",
+    "sequencer"
+   ],
+   "license": "freeware",
+   "homepage": "https://phunkshunz.github.io/maskinhallen/#betong",
+   "version": "1.11.0",
+   "released": "2026-12-06",
+   "notes": "The archives also contain additional plugin formats; only the VST3 bundle is installed by the catalog.",
+   "downloads": {
+    "windows-x64": {
+     "type": "zip",
+     "url": "https://github.com/phunkshunz/Betong-VSTi/releases/download/bygge-49/BETONG-Windows.zip",
+     "sha256": "98ca3f5da57a589e80acd4052b20f4d4771b93d74ecdf2a5a27203d675a6f61d",
+     "size": 52742399,
+     "bundles": [
+      "BETONG/BETONG.vst3"
+     ]
+    },
+    "linux-x64": {
+     "type": "zip",
+     "url": "https://github.com/phunkshunz/Betong-VSTi/releases/download/bygge-49/BETONG-Linux.zip",
+     "sha256": "bd70a5cb6b74b702c2a452979b96ec746c82930602e487f6d51fc532bb39a30e",
+     "size": 52045033,
+     "bundles": [
+      "BETONG/BETONG.vst3"
+     ]
+    },
+    "macos-universal": {
+     "type": "zip",
+     "url": "https://github.com/phunkshunz/Betong-VSTi/releases/download/bygge-49/BETONG-macOS.zip",
+     "sha256": "8ecefbfc34bb1ac78265509fa9afa94ccef05df18e2aeae83ad9f78739bed274",
+     "size": 153069707,
+     "bundles": [
+      "BETONG/BETONG.vst3"
+     ]
+    }
+   },
+   "open_source": false,
+   "verified": {
+    "windows-x64": {
+     "status": "works",
+     "synkopa": "0.9.53",
+     "date": "2026-12-11",
+     "checks": [
+      {
+       "check": "scan",
+       "detail": "1 class(es) in 160 ms",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "instantiate",
+       "detail": "1 of 1 class(es) loaded; slowest 40 ms",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "audio",
+       "detail": "finite output, peak 0.53, 2.8% of one core at 48 kHz/512",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "rates",
+       "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "state",
+       "detail": "20183 bytes; 8 changed parameters (of 2321) restore",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "editor",
+       "detail": "opened in 760 ms and stays open",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "screenshot",
+       "detail": "910x618",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "teardown",
+       "detail": "closed and unloaded cleanly",
+       "ok": true,
+       "warn": false
+      }
+     ],
+     "metrics": {
+      "block_us_max": 400.6,
+      "block_us_mean": 301.9,
+      "classes": 1,
+      "cpu_pct": 2.8,
+      "editor_open_ms": 759.9,
+      "instantiate_ms": 40.2,
+      "output_peak": 0.535,
+      "params": 2321,
+      "scan_ms": 159.7,
+      "state_bytes": 20183,
+      "window_size": [
+       910,
+       618
+      ]
+     }
+    },
+    "linux-x64": {
+     "status": "works",
+     "synkopa": "0.9.53",
+     "date": "2026-12-11",
+     "checks": [
+      {
+       "check": "scan",
+       "detail": "1 class(es) in 21 ms",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "instantiate",
+       "detail": "1 of 1 class(es) loaded; slowest 21 ms",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "audio",
+       "detail": "finite output, peak 0.53, 2.6% of one core at 48 kHz/512",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "rates",
+       "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "state",
+       "detail": "20183 bytes; 8 changed parameters (of 2321) restore",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "editor",
+       "detail": "opened in 41 ms and stays open",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "screenshot",
+       "detail": "1108x748",
+       "ok": true,
+       "warn": false
+      },
+      {
+       "check": "teardown",
+       "detail": "closed and unloaded cleanly",
+       "ok": true,
+       "warn": false
+      }
+     ],
+     "metrics": {
+      "block_us_max": 339.8,
+      "block_us_mean": 272.3,
+      "classes": 1,
+      "cpu_pct": 2.6,
+      "editor_open_ms": 40.6,
+      "instantiate_ms": 20.8,
+      "output_peak": 0.531,
+      "params": 2321,
+      "scan_ms": 20.7,
+      "state_bytes": 20183,
+      "window_size": [
+       1108,
+       748
+      ]
+     }
+    }
+   },
+   "screenshot": {
+    "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/betong-linux-x64.png",
+    "width": 1108,
+    "height": 748
    }
   },
   {
@@ -1958,6 +2155,55 @@
     "width": 940,
     "height": 720
    }
+  },
+  {
+   "id": "glapp",
+   "name": "GLAPP",
+   "developer": "Phunkshunz AUDIO",
+   "description": "A groove machine for loose techno percussion patterns, combining drum voices and a built-in sequencer.",
+   "kind": "instrument",
+   "category": "drums",
+   "tags": [
+    "techno",
+    "groove",
+    "sequencer"
+   ],
+   "license": "freeware",
+   "homepage": "https://phunkshunz.github.io/maskinhallen/#glapp",
+   "version": "3.5.0",
+   "released": "2026-11-21",
+   "notes": "The archives also contain additional plugin formats; only the VST3 bundle is installed by the catalog.",
+   "downloads": {
+    "windows-x64": {
+     "type": "zip",
+     "url": "https://github.com/phunkshunz/Glapp-VSTi/releases/download/glapp-bygge-18/GLAPP-Windows.zip",
+     "sha256": "5318403f3d6d4ef2ed3ec4a237568c88b0b0d64968a0ce987d1c9585c1ab91ae",
+     "size": 5562571,
+     "bundles": [
+      "GLAPP/GLAPP.vst3"
+     ]
+    },
+    "linux-x64": {
+     "type": "zip",
+     "url": "https://github.com/phunkshunz/Glapp-VSTi/releases/download/glapp-bygge-18/GLAPP-Linux.zip",
+     "sha256": "f8ca858e915ee595c2c51dbac6c335a49f29aea6adad6bc623df35924e26915a",
+     "size": 9659040,
+     "bundles": [
+      "GLAPP/GLAPP.vst3"
+     ]
+    },
+    "macos-universal": {
+     "type": "zip",
+     "url": "https://github.com/phunkshunz/Glapp-VSTi/releases/download/glapp-bygge-18/GLAPP-macOS.zip",
+     "sha256": "c0016d481bc960c572d235d5cb28817ccbc52c10a9f46d48170ac5756c3b877f",
+     "size": 26238157,
+     "bundles": [
+      "GLAPP/GLAPP.vst3"
+     ]
+    }
+   },
+   "open_source": false,
+   "verified": {}
   },
   {
    "id": "intersect",

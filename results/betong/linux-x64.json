@@ -1,0 +1,88 @@
+{
+  "arch": "x86_64",
+  "checks": [
+    {
+      "check": "scan",
+      "detail": "1 class(es) in 21 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "instantiate",
+      "detail": "1 of 1 class(es) loaded; slowest 21 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "audio",
+      "detail": "finite output, peak 0.53, 2.6% of one core at 48 kHz/512",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "rates",
+      "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "state",
+      "detail": "20183 bytes; 8 changed parameters (of 2321) restore",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "editor",
+      "detail": "opened in 41 ms and stays open",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "screenshot",
+      "detail": "1108x748",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "teardown",
+      "detail": "closed and unloaded cleanly",
+      "ok": true,
+      "warn": false
+    }
+  ],
+  "classes": [
+    {
+      "category": "Instrument|Sampler|Drum",
+      "cid": "ABCDEF019182FAEB50686E6B42746E67",
+      "file": "BETONG.vst3",
+      "kind": "instrument",
+      "name": "BETONG",
+      "vendor": "Phunkshunz"
+    }
+  ],
+  "metrics": {
+    "block_us_max": 339.8,
+    "block_us_mean": 272.3,
+    "classes": 1,
+    "cpu_pct": 2.6,
+    "editor_open_ms": 40.6,
+    "instantiate_ms": 20.8,
+    "output_peak": 0.531,
+    "params": 2321,
+    "scan_ms": 20.7,
+    "state_bytes": 20183,
+    "window_size": [
+      1108,
+      748
+    ]
+  },
+  "os": "linux",
+  "screenshot": true,
+  "seconds": 3.9,
+  "status": "works",
+  "synkopa": "0.9.53",
+  "tool": "synkopa-plugin-check",
+  "version": "1.11.0",
+  "date": "2026-12-11",
+  "platform": "linux-x64"
+}
