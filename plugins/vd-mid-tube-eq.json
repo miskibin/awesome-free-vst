@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "vd-mid-tube-eq",
+  "name": "VD Mid Tube EQ",
+  "developer": "VD Audio",
+  "description": "Model of a passive tube midrange EQ with three bands (low-mid boost, mid dip, high-mid boost) for vocals, guitars and snare.",
+  "kind": "effect",
+  "category": "eq",
+  "tags": [
+    "eq"
+  ],
+  "license": "freeware",
+  "source": "https://github.com/vadzaa-jpg/vd-audio-downloads",
+  "homepage": "https://vd-audio-plugins.netlify.app/free-eq.html?src=afv#mid-tube-eq",
+  "version": "1.0.4",
+  "released": "2026-12-11",
+  "notes": "The Windows zip holds the VST3, an AAX build and a standalone .exe. Mac builds (AU, VST3, AAX) are on the same release page. No Linux build. The code was written with AI coding tools under the developer's direction; the circuit model was checked against an ngspice simulation.",
+  "downloads": {
+    "windows-x64": {
+      "type": "zip",
+      "url": "https://github.com/vadzaa-jpg/vd-audio-downloads/releases/download/free-eq-1.0.4/VD_Mid_Tube_EQ_1.0.4_Windows.zip",
+      "sha256": "e7315f96f8b8ac1d547188d1a8827e06a138e18e6502d8fb5fd4f7294eaffd86",
+      "size": 9522749,
+      "bundles": [
+        "VD Mid Tube EQ.vst3\\Contents\\x86_64-win\\VD Mid Tube EQ.vst3"
+      ]
+    }
+  }
+}
