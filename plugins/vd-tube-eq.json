@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "vd-tube-eq",
+  "name": "VD Tube EQ",
+  "developer": "VD Audio",
+  "description": "Model of a passive tube program EQ: low boost and cut on the same frequency, high boost with bandwidth control and a high-cut shelf.",
+  "kind": "effect",
+  "category": "eq",
+  "tags": [
+    "eq"
+  ],
+  "license": "freeware",
+  "source": "https://github.com/vadzaa-jpg/vd-audio-downloads",
+  "homepage": "https://vd-audio-plugins.netlify.app/free-eq.html?src=afv#tube-eq",
+  "version": "1.0.4",
+  "released": "2026-12-11",
+  "notes": "The Windows zip holds the VST3, an AAX build and a standalone .exe. Mac builds (AU, VST3, AAX) are on the same release page. No Linux build. The code was written with AI coding tools under the developer's direction; the circuit model was checked against an ngspice simulation.",
+  "downloads": {
+    "windows-x64": {
+      "type": "zip",
+      "url": "https://github.com/vadzaa-jpg/vd-audio-downloads/releases/download/free-eq-1.0.4/VD_Tube_EQ_1.0.4_Windows.zip",
+      "sha256": "71017927b4ebbb55ad5e469273f359a2f8c75393459b3989e77802d58b7199bf",
+      "size": 9545663,
+      "bundles": [
+        "VD Tube EQ.vst3\\Contents\\x86_64-win\\VD Tube EQ.vst3"
+      ]
+    }
+  }
+}
