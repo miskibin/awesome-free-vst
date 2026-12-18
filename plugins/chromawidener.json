@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "chromawidener",
+  "name": "ChromaWidener",
+  "developer": "Chroma Audio",
+  "description": "Comb-free stereo widener with binaural room depth, side air enhancement, a mono-safe sub-bass anchor, and 32 studio presets.",
+  "kind": "effect",
+  "category": "utility",
+  "tags": [
+    "stereo",
+    "widener",
+    "imaging",
+    "mono-bass",
+    "mid-side"
+  ],
+  "license": "freeware",
+  "source": "https://github.com/haidood/chroma-release",
+  "homepage": "https://haidood.github.io/chroma-release/free-vst-plugins/",
+  "version": "3.1.0",
+  "released": "2026-12-16",
+  "notes": "The Windows zip includes both ChromaWidener and ChromaTransientShaper (VST3 and VST2); only ChromaWidener.vst3 is listed in bundles. Free forever with no account or dongle. No Linux or macOS build in this archive.",
+  "downloads": {
+    "windows-x64": {
+      "type": "zip",
+      "url": "https://github.com/haidood/chroma-release/releases/download/v2026.12.27/ChromaAudio_Free_VST3_Pack_Win64.zip",
+      "sha256": "38856219f14e2b2665fc6faf7f57ade383c3f5d6bd212db5fa640b4a0561ff82",
+      "size": 1337262,
+      "bundles": [
+        "ChromaWidener.vst3"
+      ]
+    }
+  }
+}
