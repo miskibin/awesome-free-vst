@@ -3,7 +3,7 @@
   "checks": [
     {
       "check": "scan",
-      "detail": "4 class(es) in 318 ms",
+      "detail": "4 class(es) in 756 ms",
       "ok": true,
       "warn": false
     },
@@ -15,7 +15,7 @@
     },
     {
       "check": "audio",
-      "detail": "finite output, peak 0.40, 1.8% of one core at 48 kHz/512",
+      "detail": "finite output, peak 0.40, 1.9% of one core at 48 kHz/512",
       "ok": true,
       "warn": false
     },
@@ -33,7 +33,7 @@
     },
     {
       "check": "editor",
-      "detail": "opened in 135 ms and stays open",
+      "detail": "opened in 134 ms and stays open",
       "ok": true,
       "warn": false
     },
@@ -85,15 +85,15 @@
     }
   ],
   "metrics": {
-    "block_us_max": 270.6,
-    "block_us_mean": 192.0,
+    "block_us_max": 352.8,
+    "block_us_mean": 206.9,
     "classes": 4,
-    "cpu_pct": 1.8,
-    "editor_open_ms": 134.6,
-    "instantiate_ms": 16.1,
+    "cpu_pct": 1.9,
+    "editor_open_ms": 134.1,
+    "instantiate_ms": 16.4,
     "output_peak": 0.398,
     "params": 18,
-    "scan_ms": 318.4,
+    "scan_ms": 756.5,
     "state_bytes": 378,
     "window_size": [
       920,
@@ -102,11 +102,11 @@
   },
   "os": "windows",
   "screenshot": true,
-  "seconds": 4.7,
+  "seconds": 5.2,
   "status": "works",
-  "synkopa": "0.9.58",
+  "synkopa": "0.9.65",
   "tool": "synkopa-plugin-check",
   "version": "3.2.10",
-  "date": "2026-12-14",
+  "date": "2026-12-21",
   "platform": "windows-x64"
 }

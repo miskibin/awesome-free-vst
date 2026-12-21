@@ -9,13 +9,13 @@
     },
     {
       "check": "instantiate",
-      "detail": "2 of 2 class(es) loaded; slowest 52 ms",
+      "detail": "2 of 2 class(es) loaded; slowest 59 ms",
       "ok": true,
       "warn": false
     },
     {
       "check": "audio",
-      "detail": "finite output, peak 0.50, 2.0% of one core at 48 kHz/512",
+      "detail": "finite output, peak 0.50, 2.4% of one core at 48 kHz/512",
       "ok": true,
       "warn": false
     },
@@ -33,7 +33,7 @@
     },
     {
       "check": "editor",
-      "detail": "opened in 64 ms and stays open",
+      "detail": "opened in 76 ms and stays open",
       "ok": true,
       "warn": false
     },
@@ -69,15 +69,15 @@
     }
   ],
   "metrics": {
-    "block_us_max": 275.4,
-    "block_us_mean": 213.5,
+    "block_us_max": 370.8,
+    "block_us_mean": 254.3,
     "classes": 2,
-    "cpu_pct": 2.0,
-    "editor_open_ms": 63.6,
-    "instantiate_ms": 52.4,
+    "cpu_pct": 2.4,
+    "editor_open_ms": 75.7,
+    "instantiate_ms": 58.9,
     "output_peak": 0.5,
     "params": 4650,
-    "scan_ms": 20.7,
+    "scan_ms": 21.0,
     "state_bytes": 74057,
     "window_size": [
       1056,
@@ -86,11 +86,11 @@
   },
   "os": "linux",
   "screenshot": true,
-  "seconds": 5.6,
+  "seconds": 5.9,
   "status": "issues",
-  "synkopa": "0.9.58",
+  "synkopa": "0.9.65",
   "tool": "synkopa-plugin-check",
   "version": "1.2.1",
-  "date": "2026-12-14",
+  "date": "2026-12-21",
   "platform": "linux-x64"
 }

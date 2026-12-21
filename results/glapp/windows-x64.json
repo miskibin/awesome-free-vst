@@ -3,13 +3,13 @@
   "checks": [
     {
       "check": "scan",
-      "detail": "1 class(es) in 78 ms",
+      "detail": "1 class(es) in 87 ms",
       "ok": true,
       "warn": false
     },
     {
       "check": "instantiate",
-      "detail": "1 of 1 class(es) loaded; slowest 47 ms",
+      "detail": "1 of 1 class(es) loaded; slowest 46 ms",
       "ok": true,
       "warn": false
     },
@@ -33,7 +33,7 @@
     },
     {
       "check": "editor",
-      "detail": "opened in 141 ms and stays open",
+      "detail": "opened in 174 ms and stays open",
       "ok": true,
       "warn": false
     },
@@ -61,15 +61,15 @@
     }
   ],
   "metrics": {
-    "block_us_max": 110.0,
-    "block_us_mean": 78.3,
+    "block_us_max": 114.0,
+    "block_us_mean": 79.2,
     "classes": 1,
     "cpu_pct": 0.7,
-    "editor_open_ms": 140.8,
-    "instantiate_ms": 47.5,
+    "editor_open_ms": 174.0,
+    "instantiate_ms": 46.4,
     "output_peak": 0.539,
     "params": 2245,
-    "scan_ms": 77.9,
+    "scan_ms": 87.3,
     "state_bytes": 6615,
     "window_size": [
       1044,
@@ -78,11 +78,11 @@
   },
   "os": "windows",
   "screenshot": true,
-  "seconds": 4.5,
+  "seconds": 4.6,
   "status": "works",
-  "synkopa": "0.9.58",
+  "synkopa": "0.9.65",
   "tool": "synkopa-plugin-check",
   "version": "3.5.0",
-  "date": "2026-12-14",
+  "date": "2026-12-21",
   "platform": "windows-x64"
 }
