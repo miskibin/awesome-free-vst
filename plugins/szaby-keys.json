@@ -1,0 +1,24 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "szaby-keys",
+  "name": "Szaby Keys",
+  "developer": "Szaby G",
+  "description": "Reggae, ska and dub instrument with bubble organ, skank keys, dub bass, horns, melodica and drums, plus tape echo, spring reverb, a dub filter and sound system FX pads.",
+  "kind": "instrument",
+  "category": "synth",
+  "tags": [
+    "synth"
+  ],
+  "license": "freeware",
+  "source": "https://github.com/iszabyg-oss/szabykeys",
+  "homepage": "https://iszabyg-oss.github.io/szabykeys/?lang=en",
+  "version": "1.1.1",
+  "released": "2026-12-22",
+  "notes": "The Windows installer (460 MB) includes the samples and is not code-signed, so Windows shows a warning. Mac installers (AU, VST3) are on the website. No Linux build. The code was written with AI coding tools under the developer's direction.",
+  "downloads": {
+    "windows-x64": {
+      "type": "installer",
+      "url": "https://github.com/iszabyg-oss/szabykeys/releases/download/v1.1.1/SzabyKeys-1.1.1-Windows-Setup.exe"
+    }
+  }
+}
