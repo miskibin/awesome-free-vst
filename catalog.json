@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-22T09:29:05Z",
+ "generated": "2026-12-23T20:52:50Z",
  "plugins": [
   {
    "id": "aeolus",
@@ -374,7 +374,7 @@
      }
     }
    },
-   "stars": 279,
+   "stars": 280,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/aida-x-linux-x64.png",
     "width": 940,
@@ -447,7 +447,7 @@
      ]
     }
    },
-   "stars": 772
+   "stars": 773
   },
   {
    "id": "betong",
@@ -979,7 +979,7 @@
    },
    "open_source": true,
    "verified": {},
-   "stars": 604
+   "stars": 605
   },
   {
    "id": "ca-72",
@@ -1204,7 +1204,7 @@
    },
    "open_source": true,
    "verified": {},
-   "stars": 3317
+   "stars": 3319
   },
   {
    "id": "chow-tape-model",
@@ -1236,7 +1236,7 @@
    },
    "open_source": true,
    "verified": {},
-   "stars": 1487
+   "stars": 1488
   },
   {
    "id": "chromatransientshaper",
@@ -1645,7 +1645,7 @@
      }
     }
    },
-   "stars": 3726,
+   "stars": 3734,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/dexed-linux-x64.png",
     "width": 866,
@@ -1842,7 +1842,7 @@
      }
     }
    },
-   "stars": 1193,
+   "stars": 1194,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/dragonfly-reverb-linux-x64.png",
     "width": 920,
@@ -2713,7 +2713,7 @@
      }
     }
    },
-   "stars": 208,
+   "stars": 209,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/geonkick-linux-x64.png",
     "width": 940,
@@ -3292,7 +3292,7 @@
      }
     }
    },
-   "stars": 328,
+   "stars": 330,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/jc303-linux-x64.png",
     "width": 930,
@@ -4010,7 +4010,7 @@
      }
     }
    },
-   "stars": 556,
+   "stars": 559,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/ob-xf-linux-x64.png",
     "width": 1158,
@@ -4201,7 +4201,7 @@
      }
     }
    },
-   "stars": 90,
+   "stars": 91,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/overtonium-linux-x64.png",
     "width": 1358,
@@ -4390,7 +4390,7 @@
      }
     }
    },
-   "stars": 480,
+   "stars": 481,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/peakeater-linux-x64.png",
     "width": 648,
@@ -4884,7 +4884,7 @@
      }
     }
    },
-   "stars": 183
+   "stars": 187
   },
   {
    "id": "qdelay",
@@ -5448,7 +5448,7 @@
      }
     }
    },
-   "stars": 683,
+   "stars": 684,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/ripplerx-linux-x64.png",
     "width": 650,
@@ -6049,7 +6049,7 @@
      }
     }
    },
-   "stars": 569,
+   "stars": 570,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/stochas-linux-x64.png",
     "width": 872,
@@ -6242,12 +6242,38 @@
      }
     }
    },
-   "stars": 4254,
+   "stars": 4261,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/surge-xt-linux-x64.png",
     "width": 1605,
     "height": 1029
    }
+  },
+  {
+   "id": "szaby-keys",
+   "name": "Szaby Keys",
+   "developer": "Szaby G",
+   "description": "Reggae, ska and dub instrument with bubble organ, skank keys, dub bass, horns, melodica and drums, plus tape echo, spring reverb, a dub filter and sound system FX pads.",
+   "kind": "instrument",
+   "category": "synth",
+   "tags": [
+    "synth"
+   ],
+   "license": "freeware",
+   "source": "https://github.com/iszabyg-oss/szabykeys",
+   "homepage": "https://iszabyg-oss.github.io/szabykeys/?lang=en",
+   "version": "1.1.1",
+   "released": "2026-12-22",
+   "notes": "The Windows installer (460 MB) includes the samples and is not code-signed, so Windows shows a warning. Mac installers (AU, VST3) are on the website. No Linux build. The code was written with AI coding tools under the developer's direction.",
+   "downloads": {
+    "windows-x64": {
+     "type": "installer",
+     "url": "https://github.com/iszabyg-oss/szabykeys/releases/download/v1.1.1/SzabyKeys-1.1.1-Windows-Setup.exe"
+    }
+   },
+   "open_source": false,
+   "verified": {},
+   "stars": 0
   },
   {
    "id": "time12",
@@ -7018,16 +7044,16 @@
    ],
    "license": "freeware",
    "source": "https://github.com/vadzaa-jpg/vd-audio-downloads",
-   "homepage": "https://vd-audio-plugins.netlify.app/free-eq.html?src=afv#tube-eq",
-   "version": "1.0.4",
-   "released": "2026-12-11",
+   "homepage": "https://vd-audio-plugins.com/free-eq.html?src=afv#tube-eq",
+   "version": "1.0.5",
+   "released": "2026-12-22",
    "notes": "The Windows zip holds the VST3, an AAX build and a standalone .exe. Mac builds (AU, VST3, AAX) are on the same release page. No Linux build. The code was written with AI coding tools under the developer's direction; the circuit model was checked against an ngspice simulation.",
    "downloads": {
     "windows-x64": {
      "type": "zip",
-     "url": "https://github.com/vadzaa-jpg/vd-audio-downloads/releases/download/free-eq-1.0.4/VD_Tube_EQ_1.0.4_Windows.zip",
-     "sha256": "71017927b4ebbb55ad5e469273f359a2f8c75393459b3989e77802d58b7199bf",
-     "size": 9545663,
+     "url": "https://github.com/vadzaa-jpg/vd-audio-downloads/releases/download/free-eq-1.0.5/VD_Tube_EQ_1.0.5_Windows.zip",
+     "sha256": "50ebedbc0328a35684a6a7f65555371192787c98fc821ee80f8ad219eb09e6a5",
+     "size": 9749933,
      "bundles": [
       "VD Tube EQ.vst3\\Contents\\x86_64-win\\VD Tube EQ.vst3"
      ]
@@ -7037,12 +7063,12 @@
    "verified": {
     "windows-x64": {
      "status": "works",
-     "synkopa": "0.9.65",
-     "date": "2026-12-21",
+     "synkopa": "0.9.67",
+     "date": "2026-12-23",
      "checks": [
       {
        "check": "scan",
-       "detail": "1 class(es) in 57 ms",
+       "detail": "1 class(es) in 67 ms",
        "ok": true,
        "warn": false
       },
@@ -7054,7 +7080,7 @@
       },
       {
        "check": "audio",
-       "detail": "finite output, peak 0.38, 11.3% of one core at 48 kHz/512",
+       "detail": "finite output, peak 0.38, 11.4% of one core at 48 kHz/512",
        "ok": true,
        "warn": false
       },
@@ -7072,7 +7098,7 @@
       },
       {
        "check": "editor",
-       "detail": "opened in 194 ms and stays open",
+       "detail": "opened in 297 ms and stays open",
        "ok": true,
        "warn": false
       },
@@ -7090,15 +7116,15 @@
       }
      ],
      "metrics": {
-      "block_us_max": 1285.2,
-      "block_us_mean": 1206.7,
+      "block_us_max": 2301.0,
+      "block_us_mean": 1213.3,
       "classes": 1,
-      "cpu_pct": 11.3,
-      "editor_open_ms": 193.9,
-      "instantiate_ms": 9.3,
+      "cpu_pct": 11.4,
+      "editor_open_ms": 297.3,
+      "instantiate_ms": 9.4,
       "output_peak": 0.379,
       "params": 26,
-      "scan_ms": 57.0,
+      "scan_ms": 67.3,
       "state_bytes": 1002,
       "window_size": [
        996,
@@ -8127,7 +8153,7 @@
      }
     }
    },
-   "stars": 1123
+   "stars": 1124
   },
   {
    "id": "zl-splitter",
