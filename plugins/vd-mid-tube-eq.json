@@ -19,8 +19,8 @@
     "windows-x64": {
       "type": "zip",
       "url": "https://github.com/vadzaa-jpg/vd-audio-downloads/releases/download/free-eq-1.0.5/VD_Mid_Tube_EQ_1.0.5_Windows.zip",
-      "sha256": "fa2ba7dcdf8f0a9d7eadef86d8a19ca5dbc1f0e4cc4c5b926f8ee98309544f54",
-      "size": 9719643,
+      "sha256": "123b8ef958ff200a116b3e2b610ebb9a157bc05740b7e38e60cf6c343743e690",
+      "size": 9719840,
       "bundles": [
         "VD Mid Tube EQ.vst3\\Contents\\x86_64-win\\VD Mid Tube EQ.vst3"
       ]
