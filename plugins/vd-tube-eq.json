@@ -19,8 +19,8 @@
     "windows-x64": {
       "type": "zip",
       "url": "https://github.com/vadzaa-jpg/vd-audio-downloads/releases/download/free-eq-1.0.5/VD_Tube_EQ_1.0.5_Windows.zip",
-      "sha256": "50ebedbc0328a35684a6a7f65555371192787c98fc821ee80f8ad219eb09e6a5",
-      "size": 9749933,
+      "sha256": "438432808209024dd48d695eaea3fc2eb18f16b7f8262060dd1d2190e17b4bd8",
+      "size": 9750133,
       "bundles": [
         "VD Tube EQ.vst3\\Contents\\x86_64-win\\VD Tube EQ.vst3"
       ]
