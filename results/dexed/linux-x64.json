@@ -9,7 +9,7 @@
     },
     {
       "check": "instantiate",
-      "detail": "1 of 1 class(es) loaded; slowest 32 ms",
+      "detail": "1 of 1 class(es) loaded; slowest 30 ms",
       "ok": true,
       "warn": false
     },
@@ -33,7 +33,7 @@
     },
     {
       "check": "editor",
-      "detail": "opened in 31 ms and stays open",
+      "detail": "opened in 35 ms and stays open",
       "ok": true,
       "warn": false
     },
@@ -61,15 +61,15 @@
     }
   ],
   "metrics": {
-    "block_us_max": 62.3,
-    "block_us_mean": 26.7,
+    "block_us_max": 112.6,
+    "block_us_mean": 30.4,
     "classes": 1,
     "cpu_pct": 0.3,
-    "editor_open_ms": 30.9,
-    "instantiate_ms": 32.3,
+    "editor_open_ms": 35.1,
+    "instantiate_ms": 29.5,
     "output_peak": 0.432,
     "params": 2264,
-    "scan_ms": 20.8,
+    "scan_ms": 20.9,
     "state_bytes": 12708,
     "window_size": [
       866,
@@ -80,9 +80,9 @@
   "screenshot": true,
   "seconds": 3.8,
   "status": "works",
-  "synkopa": "0.9.65",
+  "synkopa": "0.9.69",
   "tool": "synkopa-plugin-check",
   "version": "1.1.1",
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "platform": "linux-x64"
 }

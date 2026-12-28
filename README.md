@@ -42,7 +42,7 @@ plugins that turn out to need an account. This list is a machine-checked catalog
 ## Plugins
 
 <!-- catalog:start -->
-_55 plugins · 42 open source · 39 verified working in Synkopa_
+_55 plugins · 42 open source · 40 verified working in Synkopa_
 
 ### Instruments
 
@@ -58,7 +58,7 @@ _55 plugins · 42 open source · 39 verified working in Synkopa_
 | [**JC303**](https://midilab.co/jc303)<br><sub>midilab · synth · v0.14.1 · ★ 332</sub> | TB-303 bass line synth based on Open303, with a built-in acid step sequencer, extra oscillator models and an overdrive. | [GPL-3.0](https://github.com/midilab/jc303) | ✅ | ✅ |
 | [**OB-Xf**](https://github.com/surge-synthesizer/OB-Xf)<br><sub>Surge Synth Team · synth · v1.0.3 · ★ 571</sub> | Virtual-analog polysynth modelled on the Oberheim OB-X, continuing OB-Xd; imports OB-Xd patches and banks. | [GPL-3.0](https://github.com/surge-synthesizer/OB-Xf) | ✅ | ✅ |
 | [**Overtonium**](https://benjamindehli.github.io/overtonium/)<br><sub>Dehli Musikk · synth · v1.19.0 · ★ 91</sub> | Additive synth laid out like a 32-channel mixer: each channel is one harmonic with its own level, tuning, envelope and LFO. | [AGPL-3.0](https://github.com/benjamindehli/overtonium) | ✅ | ✅ |
-| [**Plenio VST3**](https://github.com/jplenio/Plenio-Music-Production-System/tree/v2.0.4/vst3)<br><sub>jplenio · creative · v2.0.4 · ★ 196</sub> | A VST3 instrument for generating songs with a local ComfyUI backend and bringing takes, stems, and MIDI into a DAW. | [Apache-2.0](https://github.com/jplenio/Plenio-Music-Production-System) | ⚠️ | — |
+| [**Plenio VST3**](https://github.com/jplenio/Plenio-Music-Production-System/tree/v2.0.4/vst3)<br><sub>jplenio · creative · v2.0.4 · ★ 197</sub> | A VST3 instrument for generating songs with a local ComfyUI backend and bringing takes, stems, and MIDI into a DAW. | [Apache-2.0](https://github.com/jplenio/Plenio-Music-Production-System) | ⚠️ | — |
 | [**RipplerX**](https://github.com/tiagolr/ripplerx)<br><sub>tiagolr · synth · v1.5.20 · ★ 685</sub> | Physically modelled percussion synth: two coupled resonators struck by a mallet or noise, for bells, marimbas, plucks and metal hits. | [GPL-3.0](https://github.com/tiagolr/ripplerx) | ✅ | ✅ |
 | [**sfizz**](https://sfz.tools/sfizz/)<br><sub>SFZ Tools · sampler · v1.2.3 · ★ 106</sub> | Sample player for SFZ instruments, the open format behind many free pianos, drum kits and orchestral libraries. | [BSD-2-Clause](https://github.com/sfztools/sfizz-ui) | 📦 | — |
 | [**Six Sines**](https://github.com/baconpaul/six-sines)<br><sub>Paul Walker (baconpaul) · synth · v1.2.1 · ★ 319</sub> | Six-operator phase-modulation synth with a free routing matrix, per-operator envelopes and LFOs, and a large preset library. | [MIT](https://github.com/baconpaul/six-sines) | ✅ | ⚠️ |
@@ -82,7 +82,7 @@ _55 plugins · 42 open source · 39 verified working in Synkopa_
 | [**Fire**](https://www.bluewingsmusic.com/fire.html)<br><sub>Blue Wings Music (jerryuhoo) · distortion · v2.1.0 · ★ 660</sub> | Multiband distortion and saturation with tube, tape and digital modes, per-band effect chains, macros and several skins. | [AGPL-3.0](https://github.com/jerryuhoo/Fire) | ✅ | ✅ |
 | [**Focus**](https://plugins.boxofrules.com/plugins/focus)<br><sub>Box Of Rules · utility · v1.2.1 · ★ 0</sub> | Removes the peripherals of a stereo signal and keeps what sits in the middle. Stereo only. | freeware | ✅ | ✅ |
 | [**Gate-12**](https://github.com/tiagolr/gate12)<br><sub>tiagolr · modulation · v1.3.3 · ★ 335</sub> | Trance gate and volume shaper with drawable envelopes, twelve switchable patterns and MIDI or audio triggering. | [GPL-3.0](https://github.com/tiagolr/gate12) | ✅ | ✅ |
-| [**GlueMaid**](https://garebear99.github.io/GlueMaid/)<br><sub>GareBear99 · dynamics · v1.0.0-alpha · ★ 7</sub> | Zero-latency bus compressor with pattern-adaptive glue, parallel crushing and a precise gain-reduction range control. | [MIT](https://github.com/GareBear99/GlueMaid) | ⏳ | ⏳ |
+| [**GlueMaid**](https://garebear99.github.io/GlueMaid/)<br><sub>GareBear99 · dynamics · v1.0.0-alpha · ★ 7</sub> | Zero-latency bus compressor with pattern-adaptive glue, parallel crushing and a precise gain-reduction range control. | [MIT](https://github.com/GareBear99/GlueMaid) | ✅ | ✅ |
 | [**Maim**](https://github.com/ArdenButterfield/Maim)<br><sub>Arden Butterfield · distortion · v1.1.1 · ★ 397</sub> | Distortion that runs audio through MP3 encoding with adjustable bitrate and glitch controls, for crunchy digital artifacts. | [GPL-3.0](https://github.com/ArdenButterfield/Maim) | 📦 | ✅ |
 | [**master_me**](https://github.com/trummerschlunk/master_me)<br><sub>Klaus Scheuermann (trummerschlunk) · dynamics · v1.3.1 · ★ 775</sub> | Automatic mastering chain with leveler, compressors, EQ and limiter that evens out loudness for podcasts, streams and quick masters. | [GPL-3.0](https://github.com/trummerschlunk/master_me) | ✅ | ✅ |
 | [**Memo Upscale**](https://plugins.boxofrules.com/plugins/memo-upscale)<br><sub>Box Of Rules · utility · v1.1.1 · ★ 0</sub> | Reduces noise in phone recordings of instruments and shapes their tone towards a studio microphone or DI signal. | freeware | 📦 | — |

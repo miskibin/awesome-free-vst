@@ -3,19 +3,19 @@
   "checks": [
     {
       "check": "scan",
-      "detail": "38 class(es) in 797 ms",
+      "detail": "38 class(es) in 785 ms",
       "ok": true,
       "warn": false
     },
     {
       "check": "instantiate",
-      "detail": "4 of 38 class(es) loaded; slowest 201 ms",
+      "detail": "4 of 38 class(es) loaded; slowest 244 ms",
       "ok": true,
       "warn": false
     },
     {
       "check": "audio",
-      "detail": "finite output, peak 0.50, 1.5% of one core at 48 kHz/512",
+      "detail": "finite output, peak 0.50, 1.1% of one core at 48 kHz/512",
       "ok": true,
       "warn": false
     },
@@ -357,15 +357,15 @@
     }
   ],
   "metrics": {
-    "block_us_max": 373.1,
-    "block_us_mean": 158.3,
+    "block_us_max": 256.6,
+    "block_us_mean": 115.2,
     "classes": 38,
-    "cpu_pct": 1.5,
-    "editor_open_ms": 7.0,
-    "instantiate_ms": 23.7,
+    "cpu_pct": 1.1,
+    "editor_open_ms": 7.4,
+    "instantiate_ms": 20.0,
     "output_peak": 0.5,
     "params": 1564,
-    "scan_ms": 797.5,
+    "scan_ms": 784.5,
     "state_bytes": 12432,
     "window_size": [
       970,
@@ -374,11 +374,11 @@
   },
   "os": "linux",
   "screenshot": true,
-  "seconds": 6.5,
+  "seconds": 6.6,
   "status": "works",
-  "synkopa": "0.9.65",
+  "synkopa": "0.9.69",
   "tool": "synkopa-plugin-check",
   "version": "0.71.0",
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "platform": "linux-x64"
 }
