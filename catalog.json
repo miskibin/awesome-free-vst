@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-28T08:42:25Z",
+ "generated": "2026-12-28T10:01:49Z",
  "plugins": [
   {
    "id": "aeolus",
@@ -447,7 +447,7 @@
      ]
     }
    },
-   "stars": 773
+   "stars": 778
   },
   {
    "id": "betong",
@@ -979,7 +979,7 @@
    },
    "open_source": true,
    "verified": {},
-   "stars": 605
+   "stars": 606
   },
   {
    "id": "ca-72",
@@ -1204,7 +1204,7 @@
    },
    "open_source": true,
    "verified": {},
-   "stars": 3319
+   "stars": 3323
   },
   {
    "id": "chow-tape-model",
@@ -1236,7 +1236,7 @@
    },
    "open_source": true,
    "verified": {},
-   "stars": 1488
+   "stars": 1495
   },
   {
    "id": "chromatransientshaper",
@@ -1645,7 +1645,7 @@
      }
     }
    },
-   "stars": 3735,
+   "stars": 3742,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/dexed-linux-x64.png",
     "width": 866,
@@ -1842,7 +1842,7 @@
      }
     }
    },
-   "stars": 1195,
+   "stars": 1202,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/dragonfly-reverb-linux-x64.png",
     "width": 920,
@@ -2031,7 +2031,7 @@
      }
     }
    },
-   "stars": 188,
+   "stars": 189,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/filtr-linux-x64.png",
     "width": 648,
@@ -2599,7 +2599,7 @@
      }
     }
    },
-   "stars": 334,
+   "stars": 335,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/gate12-linux-x64.png",
     "width": 648,
@@ -2957,7 +2957,8 @@
     }
    },
    "open_source": true,
-   "verified": {}
+   "verified": {},
+   "stars": 7
   },
   {
    "id": "intersect",
@@ -3334,7 +3335,7 @@
      }
     }
    },
-   "stars": 330,
+   "stars": 332,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/jc303-linux-x64.png",
     "width": 930,
@@ -3447,7 +3448,7 @@
      }
     }
    },
-   "stars": 396,
+   "stars": 397,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/maim-linux-x64.png",
     "width": 800,
@@ -3637,7 +3638,7 @@
      }
     }
    },
-   "stars": 774,
+   "stars": 775,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/master-me-linux-x64.png",
     "width": 1030,
@@ -4052,7 +4053,7 @@
      }
     }
    },
-   "stars": 560,
+   "stars": 571,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/ob-xf-linux-x64.png",
     "width": 1158,
@@ -4432,7 +4433,7 @@
      }
     }
    },
-   "stars": 481,
+   "stars": 482,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/peakeater-linux-x64.png",
     "width": 648,
@@ -4926,7 +4927,7 @@
      }
     }
    },
-   "stars": 187
+   "stars": 196
   },
   {
    "id": "qdelay",
@@ -5111,7 +5112,7 @@
      }
     }
    },
-   "stars": 178,
+   "stars": 179,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/qdelay-linux-x64.png",
     "width": 790,
@@ -5490,7 +5491,7 @@
      }
     }
    },
-   "stars": 684,
+   "stars": 685,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/ripplerx-linux-x64.png",
     "width": 650,
@@ -5523,7 +5524,7 @@
    },
    "open_source": true,
    "verified": {},
-   "stars": 105
+   "stars": 106
   },
   {
    "id": "six-sines",
@@ -6091,7 +6092,7 @@
      }
     }
    },
-   "stars": 570,
+   "stars": 571,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/stochas-linux-x64.png",
     "width": 872,
@@ -6284,7 +6285,7 @@
      }
     }
    },
-   "stars": 4264,
+   "stars": 4285,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/surge-xt-linux-x64.png",
     "width": 1605,
@@ -6767,7 +6768,7 @@
      }
     }
    },
-   "stars": 396,
+   "stars": 397,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/uhhyou-plugins-linux-x64.png",
     "width": 970,
@@ -6986,8 +6987,8 @@
     "windows-x64": {
      "type": "zip",
      "url": "https://github.com/vadzaa-jpg/vd-audio-downloads/releases/download/free-eq-1.0.5/VD_Mid_Tube_EQ_1.0.5_Windows.zip",
-     "sha256": "fa2ba7dcdf8f0a9d7eadef86d8a19ca5dbc1f0e4cc4c5b926f8ee98309544f54",
-     "size": 9719643,
+     "sha256": "123b8ef958ff200a116b3e2b610ebb9a157bc05740b7e38e60cf6c343743e690",
+     "size": 9719840,
      "bundles": [
       "VD Mid Tube EQ.vst3\\Contents\\x86_64-win\\VD Mid Tube EQ.vst3"
      ]
@@ -6997,24 +6998,24 @@
    "verified": {
     "windows-x64": {
      "status": "works",
-     "synkopa": "0.9.65",
-     "date": "2026-12-22",
+     "synkopa": "0.9.69",
+     "date": "2026-12-28",
      "checks": [
       {
        "check": "scan",
-       "detail": "1 class(es) in 67 ms",
+       "detail": "1 class(es) in 65 ms",
        "ok": true,
        "warn": false
       },
       {
        "check": "instantiate",
-       "detail": "1 of 1 class(es) loaded; slowest 10 ms",
+       "detail": "1 of 1 class(es) loaded; slowest 7 ms",
        "ok": true,
        "warn": false
       },
       {
        "check": "audio",
-       "detail": "finite output, peak 0.38, 18.1% of one core at 48 kHz/512",
+       "detail": "finite output, peak 0.38, 10.9% of one core at 48 kHz/512",
        "ok": true,
        "warn": false
       },
@@ -7032,7 +7033,7 @@
       },
       {
        "check": "editor",
-       "detail": "opened in 513 ms and stays open",
+       "detail": "opened in 399 ms and stays open",
        "ok": true,
        "warn": false
       },
@@ -7050,15 +7051,15 @@
       }
      ],
      "metrics": {
-      "block_us_max": 2008.1,
-      "block_us_mean": 1925.8,
+      "block_us_max": 1710.8,
+      "block_us_mean": 1160.5,
       "classes": 1,
-      "cpu_pct": 18.1,
-      "editor_open_ms": 513.0,
-      "instantiate_ms": 9.9,
+      "cpu_pct": 10.9,
+      "editor_open_ms": 399.2,
+      "instantiate_ms": 6.9,
       "output_peak": 0.379,
       "params": 22,
-      "scan_ms": 67.0,
+      "scan_ms": 65.4,
       "state_bytes": 902,
       "window_size": [
        996,
@@ -7963,7 +7964,7 @@
      }
     }
    },
-   "stars": 267,
+   "stars": 269,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/wolf-shaper-linux-x64.png",
     "width": 619,
@@ -8079,7 +8080,7 @@
      }
     }
    },
-   "stars": 250,
+   "stars": 252,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/zl-compressor-linux-x64.png",
     "width": 608,
@@ -8195,7 +8196,7 @@
      }
     }
    },
-   "stars": 1124
+   "stars": 1129
   },
   {
    "id": "zl-splitter",
@@ -8302,7 +8303,7 @@
      }
     }
    },
-   "stars": 174
+   "stars": 175
   }
  ]
 }
