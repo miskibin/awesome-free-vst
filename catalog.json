@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-24T09:06:52Z",
+ "generated": "2026-12-28T08:42:25Z",
  "plugins": [
   {
    "id": "aeolus",
@@ -2916,6 +2916,48 @@
     "width": 1120,
     "height": 722
    }
+  },
+  {
+   "id": "gluemaid",
+   "name": "GlueMaid",
+   "developer": "GareBear99",
+   "description": "Zero-latency bus compressor with pattern-adaptive glue, parallel crushing and a precise gain-reduction range control.",
+   "kind": "effect",
+   "category": "dynamics",
+   "tags": [
+    "bus-compressor",
+    "glue",
+    "zero-latency",
+    "parallel-compression"
+   ],
+   "license": "MIT",
+   "source": "https://github.com/GareBear99/GlueMaid",
+   "homepage": "https://garebear99.github.io/GlueMaid/",
+   "version": "1.0.0-alpha",
+   "released": "2026-12-23",
+   "notes": "Free Lite edition; the fixed 1.0.0-alpha release has unsigned Windows and Linux builds.",
+   "downloads": {
+    "windows-x64": {
+     "type": "zip",
+     "url": "https://github.com/GareBear99/GlueMaid/releases/download/v1.0.0-alpha/GlueMaid-v1.0.0-alpha-VST3-Windows-x86_64.zip",
+     "sha256": "a4b00c377a8e7a941a689a388cee0de94184d1008838c45dab86b69a06956d32",
+     "size": 2141136,
+     "bundles": [
+      "GlueMaid.vst3"
+     ]
+    },
+    "linux-x64": {
+     "type": "zip",
+     "url": "https://github.com/GareBear99/GlueMaid/releases/download/v1.0.0-alpha/GlueMaid-v1.0.0-alpha-VST3-Linux-x86_64.zip",
+     "sha256": "5acd12a5495b9cd9c49c4f4ac5453529b334f4307a078de397f4e50a7d41bcf6",
+     "size": 5198757,
+     "bundles": [
+      "GlueMaid.vst3"
+     ]
+    }
+   },
+   "open_source": true,
+   "verified": {}
   },
   {
    "id": "intersect",

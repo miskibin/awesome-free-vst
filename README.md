@@ -42,7 +42,7 @@ plugins that turn out to need an account. This list is a machine-checked catalog
 ## Plugins
 
 <!-- catalog:start -->
-_54 plugins · 41 open source · 39 verified working in Synkopa_
+_55 plugins · 42 open source · 39 verified working in Synkopa_
 
 ### Instruments
 
@@ -82,6 +82,7 @@ _54 plugins · 41 open source · 39 verified working in Synkopa_
 | [**Fire**](https://www.bluewingsmusic.com/fire.html)<br><sub>Blue Wings Music (jerryuhoo) · distortion · v2.1.0 · ★ 660</sub> | Multiband distortion and saturation with tube, tape and digital modes, per-band effect chains, macros and several skins. | [AGPL-3.0](https://github.com/jerryuhoo/Fire) | ✅ | ✅ |
 | [**Focus**](https://plugins.boxofrules.com/plugins/focus)<br><sub>Box Of Rules · utility · v1.2.1 · ★ 0</sub> | Removes the peripherals of a stereo signal and keeps what sits in the middle. Stereo only. | freeware | ✅ | ✅ |
 | [**Gate-12**](https://github.com/tiagolr/gate12)<br><sub>tiagolr · modulation · v1.3.3 · ★ 334</sub> | Trance gate and volume shaper with drawable envelopes, twelve switchable patterns and MIDI or audio triggering. | [GPL-3.0](https://github.com/tiagolr/gate12) | ✅ | ✅ |
+| [**GlueMaid**](https://garebear99.github.io/GlueMaid/)<br><sub>GareBear99 · dynamics · v1.0.0-alpha</sub> | Zero-latency bus compressor with pattern-adaptive glue, parallel crushing and a precise gain-reduction range control. | [MIT](https://github.com/GareBear99/GlueMaid) | ⏳ | ⏳ |
 | [**Maim**](https://github.com/ArdenButterfield/Maim)<br><sub>Arden Butterfield · distortion · v1.1.1 · ★ 396</sub> | Distortion that runs audio through MP3 encoding with adjustable bitrate and glitch controls, for crunchy digital artifacts. | [GPL-3.0](https://github.com/ArdenButterfield/Maim) | 📦 | ✅ |
 | [**master_me**](https://github.com/trummerschlunk/master_me)<br><sub>Klaus Scheuermann (trummerschlunk) · dynamics · v1.3.1 · ★ 774</sub> | Automatic mastering chain with leveler, compressors, EQ and limiter that evens out loudness for podcasts, streams and quick masters. | [GPL-3.0](https://github.com/trummerschlunk/master_me) | ✅ | ✅ |
 | [**Memo Upscale**](https://plugins.boxofrules.com/plugins/memo-upscale)<br><sub>Box Of Rules · utility · v1.1.1 · ★ 0</sub> | Reduces noise in phone recordings of instruments and shapes their tone towards a studio microphone or DI signal. | freeware | 📦 | — |
