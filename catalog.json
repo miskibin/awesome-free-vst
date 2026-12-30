@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-28T11:28:50Z",
+ "generated": "2026-12-30T13:17:51Z",
  "plugins": [
   {
    "id": "aeolus",
@@ -447,7 +447,7 @@
      ]
     }
    },
-   "stars": 778
+   "stars": 780
   },
   {
    "id": "betong",
@@ -1166,7 +1166,7 @@
      }
     }
    },
-   "stars": 243,
+   "stars": 242,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/ca-72-linux-x64.png",
     "width": 2048,
@@ -1204,7 +1204,7 @@
    },
    "open_source": true,
    "verified": {},
-   "stars": 3323
+   "stars": 3324
   },
   {
    "id": "chow-tape-model",
@@ -1236,7 +1236,7 @@
    },
    "open_source": true,
    "verified": {},
-   "stars": 1495
+   "stars": 1497
   },
   {
    "id": "chromatransientshaper",
@@ -1645,7 +1645,7 @@
      }
     }
    },
-   "stars": 3742,
+   "stars": 3749,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/dexed-linux-x64.png",
     "width": 866,
@@ -2599,7 +2599,7 @@
      }
     }
    },
-   "stars": 335,
+   "stars": 336,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/gate12-linux-x64.png",
     "width": 648,
@@ -3291,7 +3291,7 @@
      }
     }
    },
-   "stars": 367,
+   "stars": 369,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/intersect-linux-x64.png",
     "width": 800,
@@ -3483,7 +3483,7 @@
      }
     }
    },
-   "stars": 332,
+   "stars": 334,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/jc303-linux-x64.png",
     "width": 930,
@@ -3596,7 +3596,7 @@
      }
     }
    },
-   "stars": 397,
+   "stars": 398,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/maim-linux-x64.png",
     "width": 800,
@@ -3786,7 +3786,7 @@
      }
     }
    },
-   "stars": 775,
+   "stars": 777,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/master-me-linux-x64.png",
     "width": 1030,
@@ -3827,6 +3827,30 @@
    "open_source": false,
    "verified": {},
    "stars": 0
+  },
+  {
+   "id": "nightchain-lite",
+   "name": "Nightchain Lite",
+   "developer": "DYSTØNIA",
+   "description": "Tempo-friendly delay, reverb and saturation in one window, with 12 presets aimed at house and techno.",
+   "kind": "effect",
+   "category": "delay",
+   "tags": [
+    "delay"
+   ],
+   "license": "freeware",
+   "homepage": "https://dystonia.itch.io/fx-lab-lite",
+   "version": "1.0.1",
+   "released": "2026-12-28",
+   "notes": "Windows and Mac. Code and artwork made with AI tools. A paid full version exists.",
+   "downloads": {
+    "windows-x64": {
+     "type": "page",
+     "url": "https://dystonia.itch.io/fx-lab-lite"
+    }
+   },
+   "open_source": false,
+   "verified": {}
   },
   {
    "id": "noise-repellent",
@@ -4011,7 +4035,7 @@
      }
     }
    },
-   "stars": 587,
+   "stars": 589,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/noise-repellent-linux-x64.png",
     "width": 948,
@@ -4201,7 +4225,7 @@
      }
     }
    },
-   "stars": 571,
+   "stars": 573,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/ob-xf-linux-x64.png",
     "width": 1158,
@@ -4392,7 +4416,7 @@
      }
     }
    },
-   "stars": 91,
+   "stars": 92,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/overtonium-linux-x64.png",
     "width": 1358,
@@ -5075,7 +5099,7 @@
      }
     }
    },
-   "stars": 197
+   "stars": 198
   },
   {
    "id": "qdelay",
@@ -5639,7 +5663,7 @@
      }
     }
    },
-   "stars": 685,
+   "stars": 686,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/ripplerx-linux-x64.png",
     "width": 650,
@@ -5672,7 +5696,7 @@
    },
    "open_source": true,
    "verified": {},
-   "stars": 106
+   "stars": 107
   },
   {
    "id": "six-sines",
@@ -6049,7 +6073,7 @@
      }
     }
    },
-   "stars": 86,
+   "stars": 87,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/smexoscope-linux-x64.png",
     "width": 825,
@@ -6240,7 +6264,7 @@
      }
     }
    },
-   "stars": 571,
+   "stars": 572,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/stochas-linux-x64.png",
     "width": 872,
@@ -6433,7 +6457,7 @@
      }
     }
    },
-   "stars": 4285,
+   "stars": 4289,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/surge-xt-linux-x64.png",
     "width": 1605,
@@ -6649,7 +6673,7 @@
      }
     }
    },
-   "stars": 325,
+   "stars": 326,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/time12-linux-x64.png",
     "width": 648,
@@ -6916,7 +6940,7 @@
      }
     }
    },
-   "stars": 397,
+   "stars": 398,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/uhhyou-plugins-linux-x64.png",
     "width": 970,
@@ -7108,7 +7132,7 @@
      }
     }
    },
-   "stars": 21,
+   "stars": 22,
    "screenshot": {
     "url": "https://raw.githubusercontent.com/miskibin/awesome-free-vst/main/screenshots/unravel-linux-x64.png",
     "width": 488,
@@ -8344,7 +8368,7 @@
      }
     }
    },
-   "stars": 1129
+   "stars": 1132
   },
   {
    "id": "zl-splitter",
@@ -8451,7 +8475,7 @@
      }
     }
    },
-   "stars": 175
+   "stars": 176
   }
  ]
 }
