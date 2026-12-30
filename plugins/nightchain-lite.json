@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "nightchain-lite",
+  "name": "Nightchain Lite",
+  "developer": "DYSTØNIA",
+  "description": "Tempo-friendly delay, reverb and saturation in one window, with 12 presets aimed at house and techno.",
+  "kind": "effect",
+  "category": "delay",
+  "tags": [
+    "delay"
+  ],
+  "license": "freeware",
+  "homepage": "https://dystonia.itch.io/fx-lab-lite",
+  "version": "1.0.1",
+  "released": "2026-12-28",
+  "notes": "Windows and Mac. Code and artwork made with AI tools. A paid full version exists.",
+  "downloads": {
+    "windows-x64": {
+      "type": "page",
+      "url": "https://dystonia.itch.io/fx-lab-lite"
+    }
+  }
+}
